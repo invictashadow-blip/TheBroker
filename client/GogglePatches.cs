@@ -27,7 +27,7 @@ internal static class GogglePatches
     private const string BrokerMask = "82b3af7410c8b3d9c05a6c9f";
     private const string LeaderMask = "8506ddf91d5a79049166daca";
     private const string Lenses = "glass";
-    /// <summary>The part with the tubes. Its front lenses are only painted on, so red ones need a paint of their own.</summary>
+    /// <summary>The part with the tubes. Its front lenses are only painted on, so coloured ones need a paint of their own.</summary>
     private const string Tubes = "nvg_l3_gpnvg-18_anvis_LOD0";
     private const string Clear = "No contraband signal in this raid";
 
@@ -41,22 +41,29 @@ internal static class GogglePatches
     {
         [Normal] = new(Painted, Also: new Finish(Lenses)),
         // The paint is sand coloured. More blue than red takes the yellow out of it, so what is left is a neutral black
-        [Goggles] = new(Painted, new Color(0.17f, 0.19f, 0.28f, 1), new Color(0.35f, 0.35f, 0.38f, 1), Also: new Finish(Lenses)),
-        // Talbot's have the same black finish, but red lenses
-        [LeaderGoggles] = new(
-            Painted,
+        // Hunters blue, Talbot red: the lenses in front, the glass in front of the eyes and the glow
+        [Goggles] = Black(
+            new Color(0.17f, 0.19f, 0.28f, 1),
+            "goggles_hunters.png",
+            new Finish(Lenses, new Color(0.03f, 0.25f, 1, 1), new Color(0.15f, 0.4f, 1, 1), new Color(0.05f, 0.3f, 1, 1))
+        ),
+        [LeaderGoggles] = Black(
             new Color(0.17f, 0.17f, 0.2f, 1),
-            new Color(0.35f, 0.35f, 0.38f, 1),
-            // The black is already in this picture (mk_lenses.py)
-            Also: new Finish(
-                Tubes,
-                Color.white,
-                new Color(0.35f, 0.35f, 0.38f, 1),
-                Picture: "goggles_talbot.png",
-                Also: new Finish(Lenses, new Color(1, 0.05f, 0.03f, 1), new Color(1, 0.2f, 0.15f, 1), new Color(1, 0.08f, 0.05f, 1))
-            )
+            "goggles_talbot.png",
+            new Finish(Lenses, new Color(1, 0.05f, 0.03f, 1), new Color(1, 0.2f, 0.15f, 1), new Color(1, 0.08f, 0.05f, 1))
         ),
     };
+
+    /// <summary>
+    /// The black finish. The paint is sand coloured, so the black has more blue than red to take the yellow out of it. The part with the
+    /// tubes has it in its picture already, together with the coloured lenses (mk_lenses.py).
+    /// </summary>
+    private static Finish Black(Color paint, string tubes, Finish lenses)
+    {
+        var shine = new Color(0.35f, 0.35f, 0.38f, 1);
+        return new Finish(Painted, paint, shine, Also: new Finish(Tubes, Color.white, shine, Picture: tubes, Also: lenses));
+    }
+
     /// <summary>The small light in the model that shines on the wearer's face while they are on. The first is the game's own.</summary>
     private static readonly Dictionary<string, Color> Glows = new()
     {
@@ -170,6 +177,21 @@ internal static class GogglePatches
         return painted + (finish.Also is { } also ? Cover(also, model) : 0);
     }
 
+    // The Broker's crates that looked like ordinary boxes of the game in 1.0.0
+    private static readonly HashSet<string> NewCrates =
+    [
+        "63bfb8b1de1a9bd0e42336e4", // Figurine Pack
+        "0a0e7969862fa5b33b90e031", // Secret Document
+        "0ea015aace1eb3f35e681637", // Figurine Crate
+        "9be8cc01f62561f747ddfce7", // Ammo Crate
+        "c790bdc9a1b938f808696f24", // Stim Crate
+        "195f539357645a3e7bb1fc4c", // Labs Crate
+        "e6ad5a46980f5b6db83c77d4", // Medic Crate
+        "cf11e5228503442c1661efef", // Keycard Crate
+        "62ca2eefb21d0f46ef0c3bac", // Climber Crate
+        "e59ed05eb9886eb55088194a", // LEDX Crate
+    ];
+
     /// <summary>The game keeps the pictures of items it has drawn once. Without this it would go on showing the sand coloured one.</summary>
     private static void OwnIcon(Item item, ref int __result)
     {
@@ -177,13 +199,18 @@ internal static class GogglePatches
         {
             if (Shows(item, 0) is { } id)
             {
-                // Each finish needs a number of its own
-                __result ^= 0x29B1AC + (id == Goggles ? 0 : 0x930);
+                // Each finish needs a number of its own, and a new one when it changes: the hunters' lenses were not blue in 1.0.0
+                __result ^= 0x29B1AC + (id == Goggles ? 0x1210 : 0x930);
             }
             else if (item?.TemplateId.ToString() is BrokerMask or LeaderMask)
             {
                 // Both were other masks in the first test versions, and the game would go on showing those
                 __result ^= 0x29C000;
+            }
+            else if (item is not null && NewCrates.Contains(item.TemplateId.ToString()))
+            {
+                // The Secret Document's look changed once more during testing
+                __result ^= item.TemplateId.ToString() == "0a0e7969862fa5b33b90e031" ? 0x2A1012 : 0x2A1011;
             }
         }
         catch (Exception ex)

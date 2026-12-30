@@ -3,12 +3,12 @@
     "Id": "0a0e7969862fa5b33b90e031",
     "Name": "Secret Document",
     "ShortName": "SecretDoc",
-    "Description": "A sealed folder that officially does not exist. Whoever loses it stops existing too.",
+    "Description": "A black leather dossier tied with old cord. The wax seal is cracked, but nobody has opened it. Copy 1 of 1. Officially it does not exist. Whoever loses it stops existing too.",
     "Category": "Info",
     "ModelFrom": "5939e5a786f77461f11c0098",
-    "Value": 6000000,
+    "Value": 28500000,
     "Weight": 1,
-    "Bundle": ""
+    "Bundle": "assets/content/items/barter/redvaluables/item_red_secret_document.bundle"
   },
   {
     "Id": "dd0c4e0617b9d08856323794",
@@ -17,7 +17,7 @@
     "Description": "A flawless red stone from a TerraGroup director's private collection. It was signed out of the vault the night Tarkov closed, and never signed back in.",
     "Category": "Jewelry",
     "ModelFrom": "5df8a6a186f77412640e2e80",
-    "Value": 5000000,
+    "Value": 10000000,
     "Weight": 1,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_heart_of_africa.bundle"
   },
@@ -28,7 +28,7 @@
     "Description": "A pressure-sealed case with biohazard markings. Do not open. Do not even shake.",
     "Category": "MedicalSupplies",
     "ModelFrom": "67c049bf6df6ad43b3005fb6",
-    "Value": 4000000,
+    "Value": 8000000,
     "Weight": 1.5,
     "Bundle": ""
   },
@@ -39,7 +39,7 @@
     "Description": "Portable intensive-care equipment. Worth a fortune to any field hospital still running.",
     "Category": "MedicalSupplies",
     "ModelFrom": "69bb435ff609db77390b0e25",
-    "Value": 2600000,
+    "Value": 5200000,
     "Weight": 3,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_medical_ventilator.bundle"
   },
@@ -50,7 +50,7 @@
     "Description": "High-capacity power cell from a modern armored vehicle. Heavy, awkward, and worth every step.",
     "Category": "Electronics",
     "ModelFrom": "5d03794386f77420415576f5",
-    "Value": 2400000,
+    "Value": 4800000,
     "Weight": 3,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_vehicle_battery.bundle"
   },
@@ -61,7 +61,7 @@
     "Description": "A miniature power source from an unlisted research programme. It hums, faintly.",
     "Category": "Electronics",
     "ModelFrom": "6389c85357baa773a825b356",
-    "Value": 2300000,
+    "Value": 4600000,
     "Weight": 3,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_micro_reactor.bundle"
   },
@@ -72,7 +72,7 @@
     "Description": "A ruggedised laptop with its drive still encrypted. Someone will pay a lot to have it back.",
     "Category": "Electronics",
     "ModelFrom": "6a5f9c25e8c84d8b0602f22a",
-    "Value": 2200000,
+    "Value": 4400000,
     "Weight": 3,
     "Bundle": ""
   },
@@ -83,7 +83,7 @@
     "Description": "A heavy lion statue with a gilded finish. The kind of thing kept in a private vault.",
     "Category": "Jewelry",
     "ModelFrom": "59e3639286f7741777737013",
-    "Value": 1900000,
+    "Value": 3800000,
     "Weight": 5,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_gold_lion.bundle"
   },
@@ -94,7 +94,7 @@
     "Description": "A famous oil painting, cut from its frame in a hurry.",
     "Category": "Jewelry",
     "ModelFrom": "64e73909cd54ef0580746af3",
-    "Value": 1800000,
+    "Value": 3600000,
     "Weight": 5,
     "Bundle": ""
   },
@@ -105,7 +105,7 @@
     "Description": "A synchronised reflector element from an orbital communications array.",
     "Category": "Electronics",
     "ModelFrom": "5d03775b86f774203e7e0c4b",
-    "Value": 1800000,
+    "Value": 3600000,
     "Weight": 5,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_skyhook_mirror.bundle"
   },
@@ -116,7 +116,7 @@
     "Description": "An antique clock by a long-dead master. It still keeps perfect time.",
     "Category": "Jewelry",
     "ModelFrom": "59e3647686f774176a362507",
-    "Value": 1700000,
+    "Value": 3400000,
     "Weight": 5,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_phaethon_clock.bundle"
   },
@@ -127,7 +127,7 @@
     "Description": "An uplink terminal from a TerraGroup field site. The serial numbers were filed off before anyone could ask.",
     "Category": "Electronics",
     "ModelFrom": "6389c88b33a719183c7f63b6",
-    "Value": 1600000,
+    "Value": 3200000,
     "Weight": 5,
     "Bundle": ""
   },
@@ -138,7 +138,7 @@
     "Description": "A fist-sized lump of ancient amber, polished on one face. Collectors would kill for it, and have.",
     "Category": "Jewelry",
     "ModelFrom": "5df8a6a186f77412640e2e80",
-    "Value": 1400000,
+    "Value": 2800000,
     "Weight": 6,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_amber_heart.bundle"
   },
@@ -149,7 +149,7 @@
     "Description": "A jewelled golden egg made for royalty. Small, light, and absurdly valuable.",
     "Category": "Jewelry",
     "ModelFrom": "62a09cfe4f842e1bd12da3e4",
-    "Value": 1500000,
+    "Value": 3000000,
     "Weight": 6,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_hefra_egg.bundle"
   },
@@ -160,7 +160,7 @@
     "Description": "Three-axis gyro controller. The word PROTOTYPE is engraved on the housing.",
     "Category": "Electronics",
     "ModelFrom": "5d03784a86f774203e7e0c4d",
-    "Value": 1450000,
+    "Value": 2900000,
     "Weight": 6,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_gyro_controller.bundle"
   },
@@ -171,7 +171,7 @@
     "Description": "The black box of a downed aircraft. Several parties would rather it was never found.",
     "Category": "Electronics",
     "ModelFrom": "67bde22566ca1d79a202462f",
-    "Value": 1400000,
+    "Value": 2800000,
     "Weight": 6,
     "Bundle": ""
   },
@@ -182,7 +182,7 @@
     "Description": "A gemstone pendant on a gold chain, left in the Azure Coast sanatorium safe by a guest who never checked out.",
     "Category": "Jewelry",
     "ModelFrom": "5c1267ee86f77416ec610f72",
-    "Value": 1350000,
+    "Value": 2700000,
     "Weight": 7,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_azure_pendant.bundle"
   },
@@ -193,7 +193,7 @@
     "Description": "Thermal imaging core of a type not sold to civilians.",
     "Category": "Electronics",
     "ModelFrom": "5d0377ce86f774186372f689",
-    "Value": 1300000,
+    "Value": 2600000,
     "Weight": 7,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_ti_module.bundle"
   },
@@ -204,7 +204,7 @@
     "Description": "A crated field radar set. Bulky, but complete and working.",
     "Category": "Electronics",
     "ModelFrom": "66d9f7256916142b3b02276e",
-    "Value": 1300000,
+    "Value": 2600000,
     "Weight": 5,
     "Bundle": ""
   },
@@ -215,7 +215,7 @@
     "Description": "A heavy cast bar of 999.9 fine gold. The serial number has been reported missing.",
     "Category": "Jewelry",
     "ModelFrom": "69bb4203f94327bc0f0230cd",
-    "Value": 1250000,
+    "Value": 2500000,
     "Weight": 7,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_gold_bar.bundle"
   },
@@ -226,7 +226,7 @@
     "Description": "A dense block of TerraGroup processing hardware. Somebody tried hard to scrape the maker's label off.",
     "Category": "Electronics",
     "ModelFrom": "69bb4203f94327bc0f0230cd",
-    "Value": 1200000,
+    "Value": 2400000,
     "Weight": 7,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_mandelbrick.bundle"
   },
@@ -237,7 +237,7 @@
     "Description": "An automatic external defibrillator from a military trial batch.",
     "Category": "MedicalSupplies",
     "ModelFrom": "5c052e6986f7746b207bc3c9",
-    "Value": 850000,
+    "Value": 1700000,
     "Weight": 9,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_field_defibrillator.bundle"
   },
@@ -248,7 +248,7 @@
     "Description": "A bottle from a lost vintage. Too expensive to drink, too good not to.",
     "Category": "Jewelry",
     "ModelFrom": "6582bd252b50c61c565828e2",
-    "Value": 750000,
+    "Value": 1500000,
     "Weight": 10,
     "Bundle": ""
   },
@@ -259,7 +259,7 @@
     "Description": "Experimental storage module. Nobody is sure how much it holds.",
     "Category": "Electronics",
     "ModelFrom": "5c05300686f7746dce784e5d",
-    "Value": 700000,
+    "Value": 1400000,
     "Weight": 10,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_quantum_storage.bundle"
   },
@@ -270,7 +270,7 @@
     "Description": "Research printouts, stamped and countersigned. Most of the pages are redacted.",
     "Category": "Info",
     "ModelFrom": "679b992329acd1f2f60985a5",
-    "Value": 650000,
+    "Value": 1300000,
     "Weight": 10,
     "Bundle": ""
   },
@@ -281,7 +281,7 @@
     "Description": "A gold pocket watch, said to have been a gift from the Lightkeeper. It has never been wound by anyone else.",
     "Category": "Jewelry",
     "ModelFrom": "590de92486f77423d9312a33",
-    "Value": 620000,
+    "Value": 1240000,
     "Weight": 10,
     "Bundle": ""
   },
@@ -292,7 +292,7 @@
     "Description": "Hand-assembled, numbered, and worth more than most apartments in Tarkov.",
     "Category": "Jewelry",
     "ModelFrom": "59faf7ca86f7740dbe19f6c2",
-    "Value": 600000,
+    "Value": 1200000,
     "Weight": 10,
     "Bundle": "assets/content/items/barter/redvaluables/item_red_luxury_watch.bundle"
   }

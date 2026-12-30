@@ -479,7 +479,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.02,
+      "value": 0.12,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -856,7 +856,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.03,
+      "value": 0.12,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -1281,7 +1281,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.05,
+      "value": 0.12,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -1750,7 +1750,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.05,
+      "value": 0.15,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -2398,7 +2398,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.05,
+      "value": 0.15,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -3088,7 +3088,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.1,
+      "value": 0.16,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -3226,7 +3226,7 @@
       "availableInGameEditions": [],
       "isHidden": false,
       "isImportant": false,
-      "value": 0.2,
+      "value": 0.18,
       "target": "ffd528d66af4583d83217487"
      },
      {
@@ -4036,7 +4036,7 @@
   "148e2e5b6f670c7be39ff7e0 acceptPlayerMessage": "",
   "148e2e5b6f670c7be39ff7e0 declinePlayerMessage": "",
   "148e2e5b6f670c7be39ff7e0 completePlayerMessage": "",
-  "c5c8c26248f21e067d80192c_hint": "Reward: 80,000 EXP, The Broker standing +0.02, Luxury Mechanical Watch",
+  "c5c8c26248f21e067d80192c_hint": "Reward: 80,000 EXP, The Broker standing +0.12, Luxury Mechanical Watch",
   "ecbacee17d63139f8af38f9d": "Wait for The Broker to contact you",
   "ecbacee17d63139f8af38f9d_hint": "He will be in touch",
   "31c2a44aea63806fd5bbea1b": "",
@@ -4079,7 +4079,7 @@
   "394b657809e6024bb9cd85c6 acceptPlayerMessage": "",
   "394b657809e6024bb9cd85c6 declinePlayerMessage": "",
   "394b657809e6024bb9cd85c6 completePlayerMessage": "",
-  "59e0182b1ebad31839a6bf3f_hint": "Reward: 100,000 EXP, The Broker standing +0.03, L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
+  "59e0182b1ebad31839a6bf3f_hint": "Reward: 100,000 EXP, The Broker standing +0.12, L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
   "aedd76830d4389a188fdbd1c": "Wait for The Broker to contact you",
   "aedd76830d4389a188fdbd1c_hint": "His contact still has to find the drive",
   "f0d601e5df2492074b7d5a79": "",
@@ -4112,7 +4112,7 @@
   "ea30d49f8c2800b5a3062bb6": "",
   "b5bd0d4a3e4a8baa1117e50a questNoteText": "The Broker's old unit is searching the region, because contraband has begun to circulate here. They only show up where there is contraband on the map.\n\nThey wear black, carry four-lens goggles, and never took off their tags.\n\nThe Broker wants two of those tags. He will call me on the laptop in the Intelligence Center of my Hideout once three hunters are dead and I have the tags.",
   "a87aa5da90f565ef6bde4334 questNoteText": "The tags carry no names, only what they were called: names of hunting dogs. The Broker knew what they were before he read them.",
-  "92fcc53b4f83b02a7b8c1cfb_hint": "Hand them over to The Broker. They have to be in your stash\nReward: 140,000 EXP, The Broker standing +0.05, L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
+  "92fcc53b4f83b02a7b8c1cfb_hint": "Hand them over to The Broker. They have to be in your stash\nReward: 140,000 EXP, The Broker standing +0.12, L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
   "cc3c5b800e6bd71153789113 name": "",
   "cc3c5b800e6bd71153789113 description": "",
   "cc3c5b800e6bd71153789113 note": "",
@@ -4171,7 +4171,7 @@
   "f222b20d1152f69899691988": "",
   "a0bd59979817a6bf378eeb34 questNoteText": "Every piece of contraband the unit ever brought home is written down in one ledger. What it was, when it came, and who it was meant for. The hunters keep it close, and The Broker wants it.\n\nTerraGroup kept its papers in two places here: the control room in the bunker on Reserve, and the server room in The Lab. The hunters guard both of them now, and they shoot at anybody who comes near.\n\nThey move the ledger from one room to the other, and one of the guards has it on him. If he gets away from me, they bring it along to every raid until I have it.",
   "30bb566e8c763cfbb844a73a questNoteText": "I put the ledger into the locker. The Broker went to fetch it himself, which he never does.\n\nHe will call me once he has read it. Until then I go about my business.",
-  "e0fad0ae11c25ed59558f415_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 160,000 EXP, The Broker standing +0.05, TerraGroup Labs access keycard",
+  "e0fad0ae11c25ed59558f415_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 160,000 EXP, The Broker standing +0.15, TerraGroup Labs access keycard",
   "58456fcd66bac873fdea1a90 name": "",
   "58456fcd66bac873fdea1a90 description": "",
   "58456fcd66bac873fdea1a90 note": "",
@@ -4239,12 +4239,12 @@
   "33eb24e1621657698d8b5b62 acceptPlayerMessage": "",
   "33eb24e1621657698d8b5b62 declinePlayerMessage": "",
   "33eb24e1621657698d8b5b62 completePlayerMessage": "",
-  "f36c3ad074e713c92bd0bcea_hint": "Reward: 200,000 EXP, The Broker standing +0.05, Luxury Mechanical Watch",
+  "f36c3ad074e713c92bd0bcea_hint": "Reward: 200,000 EXP, The Broker standing +0.15, Luxury Mechanical Watch",
   "ff444674a177c08880174c65": "Decode the hunters' flash drive in the Intelligence Center",
   "ff444674a177c08880174c65_hint": "Without the drive, look for hunters. They are bound to have another",
   "3feaadfff3d5406c82644014": "",
   "d613cf56feca5d834a7203f0 questNoteText": "One of the hunters had a flash drive on him. It is encrypted, and it was not made for people like me.\n\nThe computer in the Intelligence Center of my Hideout can work through it. That takes half an hour, and The Broker will want to know what is on it.",
-  "4481716d51f6901f7e95f56c questNoteText": "Messages between the hunters and somebody who signs with a single letter. They knew the place and the piece before I had even left.\n\nThe Broker will want to read every line of it.\n\nThe Broker wants to hear it from me, on the laptop in the Intelligence Center of my Hideout.",
+  "4481716d51f6901f7e95f56c questNoteText": "Messages between the hunters and somebody who signs with a single letter. They knew the place and the piece before I had even left.\n\nThe Broker will want to read every line of it. He will call me on the laptop in the Intelligence Center of my Hideout.",
   "88ff629a3c08da012b10c96c name": "",
   "88ff629a3c08da012b10c96c description": "",
   "88ff629a3c08da012b10c96c note": "",
@@ -4297,12 +4297,12 @@
   "42ba273a5a607f33f20de69e acceptPlayerMessage": "",
   "42ba273a5a607f33f20de69e declinePlayerMessage": "",
   "42ba273a5a607f33f20de69e completePlayerMessage": "",
-  "ccb9275b4022dba902a964ff_hint": "Reward: 260,000 EXP, The Broker standing +0.10, new trade: Hunter's Crate",
+  "ccb9275b4022dba902a964ff_hint": "Reward: 260,000 EXP, The Broker standing +0.16, new trade: Hunter's Crate",
   "e8d13eecef44c18e0003b1ab": "Return the worn tag",
   "584ab6c30d99c84bbf5d7225": "",
   "fbb7c1ae1b9ed56c5c0b11fe questNoteText": "Talbot is gone. One thing is left: the worn tag goes back to the man it belongs to.\n\nThe Broker will call me on the laptop as soon as the tag is in my stash.",
   "484d1903f3fe317971a2b898 questNoteText": "The Broker has his name back, and I know which dog he was. What happened to the ledger was my decision.\n\nHe says there are still pieces out there. I believe we will hear from each other.",
-  "e8d13eecef44c18e0003b1ab_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 320,000 EXP, The Broker standing +0.20, The Broker's mask, Heart of Norvinsk, The Hunting Party poster, achievement: No Names Left",
+  "e8d13eecef44c18e0003b1ab_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 320,000 EXP, The Broker standing +0.18, The Broker's mask, Heart of Norvinsk, The Hunting Party poster, achievement: No Names Left",
   "ebc5924281d9de547c8eece3 name": "",
   "ebc5924281d9de547c8eece3 description": "",
   "ebc5924281d9de547c8eece3 note": "",

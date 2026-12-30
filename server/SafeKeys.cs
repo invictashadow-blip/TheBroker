@@ -26,6 +26,9 @@ public class SafeKeys(ISptLogger<SafeKeys> logger, RagfairConfig ragfairConfig, 
 {
     internal static SafeKeys? Instance { get; private set; }
 
+    /// <summary>From this price on a key needs no raise.</summary>
+    private const double Dear = 10_000_000;
+
     private readonly Lock _lock = new();
     private Dictionary<MongoId, double> _keys = [];
     private Dictionary<string, List<string>> _placed = [];
@@ -76,6 +79,12 @@ public class SafeKeys(ISptLogger<SafeKeys> logger, RagfairConfig ragfairConfig, 
     {
         var factor = Math.Max(0.1, 1 + (_times - 1) * share);
         var usual = templateTable.Prices.GetValueOrDefault(key);
+        if (usual > 0 && factor > 1)
+        {
+            // Keys that cost a fortune anyway keep their usual price: no raise goes past 15 million at the usual 3 times
+            factor = Math.Clamp(Dear * (1 + (_times - 1) / 4) / usual, 1, factor);
+        }
+
         // A price of its own counts at the usual 3 times. The setting moves it along, and 1 switches it off
         var own = _times > 1 ? _prices.GetValueOrDefault(key) * (_times - 1) / 2 : 0;
         return usual > 0 ? Math.Max(factor, Math.Max(_lowest, own) / usual) : factor;

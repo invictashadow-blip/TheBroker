@@ -3,7 +3,7 @@ using BepInEx.Unity.IL2CPP;
 
 namespace RedValuables.Client;
 
-[BepInPlugin("com.invicta.thebroker", "invictashadow-TheBroker", "1.0.0")]
+[BepInPlugin("com.invicta.thebroker", "invictashadow-TheBroker", "1.0.1")]
 [BepInDependency("com.sptushonka.core")]
 [BepInDependency("com.pappysmokepole.fieldtablet", BepInDependency.DependencyFlags.SoftDependency)]
 public class Plugin : BasePlugin

@@ -59,7 +59,7 @@
    "Id": "63bfb8b1de1a9bd0e42336e4",
    "Name": "Figurine Pack",
    "ShortName": "Figures",
-   "Description": "A sealed parcel with three figurines picked at random and one surprise: a graphics card, a LEDX or a set of Blue Folders. The Broker does not take requests.",
+   "Description": "A sealed parcel with three figurines picked at random and one surprise: a graphics card, a LEDX or a set of Blue Folders. The figurines are found in raid, and The Broker does not take requests. He is sure you have a use for them, if you ever think of a new beginning.",
    "LookFrom": "6ac4eccad8aa0d51df019974",
    "Groups": [
     {
@@ -105,13 +105,16 @@
       "6389c8c5dbfd5e4b95197e6b": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_figpack.bundle",
+   "Width": 2,
+   "Height": 1
   },
   {
    "Id": "0ea015aace1eb3f35e681637",
    "Name": "Figurine Crate",
    "ShortName": "Figures+",
-   "Description": "A sealed crate with six figurines picked at random and three surprises: graphics cards, LEDX or sets of Blue Folders.",
+   "Description": "A sealed crate with six figurines picked at random and three surprises: graphics cards, LEDX or sets of Blue Folders. The figurines are found in raid. Some people collect them. Others trade them in for a new beginning.",
    "LookFrom": "665829a6efd94e2d665b14a8",
    "Groups": [
     {
@@ -157,7 +160,10 @@
       "6389c8c5dbfd5e4b95197e6b": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_figurines.bundle",
+   "Width": 3,
+   "Height": 2
   },
   {
    "Id": "9be8cc01f62561f747ddfce7",
@@ -186,7 +192,10 @@
       "67600a516f01341c9106ab4c": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_ammo.bundle",
+   "Width": 5,
+   "Height": 3
   },
   {
    "Id": "c790bdc9a1b938f808696f24",
@@ -216,7 +225,10 @@
       "5ed515f6915ec335206e4152": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_stims.bundle",
+   "Width": 2,
+   "Height": 2
   },
   {
    "Id": "8a33be33abef11eac90ca5cd",
@@ -273,7 +285,10 @@
       "5c94bbff86f7747ee735c08f": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_labs.bundle",
+   "Width": 2,
+   "Height": 2
   },
   {
    "Id": "e6ad5a46980f5b6db83c77d4",
@@ -300,7 +315,10 @@
       "5d02797c86f774203f38e30a": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/containers/item_container_meds_candidate/item_container_meds_candidate.bundle",
+   "Width": 3,
+   "Height": 3
   },
   {
    "Id": "cf11e5228503442c1661efef",
@@ -321,7 +339,112 @@
       "5c1e495a86f7743109743dfb": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_keycards.bundle",
+   "Width": 2,
+   "Height": 2
+  },
+  {
+   "Id": "ff491d7899f0073cc1ab8033",
+   "Name": "Labs Master Case",
+   "ShortName": "Labs+",
+   "Description": "A sealed black case with all six coloured TerraGroup Labs keycards: blue, yellow, green, violet, red and black. The Broker made up one set, and he asks for one thing in return.",
+   "LookFrom": "674078c4a9c9adf0450d59f9",
+   "Groups": [
+    {
+     "Count": 1,
+     "Pool": {
+      "5c1d0c5f86f7744bb2683cf0": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5c1d0d6d86f7744bb2683e1f": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5c1d0dc586f7744baf2e7b79": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5c1e495a86f7743109743dfb": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5c1d0efb86f7744baf2e7b7b": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5c1d0f4986f7744bb01837fa": 1
+     }
+    }
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_labsfull.bundle",
+   "Width": 2,
+   "Height": 2
+  },
+  {
+   "Id": "91c92658ec8b22f2ea3df1cb",
+   "Name": "Marked Key Box",
+   "ShortName": "Keys",
+   "Description": "A safety deposit box with a key to every marked room: Dorms, the three in Reserve, the abandoned factory, the substation and one that nobody talks about.",
+   "LookFrom": "590de5d986f77417a4293192",
+   "Groups": [
+    {
+     "Count": 1,
+     "Pool": {
+      "5780cf7f2459777de4559322": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5d80c60f86f77440373c4ece": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5d80c62a86f7744036212b3f": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "5ede7a8229445733cb4c18e2": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "63a3a93f8a56922e82001f5d": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "62987dfc402c7f69bf010923": 1
+     }
+    },
+    {
+     "Count": 1,
+     "Pool": {
+      "64ccc25f95763a1ae376e447": 1
+     }
+    }
+   ],
+   "Bundle": "assets/content/items/quest/item_quest_container_box_closed/item_quest_container_box.bundle",
+   "Width": 2,
+   "Height": 2
   },
   {
    "Id": "62ca2eefb21d0f46ef0c3bac",
@@ -354,7 +477,10 @@
       "5c0e531d86f7747fa23f4d42": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/barter/redvaluables/item_red_crate_climber.bundle",
+   "Width": 5,
+   "Height": 3
   },
   {
    "Id": "e59ed05eb9886eb55088194a",
@@ -369,7 +495,10 @@
       "5c0530ee86f774697952d952": 1
      }
     }
-   ]
+   ],
+   "Bundle": "assets/content/items/infosubject/item_info_quest_briefcase/item_info_quest_briefcase.bundle",
+   "Width": 2,
+   "Height": 2
   },
   {
    "Id": "3cb405b92699f702d7805b78",
@@ -602,7 +731,7 @@
    "Level": 1,
    "Quest": "e83f761819d093b6b11e6adc",
    "Cost": [
-    "aae59d48a9ecba4ec779eb76"
+    "631de8cfcc2dc775edb4d477"
    ],
    "RewardId": "299367b3ec8e47d439408961",
    "RewardItemId": "da70e0fff832afaa5c503af2"
@@ -623,7 +752,7 @@
    "Id": "19c498f7e21e3804a8cba820",
    "Name": "Stim Crate",
    "Tpl": "c790bdc9a1b938f808696f24",
-   "Level": 2,
+   "Level": 1,
    "Quest": "9178d26575394d50ac83400f",
    "Cost": [
     "325d6068d5739e8bf18cd120"
@@ -635,7 +764,7 @@
    "Id": "3fca32ebc735c549fc8968d0",
    "Name": "Figurine Crate",
    "Tpl": "0ea015aace1eb3f35e681637",
-   "Level": 2,
+   "Level": 1,
    "Quest": "9178d26575394d50ac83400f",
    "Cost": [
     "22b25311771c62fcc1d713d2"
@@ -647,7 +776,7 @@
    "Id": "23cdeb9e9438d7a1ef410ac3",
    "Name": "AK-12 Pack",
    "Tpl": "cadf3056c0ac19bc580973e6",
-   "Level": 2,
+   "Level": 1,
    "Quest": "9178d26575394d50ac83400f",
    "Cost": [
     "325d6068d5739e8bf18cd120"
@@ -660,7 +789,7 @@
    "Name": "M4A1 Pack",
    "Tpl": "25cd78d1e7669a11006f5017",
    "Level": 2,
-   "Quest": "9178d26575394d50ac83400f",
+   "Quest": "",
    "Cost": [
     "d6b64db926a5dd155261540a"
    ],
@@ -722,9 +851,9 @@
    "Name": "Keycard Crate",
    "Tpl": "cf11e5228503442c1661efef",
    "Level": 2,
-   "Quest": "147b87f2e2c343ec5557d8f4",
+   "Quest": "",
    "Cost": [
-    "89228dfb8ab4fd48838ee0da"
+    "6dc28e1b139e98fde16fc2a0"
    ],
    "RewardId": "71051f358be6f4ced2d280d1",
    "RewardItemId": "b73406c1d69014e6d8c28d4a"
@@ -733,7 +862,7 @@
    "Id": "6f7e2d47da6dc5a24e933b2c",
    "Name": "Climber Crate",
    "Tpl": "62ca2eefb21d0f46ef0c3bac",
-   "Level": 3,
+   "Level": 2,
    "Quest": "fe8c967ec263c3d74fc67bf7",
    "Cost": [
     "d6b64db926a5dd155261540a"
@@ -746,7 +875,7 @@
    "Name": "Armour Crate",
    "Tpl": "8a33be33abef11eac90ca5cd",
    "Level": 3,
-   "Quest": "fe8c967ec263c3d74fc67bf7",
+   "Quest": "",
    "Cost": [
     "aae59d48a9ecba4ec779eb76"
    ],
@@ -757,7 +886,7 @@
    "Id": "49e69216cba7d5c42e86f97a",
    "Name": "SR-25 Pack",
    "Tpl": "b579d38ee81c95fcbab9bc63",
-   "Level": 3,
+   "Level": 2,
    "Quest": "fe8c967ec263c3d74fc67bf7",
    "Cost": [
     "9e830caa0c1c4c0fbe6b66f1"
@@ -769,7 +898,7 @@
    "Id": "55d216491293fe516ab021cc",
    "Name": "Gold Lion Statue",
    "Tpl": "c5726fd75477c3d6f788b915",
-   "Level": 3,
+   "Level": 2,
    "Quest": "fe8c967ec263c3d74fc67bf7",
    "Cost": [
     "822aa3dc9de175ff2290d6ee",
@@ -782,8 +911,8 @@
    "Id": "fec073c0140fb8e1c4355807",
    "Name": "S I C C pouch",
    "Tpl": "5d235bb686f77443f4331278",
-   "Level": 3,
-   "Quest": "fe8c967ec263c3d74fc67bf7",
+   "Level": 2,
+   "Quest": "",
    "Cost": [
     "89228dfb8ab4fd48838ee0da"
    ],
@@ -819,9 +948,9 @@
    "Name": "Labs keycard (Red)",
    "Tpl": "5c1d0efb86f7744baf2e7b7b",
    "Level": 3,
-   "Quest": "92b0fdf2bd804ddd5de64749",
+   "Quest": "",
    "Cost": [
-    "9e830caa0c1c4c0fbe6b66f1"
+    "1365de80232ca316d21e9b9e"
    ],
    "RewardId": "5d44cd7943e9d53aef769509",
    "RewardItemId": "6ef1ac47ea677e2e2bf542a0"
@@ -831,7 +960,7 @@
    "Name": "Thermal AKM Pack",
    "Tpl": "7e56cbc52023c6f2ea2943b7",
    "Level": 3,
-   "Quest": "92b0fdf2bd804ddd5de64749",
+   "Quest": "",
    "Cost": [
     "4a809e90a4c102606bc2096d"
    ],
@@ -855,8 +984,9 @@
    "Name": "Labs keycard (Black)",
    "Tpl": "5c1d0f4986f7744bb01837fa",
    "Level": 4,
-   "Quest": "ac1daee258d09c1a923c740e",
+   "Quest": "",
    "Cost": [
+    "2160ebdb2954cf8f5fd561d8",
     "27d1c6c5af79a825b90db496"
    ],
    "RewardId": "b3507a954527f9a6ca9b989e",
@@ -866,7 +996,7 @@
    "Id": "a6e158ccef4cf626f4c3cfd5",
    "Name": "Dorm 314 marked key",
    "Tpl": "5780cf7f2459777de4559322",
-   "Level": 4,
+   "Level": 3,
    "Quest": "ac1daee258d09c1a923c740e",
    "Cost": [
     "b096d86bd1dea3097cc29d60",
@@ -879,7 +1009,7 @@
    "Id": "421b04cc216c2bd0d32a1ae3",
    "Name": "Chekannaya 15 key",
    "Tpl": "63a39fc0af870e651d58e6ae",
-   "Level": 4,
+   "Level": 3,
    "Quest": "ac1daee258d09c1a923c740e",
    "Cost": [
     "df47dd20ee67b2e5be3e90e5"
@@ -891,7 +1021,7 @@
    "Id": "4115fd8339501f3a75643b8d",
    "Name": "RB-BK marked key",
    "Tpl": "5d80c60f86f77440373c4ece",
-   "Level": 4,
+   "Level": 3,
    "Quest": "ac1daee258d09c1a923c740e",
    "Cost": [
     "7e475f954af963dfca33d661",
@@ -904,7 +1034,7 @@
    "Id": "c2fb0b6fc76e57a30c2115f3",
    "Name": "RB-PKPM marked key",
    "Tpl": "5ede7a8229445733cb4c18e2",
-   "Level": 4,
+   "Level": 3,
    "Quest": "5969d114673c60dbd298f0f8",
    "Cost": [
     "32c4bfcb821aa448ccae8bd3"
@@ -917,7 +1047,7 @@
    "Name": "LEDX Crate",
    "Tpl": "e59ed05eb9886eb55088194a",
    "Level": 4,
-   "Quest": "5969d114673c60dbd298f0f8",
+   "Quest": "",
    "Cost": [
     "631de8cfcc2dc775edb4d477"
    ],
@@ -928,7 +1058,7 @@
    "Id": "b438b10e28493f8155fa4db8",
    "Name": "T H I C C item case",
    "Tpl": "5c0a840b86f7742ffa4f2482",
-   "Level": 4,
+   "Level": 3,
    "Quest": "5969d114673c60dbd298f0f8",
    "Cost": [
     "47ebf02e781297419a1afc29",
@@ -941,7 +1071,7 @@
    "Id": "aef6fc094c461db6a5db3c0d",
    "Name": "Abandoned factory marked key",
    "Tpl": "63a3a93f8a56922e82001f5d",
-   "Level": 4,
+   "Level": 3,
    "Quest": "5969d114673c60dbd298f0f8",
    "Cost": [
     "dd0c4e0617b9d08856323794",
@@ -954,11 +1084,12 @@
    "Id": "b91a2c288f1a3bccacbc9137",
    "Name": "Mysterious room marked key",
    "Tpl": "64ccc25f95763a1ae376e447",
-   "Level": 4,
+   "Level": 3,
    "Quest": "b1719681bb84f696cfa0e252",
    "Cost": [
-    "0a0e7969862fa5b33b90e031",
-    "dd0c4e0617b9d08856323794"
+    "dd0c4e0617b9d08856323794",
+    "2160ebdb2954cf8f5fd561d8",
+    "27d1c6c5af79a825b90db496"
    ],
    "RewardId": "d23bafeda7888df20d8375e9",
    "RewardItemId": "d574a1fe85f9bed53a35f2fc"
@@ -968,20 +1099,45 @@
    "Name": "T-7 thermal goggles",
    "Tpl": "5c110624d174af029e69734c",
    "Level": 4,
-   "Quest": "b1719681bb84f696cfa0e252",
+   "Quest": "",
    "Cost": [
-    "0a0e7969862fa5b33b90e031",
     "dd0c4e0617b9d08856323794",
-    "2160ebdb2954cf8f5fd561d8"
+    "2160ebdb2954cf8f5fd561d8",
+    "1365de80232ca316d21e9b9e",
+    "27d1c6c5af79a825b90db496"
    ],
    "RewardId": "efa6fe225f631b93dd0389b0",
    "RewardItemId": "869ea18e09aa7b6a28b67528"
   },
   {
+   "Id": "539dd70ac9b07ac76b305f54",
+   "Name": "Labs Master Case",
+   "Tpl": "ff491d7899f0073cc1ab8033",
+   "Level": 3,
+   "Quest": "b1719681bb84f696cfa0e252",
+   "Cost": [
+    "0a0e7969862fa5b33b90e031"
+   ],
+   "RewardId": "9e822b64df24716f09daa9bc",
+   "RewardItemId": "a3313a7f53b2e98ea74d10a2"
+  },
+  {
+   "Id": "6c1d9b14a290dae2861830ac",
+   "Name": "Marked Key Box",
+   "Tpl": "91c92658ec8b22f2ea3df1cb",
+   "Level": 3,
+   "Quest": "b1719681bb84f696cfa0e252",
+   "Cost": [
+    "0a0e7969862fa5b33b90e031"
+   ],
+   "RewardId": "43913e2f8b4cab869d4b9066",
+   "RewardItemId": "27de7b29a30140eb05624489"
+  },
+  {
    "Id": "37ea88ffdfa90c41ba8dc5ce",
    "Name": "Utopia Hazmat Case",
    "Tpl": "2160ebdb2954cf8f5fd561d8",
-   "Level": 4,
+   "Level": 3,
    "Quest": "b1719681bb84f696cfa0e252",
    "Cost": [
     "27d1c6c5af79a825b90db496",
@@ -994,7 +1150,7 @@
    "Id": "90c772a410c2b0cdca66c086",
    "Name": "Heart of Norvinsk",
    "Tpl": "dd0c4e0617b9d08856323794",
-   "Level": 4,
+   "Level": 3,
    "Quest": "b1719681bb84f696cfa0e252",
    "Cost": [
     "1365de80232ca316d21e9b9e",
@@ -1007,12 +1163,13 @@
    "Id": "4a625205c66abe75c2b07e41",
    "Name": "Secret Document",
    "Tpl": "0a0e7969862fa5b33b90e031",
-   "Level": 4,
+   "Level": 3,
    "Quest": "b1719681bb84f696cfa0e252",
    "Cost": [
-    "9701e1463c11d7d5dcd3267a",
-    "c5726fd75477c3d6f788b915",
-    "a5e97a1416d9e4fba96cf7dd"
+    "dd0c4e0617b9d08856323794",
+    "2160ebdb2954cf8f5fd561d8",
+    "1365de80232ca316d21e9b9e",
+    "6dc28e1b139e98fde16fc2a0"
    ],
    "RewardId": "144423e58f59d9ebc65c0b98",
    "RewardItemId": "069866eab60da664899ee4ed"
@@ -1107,8 +1264,8 @@
    "TraderId": "ffd528d66af4583d83217487",
    "Name": "Prove Your Worth",
    "Image": "prove_your_worth",
-   "Description": "Do not look for me. I found you, and that is how it will stay.\n\nThe man at the port gave me your name and one piece of contraband. That tells me you were lucky once. I hunted these things for years, for people who never put their names on an order. I know what luck looks like, and I do not open my door for it.\n\nSo prove it. Bring me another piece, I do not mind which. Open a few safes, because that is where people hide what they cannot explain. And deal with one of the men who think this city belongs to them. Until then I have nothing to show you.",
-   "Success": "Clean work. Nobody followed you, I checked. My door is open to you now. Look, choose, and never tell anyone what you saw here.\n\nThere is something else, and I do not put it in writing. Go home and sit down at the computer in your Intelligence Center.",
+   "Description": "Do not look for me. I found you, and that is how it will stay.\n\nThe man at the port gave me your name and one piece of contraband. That tells me you were lucky once. I hunted these things for years, for people who never put their names on an order. I know what luck looks like, and I do not do business with it.\n\nSo prove it. Bring me another piece, I do not mind which. Open a few safes, because that is where people hide what they cannot explain. And deal with one of the men who think this city belongs to them. Until then I have nothing to offer you.",
+   "Success": "Clean work. Nobody followed you, I checked. From now on, we can do business. Look through what I offer, choose, and never tell anyone where it came from.\n\nThere is something else, and I do not put it in writing. Go home and sit down at the computer in your Intelligence Center.",
    "Previous": "4fa007070971229b3cc2c537",
    "StartConditionId": "47e3efd39b5492230370952a",
    "MinLevel": 0,
@@ -1159,7 +1316,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 30000,
    "ExperienceId": "b270bc7f64eeb42dc9a0a567",
-   "Standing": 0.02,
+   "Standing": 0.05,
    "StandingId": "0bcc6d1c4c1271a52d58fc30",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1170,8 +1327,8 @@
    "TraderId": "ffd528d66af4583d83217487",
    "Name": "Opening Bid",
    "Image": "opening_bid",
-   "Description": "You have seen the first shelf. There are others, and each one has a door.\n\nI do not take money. I used to bring what I found to a department with no name on its door. Now it stays with me, one of each, until there is nothing left for them to find. A watch and a pocket watch to begin with. Small things, but someone hid them well, so they mattered to someone.\n\nBring them to me. Speak to no one on the way.",
-   "Success": "Both real. They still keep time. I have opened the next door for you.",
+   "Description": "What I have offered you so far is the least of it. The rest you have to earn.\n\nI do not take money. I used to bring what I found to a department with no name on its door. Now it stays with me, one of each, until there is nothing left for them to find. A watch and a pocket watch to begin with. Small things, but someone hid them well, so they mattered to someone.\n\nGet them to me. Speak to no one about it.",
+   "Success": "Both real. They still keep time. I have something better to offer you now.",
    "Previous": "e83f761819d093b6b11e6adc",
    "StartConditionId": "e76167bd93af5380759b9a18",
    "MinLevel": 0,
@@ -1203,7 +1360,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 45000,
    "ExperienceId": "468690984fb3a7702e60c41a",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "0fc9496aa0710438df6255d7",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1233,7 +1390,7 @@
    "Name": "Quiet Hands",
    "Image": "quiet_hands",
    "Description": "You kept quiet about our first arrangement. I listened for your name in every place where people talk, and I did not hear it. So we continue.\n\nThree small pieces. The papers matter as much as the bottle, so keep them dry. Do not sell one and hope that I will not notice.",
-   "Success": "Dry, sealed, and nobody saw you. Another door is open to you.",
+   "Success": "Dry, sealed, and nobody saw you. There is more to choose from now.",
    "Previous": "9178d26575394d50ac83400f",
    "StartConditionId": "83cbf98aa56972b43e8b85a3",
    "MinLevel": 0,
@@ -1272,7 +1429,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 60000,
    "ExperienceId": "be6e95a177f5c4de68593f39",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "4569297d299cb4cf5c63d6fe",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1341,7 +1498,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 80000,
    "ExperienceId": "23982b3c9a05188785598f14",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "af0263b2a3fb8e3c3ad95240",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1410,7 +1567,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 110000,
    "ExperienceId": "47ce456dd3373787aedd10bc",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "17e93dc2323c66571747463c",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1486,7 +1643,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 140000,
    "ExperienceId": "3389cb0defe4c7396ea390c5",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "7265d8dd48be34aa4c570b00",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1562,7 +1719,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 180000,
    "ExperienceId": "7ca06ddf5a99981e532eca84",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "de8b081a7bf7b00033314b55",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1638,7 +1795,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 240000,
    "ExperienceId": "c27f88b806c2d54de3e7b312",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "b77555cbab1d7923b7529eaf",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -1714,7 +1871,7 @@
    "BossesText": "Kill bosses across Tarkov",
    "Experience": 320000,
    "ExperienceId": "f437a799954a2367c37c6f4b",
-   "Standing": 0.25,
+   "Standing": 0.12,
    "StandingId": "fabaa494a844bc6651d0ff7b",
    "UnlockTraderId": "",
    "UnlockRewardId": "",
@@ -2964,7 +3121,7 @@
       {
        "id": "c158a99812c36f8ba07d0d60",
        "start": 0.0,
-       "end": 5.93
+       "end": 5.9
       }
      ],
      "media": {
@@ -3105,7 +3262,7 @@
    }
   ],
   "HubTexts": {
-   "c158a99812c36f8ba07d0d60": "There you are. Shut the door behind you, yeah? This one’s not for the whole port to hear.",
+   "c158a99812c36f8ba07d0d60": "There you are. Come a bit closer, yeah? This one’s not for the whole port to hear.",
    "52adf0805db26b21b7977b03": "You again? Make it quick, I’ve got a port to run."
   },
   "Pending": "642a401ceca3224b6c770f4c",

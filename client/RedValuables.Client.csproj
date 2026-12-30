@@ -5,7 +5,7 @@
     <AssemblyName>TheBroker.Client</AssemblyName>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <DebugType>None</DebugType>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <!-- The BepInEx folder of an SPT 5.0 install that has been started once -->
@@ -41,6 +41,6 @@
     <Reference Include="$(BepInEx)/interop/Sirenix.Serialization.dll" Private="false" />
   </ItemGroup>
   <ItemGroup>
-    <None Update="red_found.wav;menu_background.jpg;goggles_talbot.png;broker_idle.webm;broker_talk.webm;voice/*.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="red_found.wav;menu_background.jpg;goggles_talbot.png;goggles_hunters.png;broker_idle.webm;broker_talk.webm;voice/*.wav" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
