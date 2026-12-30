@@ -1,0 +1,4838 @@
+{
+ "Waits": [
+  {
+   "Quest": "449ce6af22f8a9edcffd778c",
+   "Call": "773dd203b960fcc450870050"
+  },
+  {
+   "Quest": "bd755826874c48da05f6d2ab",
+   "Call": "8c377ec4d9704a551723c903"
+  },
+  {
+   "Quest": "b5ad86a9e89f108c3a5f4ef9",
+   "Call": "6703d9534b08d109d5db1e96"
+  },
+  {
+   "Quest": "59924cff548889b0d33e1408",
+   "Call": "d8e68dc2c7037d4d672a431f"
+  },
+  {
+   "Quest": "85ca84c9d2788161e01f647c",
+   "Call": "73cf7c2b3e92f70b2e6cadd6"
+  },
+  {
+   "Quest": "88ff629a3c08da012b10c96c",
+   "Call": "73cf7c2b3e92f70b2e6cadd6"
+  }
+ ],
+ "Rests": [
+  {
+   "Part": "394b657809e6024bb9cd85c6",
+   "Call": "8c377ec4d9704a551723c903",
+   "Next": "cc3c5b800e6bd71153789113",
+   "Passed": "a7863224708fd1980ef8ab5e"
+  }
+ ],
+ "Extras": [
+  {
+   "Id": "2bd0317a39c00068e9b412c8",
+   "From": "59faff1d86f7746c51718c9c",
+   "Name": "Unit ledger",
+   "ShortName": "Ledger",
+   "Description": "A heavy blue TerraGroup journal with a combination lock on the strap. Every line holds a piece, a date and a name. The Broker said not to open it.",
+   "Price": 30000,
+   "Look": "6707cef3571b50abc703b64f"
+  },
+  {
+   "Id": "e23aae55bc47f2d5c6c8e7e1",
+   "From": "590c621186f774138d11ea29",
+   "Name": "Hunter's flash drive",
+   "ShortName": "Drive H",
+   "Description": "An encrypted flash drive that one of the hunters had on him. The computer in the Intelligence Center can decode it.",
+   "Price": 20000
+  },
+  {
+   "Id": "fbd6d454fdbf1b649b857bbd",
+   "From": "68d3041818d70f97e704ad7b",
+   "Name": "Decoded messages",
+   "ShortName": "Messages",
+   "Description": "What was on the drive of the hunters, printed out.",
+   "Price": 5000
+  },
+  {
+   "Id": "6d6afbf913731c36d8e15872",
+   "From": "59faff1d86f7746c51718c9c",
+   "Name": "Worn hunter's tag",
+   "ShortName": "Worn tag",
+   "Description": "A blackened tag like those the hunters wear, but far older. The edges are worn smooth, and somebody has scratched out the name with great care.",
+   "Price": 25000,
+   "Look": "6a461c41ec88c6b9a509fb17"
+  },
+  {
+   "Id": "82b3af7410c8b3d9c05a6c9f",
+   "From": "67a9ea004fb4a4a8a00d2828",
+   "Name": "The Broker's mask",
+   "ShortName": "Broker",
+   "Description": "A black balaclava with a skull and red lines, the only one of its kind. He wore it while there were still people looking for him. It fits a trophy place in the Hall of Fame, and it can be worn, but nobody will believe you.",
+   "Price": 250000,
+   "Trophy": true,
+   "Red": true,
+   "Bundle": "assets/content/items/barter/redvaluables/item_broker_mask.bundle"
+  },
+  {
+   "Id": "d77d4a74da2a2e768f0a4d4a",
+   "From": "68df97792e6cd294e908d1e9",
+   "Name": "The Hunting Party poster",
+   "ShortName": "Poster",
+   "Description": "A poster of the unit that never officially existed. The Broker kept it for nine years, so that he would not forget what he walked out of. It can be hung on a wall in the Hideout.",
+   "Price": 60000,
+   "Bundle": "assets/content/items/barter/redvaluables/item_hunting_party_poster.bundle"
+  },
+  {
+   "Id": "8506ddf91d5a79049166daca",
+   "From": "6530e8587cbfc1e309011e37",
+   "Name": "Talbot's mask",
+   "ShortName": "Talbot",
+   "Description": "A red balaclava with a skull painted across half of it. The leader of the hunters wore it, so that the others always knew whom to follow.",
+   "Price": 200000,
+   "Red": true
+  },
+  {
+   "Id": "18c5baac469c770f7bcc4f9e",
+   "From": "65290f395ae2ae97b80fdf2d",
+   "Name": "SIG MCX-SPEAR 6.8x51 assault rifle (Talbot)",
+   "ShortName": "SPEAR T",
+   "Description": "The rifle of the leader of the hunters. Somebody spent weeks on it, and Talbot never carried anything else.",
+   "Price": 900000,
+   "Preset": true
+  },
+  {
+   "Id": "e7c89f95d64ec21af4023c62",
+   "From": "69cfef0d6242b966d40803e7",
+   "Name": "FORT Redut-M body armor (Talbot)",
+   "ShortName": "Redut-M T",
+   "Description": "Body armour reworked by hand for one man, with the best plates TerraGroup could buy.",
+   "Price": 650000
+  },
+  {
+   "Id": "89be3aad1076d61dd4e980ab",
+   "From": "5a154d5cfcdbcb001a3b00da",
+   "Name": "Ops-Core FAST MT Super High Cut helmet (Talbot)",
+   "ShortName": "FAST T",
+   "Description": "A high cut helmet, reworked by the same hands as the rest of his armour.",
+   "Price": 220000
+  },
+  {
+   "Id": "cd8de4ab6e4cb9a870d030d2",
+   "From": "5c0558060db834001b735271",
+   "Name": "L3Harris GPNVG-18 night vision goggles (Talbot's)",
+   "ShortName": "GPNVG-T",
+   "Description": "Black GPNVG-18 goggles with red lenses and a red picture. Only the leader of the hunters ever wore red. Switched on in a raid, they pick up whether there is any contraband in it.",
+   "Price": 260000,
+   "Color": [
+    255,
+    62,
+    48
+   ],
+   "Bright": 1.3
+  }
+ ],
+ "AchievementId": "c45c95606e9bcaad5d58a18b",
+ "Endings": [
+  {
+   "Variable": "8a270883129d563bf0095337",
+   "Value": 1,
+   "Call": "ed3b5400817b0814ff9dfc44",
+   "AchievementId": "8fabdd4d403c3a55c0eead14",
+   "Condition": "b9b59f005513586dbe4949c2",
+   "Image": "ending_open.png"
+  },
+  {
+   "Variable": "8a270883129d563bf0095337",
+   "Value": 2,
+   "Call": "ed3b5400817b0814ff9dfc44",
+   "AchievementId": "fa56834149e317d175fd47f5",
+   "Condition": "1fdf89a42ff8df50cb5e5c4c",
+   "Image": "ending_burn.png"
+  },
+  {
+   "Variable": "8a270883129d563bf0095337",
+   "Value": 3,
+   "Call": "ed3b5400817b0814ff9dfc44",
+   "AchievementId": "ef46e00367668e1e1cfa6583",
+   "Condition": "b0d660bdaad168018a7f0959",
+   "Image": "ending_keep.png"
+  }
+ ],
+ "ChapterId": "902452c1a187b79f06024d8d",
+ "IconId": "83c614ee1434dd4a9acc352b",
+ "Quests": [
+  {
+   "_id": "73ffa22caa6fcb3cab6a4edf",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "73ffa22caa6fcb3cab6a4edf name",
+   "description": "73ffa22caa6fcb3cab6a4edf description",
+   "note": "73ffa22caa6fcb3cab6a4edf note",
+   "successMessageText": "73ffa22caa6fcb3cab6a4edf successMessageText",
+   "startedMessageText": "73ffa22caa6fcb3cab6a4edf startedMessageText",
+   "failMessageText": "73ffa22caa6fcb3cab6a4edf failMessageText",
+   "changeQuestMessageText": "73ffa22caa6fcb3cab6a4edf changeQuestMessageText",
+   "acceptPlayerMessage": "73ffa22caa6fcb3cab6a4edf acceptPlayerMessage",
+   "declinePlayerMessage": "73ffa22caa6fcb3cab6a4edf declinePlayerMessage",
+   "completePlayerMessage": "73ffa22caa6fcb3cab6a4edf completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": "9468e5a8c39816d82700db7b",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "321efdab5ca6bd8b9520c1da",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "e83f761819d093b6b11e6adc",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "b7a901bdf89153adb0bd65ef",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "757656c32207e2b28cd58c6c",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "73ffa22caa6fcb3cab6a4edf whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "148e2e5b6f670c7be39ff7e0",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "148e2e5b6f670c7be39ff7e0 name",
+   "description": "148e2e5b6f670c7be39ff7e0 description",
+   "note": "148e2e5b6f670c7be39ff7e0 note",
+   "successMessageText": "148e2e5b6f670c7be39ff7e0 successMessageText",
+   "startedMessageText": "148e2e5b6f670c7be39ff7e0 startedMessageText",
+   "failMessageText": "148e2e5b6f670c7be39ff7e0 failMessageText",
+   "changeQuestMessageText": "148e2e5b6f670c7be39ff7e0 changeQuestMessageText",
+   "acceptPlayerMessage": "148e2e5b6f670c7be39ff7e0 acceptPlayerMessage",
+   "declinePlayerMessage": "148e2e5b6f670c7be39ff7e0 declinePlayerMessage",
+   "completePlayerMessage": "148e2e5b6f670c7be39ff7e0 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "56f40101d2720b2a4d8b45d6",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Exploration",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "e848e7360843df19028ca9d1",
+    "Success": "67495e637a697846f34b5c8d",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "4c0cd0b6c47ac7d53408bde1",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "73ffa22caa6fcb3cab6a4edf",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "7f346a6765ac5c80c32b690c",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [
+       {
+        "id": "5c47c372ccc5d9e56d69aaaf",
+        "target": "c5c8c26248f21e067d80192c",
+        "conditionType": "CompleteCondition"
+       }
+      ],
+      "value": 1,
+      "type": "Completion",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "efa490f3a6f1e6734b02f167",
+       "conditions": [
+        {
+         "id": "4691f7082ee9894714b5737e",
+         "dynamicLocale": false,
+         "conditionType": "ExitStatus",
+         "status": [
+          "Survived",
+          "Runner",
+          "Transit"
+         ]
+        },
+        {
+         "id": "b53930c67efce213ef38cbc8",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "c5c8c26248f21e067d80192c",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [],
+      "value": 1,
+      "type": "Discover",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "fdce5dd7c7dffbaddcefb49a",
+       "conditions": [
+        {
+         "id": "c96ff193fdcd47c3b54713d2",
+         "dynamicLocale": false,
+         "conditionType": "VisitPlace",
+         "target": "gazel",
+         "value": 1
+        }
+       ]
+      }
+     },
+     {
+      "id": "f89637551cef001d8ee68454",
+      "index": 2,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [],
+      "value": 1,
+      "type": "Discover",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "d4b9422726a6991329b45987",
+       "conditions": [
+        {
+         "id": "b9605c360c3122323034aa02",
+         "dynamicLocale": false,
+         "conditionType": "VisitPlace",
+         "target": "place_SADOVOD_03",
+         "value": 1
+        }
+       ]
+      }
+     },
+     {
+      "id": "d652540ca1f3231d1f19603a",
+      "index": 3,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [],
+      "value": 1,
+      "type": "Discover",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "7b7b3618ccca800e86ac6535",
+       "conditions": [
+        {
+         "id": "4105c1baedeb1a183a61c650",
+         "dynamicLocale": false,
+         "conditionType": "VisitPlace",
+         "target": "vaz_feld",
+         "value": 1
+        }
+       ]
+      }
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [
+     {
+      "id": "c9c9b89e798b7bf1866166db",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 80000
+     },
+     {
+      "id": "95373cab92e1d4c0039bfc80",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.02,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "aa226476cf09959e00ec522e",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "2440265c72f319faddafbe92",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "2440265c72f319faddafbe92",
+        "_tpl": "d6b64db926a5dd155261540a",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "449ce6af22f8a9edcffd778c",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "449ce6af22f8a9edcffd778c name",
+   "description": "449ce6af22f8a9edcffd778c description",
+   "note": "449ce6af22f8a9edcffd778c note",
+   "successMessageText": "449ce6af22f8a9edcffd778c successMessageText",
+   "startedMessageText": "449ce6af22f8a9edcffd778c startedMessageText",
+   "failMessageText": "449ce6af22f8a9edcffd778c failMessageText",
+   "changeQuestMessageText": "449ce6af22f8a9edcffd778c changeQuestMessageText",
+   "acceptPlayerMessage": "449ce6af22f8a9edcffd778c acceptPlayerMessage",
+   "declinePlayerMessage": "449ce6af22f8a9edcffd778c declinePlayerMessage",
+   "completePlayerMessage": "449ce6af22f8a9edcffd778c completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "31c2a44aea63806fd5bbea1b",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "148e2e5b6f670c7be39ff7e0",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "ecbacee17d63139f8af38f9d",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "119cd6631069c98dc5cbb6e1",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "773dd203b960fcc450870050",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "773dd203b960fcc450870050 name",
+   "description": "773dd203b960fcc450870050 description",
+   "note": "773dd203b960fcc450870050 note",
+   "successMessageText": "773dd203b960fcc450870050 successMessageText",
+   "startedMessageText": "773dd203b960fcc450870050 startedMessageText",
+   "failMessageText": "773dd203b960fcc450870050 failMessageText",
+   "changeQuestMessageText": "773dd203b960fcc450870050 changeQuestMessageText",
+   "acceptPlayerMessage": "773dd203b960fcc450870050 acceptPlayerMessage",
+   "declinePlayerMessage": "773dd203b960fcc450870050 declinePlayerMessage",
+   "completePlayerMessage": "773dd203b960fcc450870050 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "1f71f804cad2d4adae03fefb",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "148e2e5b6f670c7be39ff7e0",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "a44f7d78f5180d7009c98b65",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "73ffa22caa6fcb3cab6a4edf",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "bbc12b24cf0c8321cecaefa0",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "119cd6631069c98dc5cbb6e1",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "773dd203b960fcc450870050 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "394b657809e6024bb9cd85c6",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "394b657809e6024bb9cd85c6 name",
+   "description": "394b657809e6024bb9cd85c6 description",
+   "note": "394b657809e6024bb9cd85c6 note",
+   "successMessageText": "394b657809e6024bb9cd85c6 successMessageText",
+   "startedMessageText": "394b657809e6024bb9cd85c6 startedMessageText",
+   "failMessageText": "394b657809e6024bb9cd85c6 failMessageText",
+   "changeQuestMessageText": "394b657809e6024bb9cd85c6 changeQuestMessageText",
+   "acceptPlayerMessage": "394b657809e6024bb9cd85c6 acceptPlayerMessage",
+   "declinePlayerMessage": "394b657809e6024bb9cd85c6 declinePlayerMessage",
+   "completePlayerMessage": "394b657809e6024bb9cd85c6 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "5704e3c2d2720bac5b8b4567",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Completion",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "520c626cd26c8d5c979166a7",
+    "Success": "c982e309df1c834839398938",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "255ed6882a431ef5fd07420b",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "773dd203b960fcc450870050",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "01ca3c4994b1c9798adc80e7",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [
+       {
+        "id": "4687248565abc505a6bd1472",
+        "target": "59e0182b1ebad31839a6bf3f",
+        "conditionType": "CompleteCondition"
+       }
+      ],
+      "value": 1,
+      "type": "Completion",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "58e1ef52fbc85c8ea639d146",
+       "conditions": [
+        {
+         "id": "6a85a7db4d424dc4b855d0c8",
+         "dynamicLocale": false,
+         "conditionType": "ExitStatus",
+         "status": [
+          "Survived",
+          "Runner",
+          "Transit"
+         ]
+        },
+        {
+         "id": "18657e3f3bcfa16faca80b42",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "Woods"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "59e0182b1ebad31839a6bf3f",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "LeaveItemAtLocation",
+      "visibilityConditions": [],
+      "target": [
+       "590c621186f774138d11ea29"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "plantTime": 10,
+      "isEncoded": false,
+      "zoneIds": [
+       "place_THX_15"
+      ]
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [
+     {
+      "id": "9cbdf171f469c1206f1802d7",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 100000
+     },
+     {
+      "id": "ff64f9b9fdca92f20b133af0",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.03,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "cc4bf0893d9e67a6f997dff4",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "42765ce2c82b07fb28489337",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "42765ce2c82b07fb28489337",
+        "_tpl": "9e830caa0c1c4c0fbe6b66f1",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "bd755826874c48da05f6d2ab",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "bd755826874c48da05f6d2ab name",
+   "description": "bd755826874c48da05f6d2ab description",
+   "note": "bd755826874c48da05f6d2ab note",
+   "successMessageText": "bd755826874c48da05f6d2ab successMessageText",
+   "startedMessageText": "bd755826874c48da05f6d2ab startedMessageText",
+   "failMessageText": "bd755826874c48da05f6d2ab failMessageText",
+   "changeQuestMessageText": "bd755826874c48da05f6d2ab changeQuestMessageText",
+   "acceptPlayerMessage": "bd755826874c48da05f6d2ab acceptPlayerMessage",
+   "declinePlayerMessage": "bd755826874c48da05f6d2ab declinePlayerMessage",
+   "completePlayerMessage": "bd755826874c48da05f6d2ab completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "f0d601e5df2492074b7d5a79",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "394b657809e6024bb9cd85c6",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "aedd76830d4389a188fdbd1c",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "28f4482d9c4a468855b655b1",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "8c377ec4d9704a551723c903",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "8c377ec4d9704a551723c903 name",
+   "description": "8c377ec4d9704a551723c903 description",
+   "note": "8c377ec4d9704a551723c903 note",
+   "successMessageText": "8c377ec4d9704a551723c903 successMessageText",
+   "startedMessageText": "8c377ec4d9704a551723c903 startedMessageText",
+   "failMessageText": "8c377ec4d9704a551723c903 failMessageText",
+   "changeQuestMessageText": "8c377ec4d9704a551723c903 changeQuestMessageText",
+   "acceptPlayerMessage": "8c377ec4d9704a551723c903 acceptPlayerMessage",
+   "declinePlayerMessage": "8c377ec4d9704a551723c903 declinePlayerMessage",
+   "completePlayerMessage": "8c377ec4d9704a551723c903 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "70de41e60fc3a182aba61e57",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "394b657809e6024bb9cd85c6",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "d51e86b9b57f44f584a236d1",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "773dd203b960fcc450870050",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "3243cda7458f4eacfb42475f",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "28f4482d9c4a468855b655b1",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "8c377ec4d9704a551723c903 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "cc3c5b800e6bd71153789113",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "cc3c5b800e6bd71153789113 name",
+   "description": "cc3c5b800e6bd71153789113 description",
+   "note": "cc3c5b800e6bd71153789113 note",
+   "successMessageText": "cc3c5b800e6bd71153789113 successMessageText",
+   "startedMessageText": "cc3c5b800e6bd71153789113 startedMessageText",
+   "failMessageText": "cc3c5b800e6bd71153789113 failMessageText",
+   "changeQuestMessageText": "cc3c5b800e6bd71153789113 changeQuestMessageText",
+   "acceptPlayerMessage": "cc3c5b800e6bd71153789113 acceptPlayerMessage",
+   "declinePlayerMessage": "cc3c5b800e6bd71153789113 declinePlayerMessage",
+   "completePlayerMessage": "cc3c5b800e6bd71153789113 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Elimination",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "b5bd0d4a3e4a8baa1117e50a",
+    "Success": "a87aa5da90f565ef6bde4334",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "ea30d49f8c2800b5a3062bb6",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "8c377ec4d9704a551723c903",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "92fcc53b4f83b02a7b8c1cfb",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "HandoverItem",
+      "visibilityConditions": [],
+      "target": [
+       "e73201cddcf9039f3f83242d"
+      ],
+      "value": 2,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "isEncoded": false
+     },
+     {
+      "id": "0492efd4cb5f8a6a5706c8ca",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [],
+      "value": 3,
+      "type": "Elimination",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "d332987fd2e87441c11571c8",
+       "conditions": [
+        {
+         "id": "3ed9b64c5fe65781c15e069c",
+         "dynamicLocale": false,
+         "conditionType": "Kills",
+         "target": "Savage",
+         "compareMethod": ">=",
+         "value": 1,
+         "weapon": [],
+         "distance": {
+          "value": 0,
+          "compareMethod": ">="
+         },
+         "weaponModsInclusive": [],
+         "weaponModsExclusive": [],
+         "enemyEquipmentInclusive": [],
+         "enemyEquipmentExclusive": [],
+         "weaponCaliber": [],
+         "savageRole": [
+          "pmcBotBlackDiv"
+         ],
+         "bodyPart": [],
+         "daytime": {
+          "from": 0,
+          "to": 0
+         },
+         "enemyHealthEffects": [],
+         "enemyHealthBuffs": [],
+         "resetOnSessionEnd": false
+        },
+        {
+         "id": "380b5b5126432bc398f6ed13",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap",
+          "factory4_day",
+          "factory4_night",
+          "Interchange",
+          "laboratory",
+          "Lighthouse",
+          "RezervBase",
+          "Sandbox_high",
+          "Shoreline",
+          "TarkovStreets",
+          "Woods"
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [
+     {
+      "id": "055a37f23285d86158558522",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "00a15586d238f079a59d452a",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "00a15586d238f079a59d452a",
+        "_tpl": "5c0e534186f7747fa1419867",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Success": [
+     {
+      "id": "a52fe23570dcbfbe8cba8e9f",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 140000
+     },
+     {
+      "id": "78e4785825f34541f34f4132",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.05,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "0ca4d7cd56678dec357f6ed6",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "813779854c49923d5778fdae",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "813779854c49923d5778fdae",
+        "_tpl": "ef33ae29f5d286b2626e458d",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "dbe2295d478d12bad5038940",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "dbe2295d478d12bad5038940 name",
+   "description": "dbe2295d478d12bad5038940 description",
+   "note": "dbe2295d478d12bad5038940 note",
+   "successMessageText": "dbe2295d478d12bad5038940 successMessageText",
+   "startedMessageText": "dbe2295d478d12bad5038940 startedMessageText",
+   "failMessageText": "dbe2295d478d12bad5038940 failMessageText",
+   "changeQuestMessageText": "dbe2295d478d12bad5038940 changeQuestMessageText",
+   "acceptPlayerMessage": "dbe2295d478d12bad5038940 acceptPlayerMessage",
+   "declinePlayerMessage": "dbe2295d478d12bad5038940 declinePlayerMessage",
+   "completePlayerMessage": "dbe2295d478d12bad5038940 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": "e9f985619b257d4754d37335",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "fb4c0668ad6f8c24f3252822",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "cc3c5b800e6bd71153789113",
+      "status": [
+       2,
+       3,
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "528c545302a7efc49576499e",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "8c377ec4d9704a551723c903",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "3e88c3f44ec22635c683b1dd",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "2ececb801b27ac5a2914c406",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "dbe2295d478d12bad5038940 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "b5ad86a9e89f108c3a5f4ef9",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "b5ad86a9e89f108c3a5f4ef9 name",
+   "description": "b5ad86a9e89f108c3a5f4ef9 description",
+   "note": "b5ad86a9e89f108c3a5f4ef9 note",
+   "successMessageText": "b5ad86a9e89f108c3a5f4ef9 successMessageText",
+   "startedMessageText": "b5ad86a9e89f108c3a5f4ef9 startedMessageText",
+   "failMessageText": "b5ad86a9e89f108c3a5f4ef9 failMessageText",
+   "changeQuestMessageText": "b5ad86a9e89f108c3a5f4ef9 changeQuestMessageText",
+   "acceptPlayerMessage": "b5ad86a9e89f108c3a5f4ef9 acceptPlayerMessage",
+   "declinePlayerMessage": "b5ad86a9e89f108c3a5f4ef9 declinePlayerMessage",
+   "completePlayerMessage": "b5ad86a9e89f108c3a5f4ef9 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "3ee1b70d2c12b3a7952dda46",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "dbe2295d478d12bad5038940",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "8482bbb2f4e0569059ec4cf7",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "cb94c5f34aca001f0686dadf",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "6703d9534b08d109d5db1e96",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "6703d9534b08d109d5db1e96 name",
+   "description": "6703d9534b08d109d5db1e96 description",
+   "note": "6703d9534b08d109d5db1e96 note",
+   "successMessageText": "6703d9534b08d109d5db1e96 successMessageText",
+   "startedMessageText": "6703d9534b08d109d5db1e96 startedMessageText",
+   "failMessageText": "6703d9534b08d109d5db1e96 failMessageText",
+   "changeQuestMessageText": "6703d9534b08d109d5db1e96 changeQuestMessageText",
+   "acceptPlayerMessage": "6703d9534b08d109d5db1e96 acceptPlayerMessage",
+   "declinePlayerMessage": "6703d9534b08d109d5db1e96 declinePlayerMessage",
+   "completePlayerMessage": "6703d9534b08d109d5db1e96 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "6a164c13d7826605ed480201",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "cc3c5b800e6bd71153789113",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "325879502a0ddb05cbdb3f30",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "dbe2295d478d12bad5038940",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "b4f54d101bd25dba9d3b2a73",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "8c377ec4d9704a551723c903",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "5e6882f094e9fde21df17916",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "cb94c5f34aca001f0686dadf",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "6703d9534b08d109d5db1e96 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "58456fcd66bac873fdea1a90",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "58456fcd66bac873fdea1a90 name",
+   "description": "58456fcd66bac873fdea1a90 description",
+   "note": "58456fcd66bac873fdea1a90 note",
+   "successMessageText": "58456fcd66bac873fdea1a90 successMessageText",
+   "startedMessageText": "58456fcd66bac873fdea1a90 startedMessageText",
+   "failMessageText": "58456fcd66bac873fdea1a90 failMessageText",
+   "changeQuestMessageText": "58456fcd66bac873fdea1a90 changeQuestMessageText",
+   "acceptPlayerMessage": "58456fcd66bac873fdea1a90 acceptPlayerMessage",
+   "declinePlayerMessage": "58456fcd66bac873fdea1a90 declinePlayerMessage",
+   "completePlayerMessage": "58456fcd66bac873fdea1a90 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Completion",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "a0bd59979817a6bf378eeb34",
+    "Success": "30bb566e8c763cfbb844a73a",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "f222b20d1152f69899691988",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "6703d9534b08d109d5db1e96",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "e0fad0ae11c25ed59558f415",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "HandoverItem",
+      "visibilityConditions": [],
+      "target": [
+       "2bd0317a39c00068e9b412c8"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "isEncoded": false
+     },
+     {
+      "id": "b5e83f4404e2a69ab95a93ac",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CompletableItem",
+      "visibilityConditions": [],
+      "target": "50e7840b5e049a8bfad13767",
+      "isCompleted": true
+     },
+     {
+      "id": "56c6598f91f17751a6a672a3",
+      "index": 2,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CompletableItem",
+      "visibilityConditions": [],
+      "target": "0d870b0fb837da37d9aff159",
+      "isCompleted": true
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [
+     {
+      "id": "a59300203d3d2784de454830",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 160000
+     },
+     {
+      "id": "c5df9e72e2d2af4a4b9a6e76",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.05,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "ac4f9abd40428171175d6f2c",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "4e54473f607a991f4605ada4",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "4e54473f607a991f4605ada4",
+        "_tpl": "5c94bbff86f7747ee735c08f",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "f28c8e464ed02b60a777c3a0",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "f28c8e464ed02b60a777c3a0 name",
+   "description": "f28c8e464ed02b60a777c3a0 description",
+   "note": "f28c8e464ed02b60a777c3a0 note",
+   "successMessageText": "f28c8e464ed02b60a777c3a0 successMessageText",
+   "startedMessageText": "f28c8e464ed02b60a777c3a0 startedMessageText",
+   "failMessageText": "f28c8e464ed02b60a777c3a0 failMessageText",
+   "changeQuestMessageText": "f28c8e464ed02b60a777c3a0 changeQuestMessageText",
+   "acceptPlayerMessage": "f28c8e464ed02b60a777c3a0 acceptPlayerMessage",
+   "declinePlayerMessage": "f28c8e464ed02b60a777c3a0 declinePlayerMessage",
+   "completePlayerMessage": "f28c8e464ed02b60a777c3a0 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "d86f2f4c621746e9975bc636",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "58456fcd66bac873fdea1a90",
+      "status": [
+       2,
+       3,
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "10130795a8a3880066ff0c6a",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "6703d9534b08d109d5db1e96",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "ad50bf41527a94b174e2d6f3",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "f084c355fae7b792a3378c7e",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "f28c8e464ed02b60a777c3a0 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "59924cff548889b0d33e1408",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "59924cff548889b0d33e1408 name",
+   "description": "59924cff548889b0d33e1408 description",
+   "note": "59924cff548889b0d33e1408 note",
+   "successMessageText": "59924cff548889b0d33e1408 successMessageText",
+   "startedMessageText": "59924cff548889b0d33e1408 startedMessageText",
+   "failMessageText": "59924cff548889b0d33e1408 failMessageText",
+   "changeQuestMessageText": "59924cff548889b0d33e1408 changeQuestMessageText",
+   "acceptPlayerMessage": "59924cff548889b0d33e1408 acceptPlayerMessage",
+   "declinePlayerMessage": "59924cff548889b0d33e1408 declinePlayerMessage",
+   "completePlayerMessage": "59924cff548889b0d33e1408 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "62fb21908a3506bbc4cff134",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "f28c8e464ed02b60a777c3a0",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "7125de5350a4eecae6baf051",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "846da9ca2c2392cf574c9087",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "d8e68dc2c7037d4d672a431f",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "d8e68dc2c7037d4d672a431f name",
+   "description": "d8e68dc2c7037d4d672a431f description",
+   "note": "d8e68dc2c7037d4d672a431f note",
+   "successMessageText": "d8e68dc2c7037d4d672a431f successMessageText",
+   "startedMessageText": "d8e68dc2c7037d4d672a431f startedMessageText",
+   "failMessageText": "d8e68dc2c7037d4d672a431f failMessageText",
+   "changeQuestMessageText": "d8e68dc2c7037d4d672a431f changeQuestMessageText",
+   "acceptPlayerMessage": "d8e68dc2c7037d4d672a431f acceptPlayerMessage",
+   "declinePlayerMessage": "d8e68dc2c7037d4d672a431f declinePlayerMessage",
+   "completePlayerMessage": "d8e68dc2c7037d4d672a431f completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "0a3c05d557373e2651bcc2c4",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "58456fcd66bac873fdea1a90",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "988a5e1a37998976d7890c4a",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "f28c8e464ed02b60a777c3a0",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "79599322b0812dc24c70d333",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "846da9ca2c2392cf574c9087",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "d8e68dc2c7037d4d672a431f whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "33eb24e1621657698d8b5b62",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "33eb24e1621657698d8b5b62 name",
+   "description": "33eb24e1621657698d8b5b62 description",
+   "note": "33eb24e1621657698d8b5b62 note",
+   "successMessageText": "33eb24e1621657698d8b5b62 successMessageText",
+   "startedMessageText": "33eb24e1621657698d8b5b62 startedMessageText",
+   "failMessageText": "33eb24e1621657698d8b5b62 failMessageText",
+   "changeQuestMessageText": "33eb24e1621657698d8b5b62 changeQuestMessageText",
+   "acceptPlayerMessage": "33eb24e1621657698d8b5b62 acceptPlayerMessage",
+   "declinePlayerMessage": "33eb24e1621657698d8b5b62 declinePlayerMessage",
+   "completePlayerMessage": "33eb24e1621657698d8b5b62 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "56f40101d2720b2a4d8b45d6",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Elimination",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "bef99c5e5e82efa022b45c52",
+    "Success": "008ebcca76fb42a7cf06f312",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "f651cda053c1f20131cc4bf6",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "d8e68dc2c7037d4d672a431f",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "e1dac1573e16355bd50726e2",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [
+       {
+        "id": "346d51946a83f3eef8665ebb",
+        "target": "6d4a1c7c1d5b054b294bae66",
+        "conditionType": "CompleteCondition"
+       }
+      ],
+      "value": 1,
+      "type": "Completion",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "a3a2476216a63a34b10f062b",
+       "conditions": [
+        {
+         "id": "c040f097e703f5b5f3b49da9",
+         "dynamicLocale": false,
+         "conditionType": "ExitStatus",
+         "status": [
+          "Survived",
+          "Runner",
+          "Transit"
+         ]
+        },
+        {
+         "id": "2e0b4007af472f6f6dbcfc4c",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "bb30efd8c15d1ac2ccf8f210",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "FindItem",
+      "visibilityConditions": [
+       {
+        "id": "33dd3cf9cf8a693837e3f7b6",
+        "target": "f36c3ad074e713c92bd0bcea",
+        "conditionType": "CompleteCondition"
+       }
+      ],
+      "target": [
+       "e23aae55bc47f2d5c6c8e7e1"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "countInRaid": false,
+      "isEncoded": false
+     },
+     {
+      "id": "6d4a1c7c1d5b054b294bae66",
+      "index": 2,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [
+       {
+        "id": "61fa3a2b7dc77bca660918a1",
+        "target": "f36c3ad074e713c92bd0bcea",
+        "conditionType": "CompleteCondition"
+       }
+      ],
+      "value": 2,
+      "type": "Elimination",
+      "oneSessionOnly": true,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "4b5627de3112c6cf29316f00",
+       "conditions": [
+        {
+         "id": "73db7f4093d217441ad66eb7",
+         "dynamicLocale": false,
+         "conditionType": "Kills",
+         "target": "Savage",
+         "compareMethod": ">=",
+         "value": 1,
+         "weapon": [],
+         "distance": {
+          "value": 0,
+          "compareMethod": ">="
+         },
+         "weaponModsInclusive": [],
+         "weaponModsExclusive": [],
+         "enemyEquipmentInclusive": [],
+         "enemyEquipmentExclusive": [],
+         "weaponCaliber": [],
+         "savageRole": [
+          "pmcBotBlackDiv"
+         ],
+         "bodyPart": [],
+         "daytime": {
+          "from": 0,
+          "to": 0
+         },
+         "enemyHealthEffects": [],
+         "enemyHealthBuffs": [],
+         "resetOnSessionEnd": false
+        },
+        {
+         "id": "6cc107c46487d5e0fe03a360",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap",
+          "factory4_day",
+          "factory4_night",
+          "Interchange",
+          "laboratory",
+          "Lighthouse",
+          "RezervBase",
+          "Sandbox_high",
+          "Shoreline",
+          "TarkovStreets",
+          "Woods"
+         ]
+        },
+        {
+         "id": "c09961d4f484082da3f53cce",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "f36c3ad074e713c92bd0bcea",
+      "index": 3,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "LeaveItemAtLocation",
+      "visibilityConditions": [],
+      "target": [
+       "0a0e7969862fa5b33b90e031",
+       "dd0c4e0617b9d08856323794",
+       "2160ebdb2954cf8f5fd561d8",
+       "1365de80232ca316d21e9b9e",
+       "27d1c6c5af79a825b90db496",
+       "6dc28e1b139e98fde16fc2a0",
+       "9701e1463c11d7d5dcd3267a",
+       "c5726fd75477c3d6f788b915",
+       "a5e97a1416d9e4fba96cf7dd",
+       "7e475f954af963dfca33d661",
+       "32c4bfcb821aa448ccae8bd3",
+       "4a809e90a4c102606bc2096d",
+       "df47dd20ee67b2e5be3e90e5",
+       "47ebf02e781297419a1afc29",
+       "b096d86bd1dea3097cc29d60",
+       "cda148cac0414c22c9fa1281",
+       "22b25311771c62fcc1d713d2",
+       "9fba7c933304950081537e68",
+       "631de8cfcc2dc775edb4d477",
+       "822aa3dc9de175ff2290d6ee",
+       "d7b642c5928c90665ea12f1a",
+       "325d6068d5739e8bf18cd120",
+       "dce3840d4321a4b5a831c0af",
+       "89228dfb8ab4fd48838ee0da",
+       "aae59d48a9ecba4ec779eb76",
+       "9e830caa0c1c4c0fbe6b66f1",
+       "d6b64db926a5dd155261540a"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "plantTime": 10,
+      "isEncoded": false,
+      "zoneIds": [
+       "fuel1",
+       "fuel2",
+       "fuel3",
+       "fuel4"
+      ]
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [
+     {
+      "id": "189f31465c9269b3936718c2",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "cdbda7701a9ffcc317f3b8e4",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "cdbda7701a9ffcc317f3b8e4",
+        "_tpl": "d6b64db926a5dd155261540a",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Success": [
+     {
+      "id": "2a312fa6d0ad3225caa678af",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 200000
+     },
+     {
+      "id": "5eed5cf2cc0298174c0fb2ea",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.05,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "4d343c7310beee3a6b550cec",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "b99f470ebca4b892209dd527",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "b99f470ebca4b892209dd527",
+        "_tpl": "d6b64db926a5dd155261540a",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "88ff629a3c08da012b10c96c",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "88ff629a3c08da012b10c96c name",
+   "description": "88ff629a3c08da012b10c96c description",
+   "note": "88ff629a3c08da012b10c96c note",
+   "successMessageText": "88ff629a3c08da012b10c96c successMessageText",
+   "startedMessageText": "88ff629a3c08da012b10c96c startedMessageText",
+   "failMessageText": "88ff629a3c08da012b10c96c failMessageText",
+   "changeQuestMessageText": "88ff629a3c08da012b10c96c changeQuestMessageText",
+   "acceptPlayerMessage": "88ff629a3c08da012b10c96c acceptPlayerMessage",
+   "declinePlayerMessage": "88ff629a3c08da012b10c96c declinePlayerMessage",
+   "completePlayerMessage": "88ff629a3c08da012b10c96c completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Completion",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "d613cf56feca5d834a7203f0",
+    "Success": "4481716d51f6901f7e95f56c",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "3feaadfff3d5406c82644014",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "33eb24e1621657698d8b5b62",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "ff444674a177c08880174c65",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "FindItem",
+      "visibilityConditions": [],
+      "target": [
+       "fbd6d454fdbf1b649b857bbd"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "countInRaid": false,
+      "isEncoded": false
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [
+     {
+      "id": "859f508f66d043940a9095ad",
+      "type": "ProductionScheme",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "target": "48f270217760139b55f4facf",
+      "loyaltyLevel": 1,
+      "traderId": 11,
+      "items": [
+       {
+        "_id": "48f270217760139b55f4facf",
+        "_tpl": "fbd6d454fdbf1b649b857bbd",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Success": [],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "85ca84c9d2788161e01f647c",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "85ca84c9d2788161e01f647c name",
+   "description": "85ca84c9d2788161e01f647c description",
+   "note": "85ca84c9d2788161e01f647c note",
+   "successMessageText": "85ca84c9d2788161e01f647c successMessageText",
+   "startedMessageText": "85ca84c9d2788161e01f647c startedMessageText",
+   "failMessageText": "85ca84c9d2788161e01f647c failMessageText",
+   "changeQuestMessageText": "85ca84c9d2788161e01f647c changeQuestMessageText",
+   "acceptPlayerMessage": "85ca84c9d2788161e01f647c acceptPlayerMessage",
+   "declinePlayerMessage": "85ca84c9d2788161e01f647c declinePlayerMessage",
+   "completePlayerMessage": "85ca84c9d2788161e01f647c completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "5a4a3f731f97db39d8be751e",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "88ff629a3c08da012b10c96c",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "adcd75a23aa0fa45c74e5f58",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "HandoverItem",
+      "visibilityConditions": [],
+      "target": [
+       "fbd6d454fdbf1b649b857bbd"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "isEncoded": false
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "73cf7c2b3e92f70b2e6cadd6",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "73cf7c2b3e92f70b2e6cadd6 name",
+   "description": "73cf7c2b3e92f70b2e6cadd6 description",
+   "note": "73cf7c2b3e92f70b2e6cadd6 note",
+   "successMessageText": "73cf7c2b3e92f70b2e6cadd6 successMessageText",
+   "startedMessageText": "73cf7c2b3e92f70b2e6cadd6 startedMessageText",
+   "failMessageText": "73cf7c2b3e92f70b2e6cadd6 failMessageText",
+   "changeQuestMessageText": "73cf7c2b3e92f70b2e6cadd6 changeQuestMessageText",
+   "acceptPlayerMessage": "73cf7c2b3e92f70b2e6cadd6 acceptPlayerMessage",
+   "declinePlayerMessage": "73cf7c2b3e92f70b2e6cadd6 declinePlayerMessage",
+   "completePlayerMessage": "73cf7c2b3e92f70b2e6cadd6 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "e155b4edef725ff5f5a4686d",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "33eb24e1621657698d8b5b62",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "e37aefd89cfaff27ee16ca59",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "d8e68dc2c7037d4d672a431f",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "38ac747cb2f0f1540a196bd3",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "ead7ec22b8888e26328c54be",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "73cf7c2b3e92f70b2e6cadd6 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "42ba273a5a607f33f20de69e",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "42ba273a5a607f33f20de69e name",
+   "description": "42ba273a5a607f33f20de69e description",
+   "note": "42ba273a5a607f33f20de69e note",
+   "successMessageText": "42ba273a5a607f33f20de69e successMessageText",
+   "startedMessageText": "42ba273a5a607f33f20de69e startedMessageText",
+   "failMessageText": "42ba273a5a607f33f20de69e failMessageText",
+   "changeQuestMessageText": "42ba273a5a607f33f20de69e changeQuestMessageText",
+   "acceptPlayerMessage": "42ba273a5a607f33f20de69e acceptPlayerMessage",
+   "declinePlayerMessage": "42ba273a5a607f33f20de69e declinePlayerMessage",
+   "completePlayerMessage": "42ba273a5a607f33f20de69e completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "5b0fc42d86f7744a585f9105",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Elimination",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "95da09471824c0960981d4f3",
+    "Success": "370bbb72f2eaa3392d195083",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "e981a4abef6b9d0c4d37e011",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "73cf7c2b3e92f70b2e6cadd6",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "3eec1d815ec7a1ea74f7b0c9",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [
+       {
+        "id": "ee32b351c6d771bda38938da",
+        "target": "0d69367f32aec450810b4334",
+        "conditionType": "CompleteCondition"
+       }
+      ],
+      "value": 1,
+      "type": "Completion",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "bd78150c066902fb6900ad67",
+       "conditions": [
+        {
+         "id": "4cb5a4bf52116dbebd3a182c",
+         "dynamicLocale": false,
+         "conditionType": "ExitStatus",
+         "status": [
+          "Survived",
+          "Runner",
+          "Transit"
+         ]
+        },
+        {
+         "id": "adae318e8b5315260be26b5b",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "laboratory"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "ccb9275b4022dba902a964ff",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "FindItem",
+      "visibilityConditions": [],
+      "target": [
+       "6d6afbf913731c36d8e15872"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "countInRaid": false,
+      "isEncoded": false
+     },
+     {
+      "id": "0d69367f32aec450810b4334",
+      "index": 2,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [],
+      "value": 1,
+      "type": "Elimination",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "da5c801ee4ed5a372bc59d89",
+       "conditions": [
+        {
+         "id": "4354b27f6b0d38ac2f7e05c7",
+         "dynamicLocale": false,
+         "conditionType": "Kills",
+         "target": "Savage",
+         "compareMethod": ">=",
+         "value": 1,
+         "weapon": [],
+         "distance": {
+          "value": 0,
+          "compareMethod": ">="
+         },
+         "weaponModsInclusive": [],
+         "weaponModsExclusive": [],
+         "enemyEquipmentInclusive": [
+          [
+           "8506ddf91d5a79049166daca"
+          ],
+          [
+           "cd8de4ab6e4cb9a870d030d2"
+          ],
+          [
+           "e7c89f95d64ec21af4023c62"
+          ],
+          [
+           "89be3aad1076d61dd4e980ab"
+          ]
+         ],
+         "enemyEquipmentExclusive": [],
+         "weaponCaliber": [],
+         "savageRole": [
+          "pmcBotBlackDiv"
+         ],
+         "bodyPart": [],
+         "daytime": {
+          "from": 0,
+          "to": 0
+         },
+         "enemyHealthEffects": [],
+         "enemyHealthBuffs": [],
+         "resetOnSessionEnd": false
+        },
+        {
+         "id": "88e62eef2dc1e949e53873e7",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap",
+          "factory4_day",
+          "factory4_night",
+          "Interchange",
+          "laboratory",
+          "Lighthouse",
+          "RezervBase",
+          "Sandbox_high",
+          "Shoreline",
+          "TarkovStreets",
+          "Woods"
+         ]
+        },
+        {
+         "id": "d11d69fbb4ae07e3d3778bd9",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "laboratory"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "2d495266bd519ebb7e2f63a6",
+      "index": 3,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "CounterCreator",
+      "visibilityConditions": [],
+      "value": 4,
+      "type": "Elimination",
+      "oneSessionOnly": false,
+      "isResetOnConditionFailed": false,
+      "isNecessary": false,
+      "doNotResetIfCounterCompleted": false,
+      "completeInSeconds": 0,
+      "isNotGroupProgress": false,
+      "counter": {
+       "id": "d7f302e2e5eea6f578239f95",
+       "conditions": [
+        {
+         "id": "32e09d490fef9e60f7542922",
+         "dynamicLocale": false,
+         "conditionType": "Kills",
+         "target": "Savage",
+         "compareMethod": ">=",
+         "value": 1,
+         "weapon": [],
+         "distance": {
+          "value": 0,
+          "compareMethod": ">="
+         },
+         "weaponModsInclusive": [],
+         "weaponModsExclusive": [],
+         "enemyEquipmentInclusive": [],
+         "enemyEquipmentExclusive": [],
+         "weaponCaliber": [],
+         "savageRole": [
+          "pmcBotBlackDiv"
+         ],
+         "bodyPart": [],
+         "daytime": {
+          "from": 0,
+          "to": 0
+         },
+         "enemyHealthEffects": [],
+         "enemyHealthBuffs": [],
+         "resetOnSessionEnd": false
+        },
+        {
+         "id": "9cd87c291e9f495c7b444958",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "bigmap",
+          "factory4_day",
+          "factory4_night",
+          "Interchange",
+          "laboratory",
+          "Lighthouse",
+          "RezervBase",
+          "Sandbox_high",
+          "Shoreline",
+          "TarkovStreets",
+          "Woods"
+         ]
+        },
+        {
+         "id": "14dce64e1cd32cc0904c294f",
+         "dynamicLocale": false,
+         "conditionType": "Location",
+         "target": [
+          "laboratory"
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [
+     {
+      "id": "c38a2b2d5ad13e56827090cd",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "4d35983607c1113dc0b9399a",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "4d35983607c1113dc0b9399a",
+        "_tpl": "5c94bbff86f7747ee735c08f",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     }
+    ],
+    "Success": [
+     {
+      "id": "c506dde5c814ace6b51199f9",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 260000
+     },
+     {
+      "id": "a8045cbf6c7575797d7d6406",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.1,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "4794776c3454ce26424b400f",
+      "type": "AssortmentUnlock",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "target": "78ca51c73122172647c0b5b7",
+      "traderId": "ffd528d66af4583d83217487",
+      "loyaltyLevel": 2,
+      "items": [
+       {
+        "_id": "78ca51c73122172647c0b5b7",
+        "_tpl": "3cb405b92699f702d7805b78"
+       }
+      ]
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "ebc5924281d9de547c8eece3",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "ebc5924281d9de547c8eece3 name",
+   "description": "ebc5924281d9de547c8eece3 description",
+   "note": "ebc5924281d9de547c8eece3 note",
+   "successMessageText": "ebc5924281d9de547c8eece3 successMessageText",
+   "startedMessageText": "ebc5924281d9de547c8eece3 startedMessageText",
+   "failMessageText": "ebc5924281d9de547c8eece3 failMessageText",
+   "changeQuestMessageText": "ebc5924281d9de547c8eece3 changeQuestMessageText",
+   "acceptPlayerMessage": "ebc5924281d9de547c8eece3 acceptPlayerMessage",
+   "declinePlayerMessage": "ebc5924281d9de547c8eece3 declinePlayerMessage",
+   "completePlayerMessage": "ebc5924281d9de547c8eece3 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Completion",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": "fbb7c1ae1b9ed56c5c0b11fe",
+    "Success": "484d1903f3fe317971a2b898",
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "584ab6c30d99c84bbf5d7225",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "42ba273a5a607f33f20de69e",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "e8d13eecef44c18e0003b1ab",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "HandoverItem",
+      "visibilityConditions": [],
+      "target": [
+       "6d6afbf913731c36d8e15872"
+      ],
+      "value": 1,
+      "onlyFoundInRaid": false,
+      "dogtagLevel": 0,
+      "maxDurability": 100,
+      "minDurability": 0,
+      "isEncoded": false
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [
+     {
+      "id": "b30f7376fc16f45d0526b225",
+      "type": "Experience",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 320000
+     },
+     {
+      "id": "8bb71c7b548978c3affec901",
+      "type": "TraderStanding",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 0.2,
+      "target": "ffd528d66af4583d83217487"
+     },
+     {
+      "id": "d6f29b728144df9678da487d",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "4f83f84e192c541c1842327e",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "4f83f84e192c541c1842327e",
+        "_tpl": "82b3af7410c8b3d9c05a6c9f",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "3ad0070d8940815cbddc70d5",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "9e5bf2cb561ed416003e8a79",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "9e5bf2cb561ed416003e8a79",
+        "_tpl": "dd0c4e0617b9d08856323794",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "3720bf62816611b2247551f9",
+      "type": "Item",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "value": 1,
+      "target": "82d916637b690bb87e6f9659",
+      "findInRaid": true,
+      "isEncoded": false,
+      "isDeliverByMail": true,
+      "items": [
+       {
+        "_id": "82d916637b690bb87e6f9659",
+        "_tpl": "d77d4a74da2a2e768f0a4d4a",
+        "upd": {
+         "StackObjectsCount": 1,
+         "SpawnedInSession": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "e29c90f25fc05f61b1be3873",
+      "type": "Achievement",
+      "unknown": false,
+      "gameMode": [
+       "regular",
+       "pve",
+       "pvp-season"
+      ],
+      "availableInGameEditions": [],
+      "isHidden": false,
+      "isImportant": false,
+      "target": "c45c95606e9bcaad5d58a18b"
+     }
+    ],
+    "Fail": []
+   }
+  },
+  {
+   "_id": "ed3b5400817b0814ff9dfc44",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "ed3b5400817b0814ff9dfc44 name",
+   "description": "ed3b5400817b0814ff9dfc44 description",
+   "note": "ed3b5400817b0814ff9dfc44 note",
+   "successMessageText": "ed3b5400817b0814ff9dfc44 successMessageText",
+   "startedMessageText": "ed3b5400817b0814ff9dfc44 startedMessageText",
+   "failMessageText": "ed3b5400817b0814ff9dfc44 failMessageText",
+   "changeQuestMessageText": "ed3b5400817b0814ff9dfc44 changeQuestMessageText",
+   "acceptPlayerMessage": "ed3b5400817b0814ff9dfc44 acceptPlayerMessage",
+   "declinePlayerMessage": "ed3b5400817b0814ff9dfc44 declinePlayerMessage",
+   "completePlayerMessage": "ed3b5400817b0814ff9dfc44 completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/default.jpg",
+   "icon": "",
+   "type": "Merchant",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [
+     {
+      "id": "67b83b34303518ab996c64a4",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "ebc5924281d9de547c8eece3",
+      "status": [
+       2,
+       3,
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "31abd7ff6fb969974874d29c",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "73cf7c2b3e92f70b2e6cadd6",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "AvailableForFinish": [
+     {
+      "id": "f9f8ec458f87b9f8139dd76f",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "GlobalVariableValue",
+      "visibilityConditions": [],
+      "target": "c072c2dd6a68b486c39f92c2",
+      "compareMethod": ">=",
+      "value": 1
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   },
+   "mailSettings": {
+    "isEnabled": true,
+    "fromTraderId": "ffd528d66af4583d83217487",
+    "entryPoint": "ViaNotebook",
+    "dialogueId": "51e0417067e46bf8bd00ca17",
+    "dialogueTraderId": "ffd528d66af4583d83217487",
+    "whileAvailableMessageText": "ed3b5400817b0814ff9dfc44 whileAvailableMessageText"
+   }
+  },
+  {
+   "_id": "902452c1a187b79f06024d8d",
+   "traderId": "ffd528d66af4583d83217487",
+   "name": "902452c1a187b79f06024d8d name",
+   "description": "902452c1a187b79f06024d8d description",
+   "note": "902452c1a187b79f06024d8d note",
+   "successMessageText": "902452c1a187b79f06024d8d successMessageText",
+   "startedMessageText": "902452c1a187b79f06024d8d startedMessageText",
+   "failMessageText": "902452c1a187b79f06024d8d failMessageText",
+   "changeQuestMessageText": "902452c1a187b79f06024d8d changeQuestMessageText",
+   "acceptPlayerMessage": "902452c1a187b79f06024d8d acceptPlayerMessage",
+   "declinePlayerMessage": "902452c1a187b79f06024d8d declinePlayerMessage",
+   "completePlayerMessage": "902452c1a187b79f06024d8d completePlayerMessage",
+   "canShowNotificationsInGame": true,
+   "acceptanceAndFinishingSource": "eft",
+   "progressSource": "eft",
+   "location": "any",
+   "image": "/files/quest/icon/902452c1a187b79f06024d8d.png",
+   "icon": "/files/quest/chapters_icon/83c614ee1434dd4a9acc352b.png",
+   "type": "Completion",
+   "side": "Pmc",
+   "isStoryQuest": true,
+   "instantComplete": true,
+   "isKey": false,
+   "restartable": false,
+   "secretQuest": false,
+   "notDisplayedQuest": false,
+   "inBufferZoneOnly": false,
+   "status": 0,
+   "rankingModes": [],
+   "gameModes": [],
+   "arenaLocations": [],
+   "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+   },
+   "rewardsInfo": [],
+   "tierAccessory": 0,
+   "conditions": {
+    "AvailableForStart": [],
+    "AvailableForFinish": [
+     {
+      "id": "0efd9a8c88bfafa18a14c21c",
+      "index": 0,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "73ffa22caa6fcb3cab6a4edf",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "303a86676d932c0b626a6074",
+      "index": 1,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "148e2e5b6f670c7be39ff7e0",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "b4726d2a32f5de89341ba5c1",
+      "index": 2,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "449ce6af22f8a9edcffd778c",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "b4f7d90bc249408aa78058e3",
+      "index": 3,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "773dd203b960fcc450870050",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "7bb1b498176736e6080d5807",
+      "index": 4,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "394b657809e6024bb9cd85c6",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "fbe5b1353de0c9d27579ced7",
+      "index": 5,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "bd755826874c48da05f6d2ab",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "05e9817be219c4cc722977d7",
+      "index": 6,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "8c377ec4d9704a551723c903",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "b7a534a731c286fecd5451b3",
+      "index": 7,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "cc3c5b800e6bd71153789113",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "3f3a6677b6a6caeb065df8c9",
+      "index": 8,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "dbe2295d478d12bad5038940",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "8b56ea4ec98110335e732f62",
+      "index": 9,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "b5ad86a9e89f108c3a5f4ef9",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "0f6381e59ac5f6d82d39c6a0",
+      "index": 10,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "6703d9534b08d109d5db1e96",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "220e6d183cdd9c373ea85b3e",
+      "index": 11,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "58456fcd66bac873fdea1a90",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "6a2f81dd570c01288cb3b0a2",
+      "index": 12,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "f28c8e464ed02b60a777c3a0",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "fd97f9a73addce22e51f98bc",
+      "index": 13,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "59924cff548889b0d33e1408",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "c7248f0bbd59f12d36fa4040",
+      "index": 14,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "d8e68dc2c7037d4d672a431f",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "71be522db276e21b2fff3cc1",
+      "index": 15,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "33eb24e1621657698d8b5b62",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "506ef551c1085b306f7922da",
+      "index": 16,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "88ff629a3c08da012b10c96c",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "db41569315db778f6c104b8f",
+      "index": 17,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "85ca84c9d2788161e01f647c",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "81732def229a4c92a0372e02",
+      "index": 18,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "73cf7c2b3e92f70b2e6cadd6",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "5842dada7047e841d2db7a3e",
+      "index": 19,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "42ba273a5a607f33f20de69e",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "db422519befd0a142f4622f6",
+      "index": 20,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "ebc5924281d9de547c8eece3",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     },
+     {
+      "id": "8ad5acf9ca940f2ecbf27702",
+      "index": 21,
+      "dynamicLocale": false,
+      "globalQuestCounterId": "",
+      "parentId": "",
+      "conditionType": "Quest",
+      "visibilityConditions": [],
+      "target": "ed3b5400817b0814ff9dfc44",
+      "status": [
+       4
+      ],
+      "availableAfter": 0,
+      "dispersion": 0
+     }
+    ],
+    "Fail": [],
+    "AutoStart": []
+   },
+   "rewards": {
+    "Started": [],
+    "Success": [],
+    "Fail": []
+   }
+  }
+ ],
+ "Notes": [
+  {
+   "id": "9468e5a8c39816d82700db7b",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "e848e7360843df19028ca9d1",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "67495e637a697846f34b5c8d",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "520c626cd26c8d5c979166a7",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "c982e309df1c834839398938",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "b5bd0d4a3e4a8baa1117e50a",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "a87aa5da90f565ef6bde4334",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "e9f985619b257d4754d37335",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "a0bd59979817a6bf378eeb34",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "30bb566e8c763cfbb844a73a",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "bef99c5e5e82efa022b45c52",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "008ebcca76fb42a7cf06f312",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "d613cf56feca5d834a7203f0",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "4481716d51f6901f7e95f56c",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "95da09471824c0960981d4f3",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "370bbb72f2eaa3392d195083",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "fbb7c1ae1b9ed56c5c0b11fe",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  },
+  {
+   "id": "484d1903f3fe317971a2b898",
+   "links": {
+    "items": [],
+    "offers": [],
+    "crafts": []
+   },
+   "chapterId": "902452c1a187b79f06024d8d",
+   "conditionIds": []
+  }
+ ],
+ "Texts": {
+  "73ffa22caa6fcb3cab6a4edf whileAvailableMessageText": "I do not repeat myself, and I do not write down what matters. Sit down at the computer in your Intelligence Center. Alone.",
+  "b7a901bdf89153adb0bd65ef": "Answer The Broker",
+  "321efdab5ca6bd8b9520c1da": "",
+  "9468e5a8c39816d82700db7b questNoteText": "The Broker called me on my own laptop. A hood, four red lenses and a room full of things nobody admits to having lost.\n\nHe used to hunt contraband for a TerraGroup unit that does not exist on paper, until he vanished with what he knew. Now someone is emptying his deliveries, and he thinks he knows who. He would not say it out loud.",
+  "73ffa22caa6fcb3cab6a4edf name": "First Contact",
+  "73ffa22caa6fcb3cab6a4edf description": "",
+  "73ffa22caa6fcb3cab6a4edf note": "",
+  "73ffa22caa6fcb3cab6a4edf successMessageText": "",
+  "73ffa22caa6fcb3cab6a4edf startedMessageText": "",
+  "73ffa22caa6fcb3cab6a4edf failMessageText": "",
+  "73ffa22caa6fcb3cab6a4edf changeQuestMessageText": "",
+  "73ffa22caa6fcb3cab6a4edf acceptPlayerMessage": "",
+  "73ffa22caa6fcb3cab6a4edf declinePlayerMessage": "",
+  "73ffa22caa6fcb3cab6a4edf completePlayerMessage": "",
+  "6d4a1c7c1d5b054b294bae66": "Eliminate 2 hunters on Customs (In one raid)",
+  "2d495266bd519ebb7e2f63a6": "Eliminate 4 hunters in The Lab",
+  "0d69367f32aec450810b4334": "Eliminate Talbot",
+  "d652540ca1f3231d1f19603a": "Search the paramedic's car on Customs",
+  "f89637551cef001d8ee68454": "Search the warehouse of seized goods on Customs",
+  "c5c8c26248f21e067d80192c": "Search the transport with the chemicals on Customs",
+  "7f346a6765ac5c80c32b690c": "Survive and extract from Customs",
+  "4c0cd0b6c47ac7d53408bde1": "",
+  "e848e7360843df19028ca9d1 questNoteText": "The Broker says three deliveries of contraband came through Customs last month, and none of them arrived. One went by ambulance, one through the warehouse of seized goods, one in a chemical transport.\n\nHe wants me to look at all three, touch nothing, and tell nobody.",
+  "67495e637a697846f34b5c8d questNoteText": "All three were empty and nobody had forced a thing. Whoever took the contraband knew exactly what was inside.\n\nThe Broker wants to hear it from me, on the laptop in the Intelligence Center of my Hideout.",
+  "148e2e5b6f670c7be39ff7e0 name": "",
+  "148e2e5b6f670c7be39ff7e0 description": "",
+  "148e2e5b6f670c7be39ff7e0 note": "",
+  "148e2e5b6f670c7be39ff7e0 successMessageText": "You touched nothing, as I asked. That deserves something. Keep this one safe, you will find it on my first list.",
+  "148e2e5b6f670c7be39ff7e0 startedMessageText": "",
+  "148e2e5b6f670c7be39ff7e0 failMessageText": "",
+  "148e2e5b6f670c7be39ff7e0 changeQuestMessageText": "",
+  "148e2e5b6f670c7be39ff7e0 acceptPlayerMessage": "",
+  "148e2e5b6f670c7be39ff7e0 declinePlayerMessage": "",
+  "148e2e5b6f670c7be39ff7e0 completePlayerMessage": "",
+  "c5c8c26248f21e067d80192c_hint": "Reward: 80,000 EXP, The Broker standing +0.02, Luxury Mechanical Watch",
+  "ecbacee17d63139f8af38f9d": "Wait for The Broker to contact you",
+  "ecbacee17d63139f8af38f9d_hint": "He will be in touch",
+  "31c2a44aea63806fd5bbea1b": "",
+  "449ce6af22f8a9edcffd778c name": "",
+  "449ce6af22f8a9edcffd778c description": "",
+  "449ce6af22f8a9edcffd778c note": "",
+  "449ce6af22f8a9edcffd778c successMessageText": "",
+  "449ce6af22f8a9edcffd778c startedMessageText": "",
+  "449ce6af22f8a9edcffd778c failMessageText": "",
+  "449ce6af22f8a9edcffd778c changeQuestMessageText": "",
+  "449ce6af22f8a9edcffd778c acceptPlayerMessage": "",
+  "449ce6af22f8a9edcffd778c declinePlayerMessage": "",
+  "449ce6af22f8a9edcffd778c completePlayerMessage": "",
+  "bbc12b24cf0c8321cecaefa0": "Answer The Broker",
+  "773dd203b960fcc450870050 whileAvailableMessageText": "You made it out of Customs. Do not write anything down. Come to the laptop.",
+  "1f71f804cad2d4adae03fefb": "",
+  "a44f7d78f5180d7009c98b65": "",
+  "773dd203b960fcc450870050 name": "",
+  "773dd203b960fcc450870050 description": "",
+  "773dd203b960fcc450870050 note": "",
+  "773dd203b960fcc450870050 successMessageText": "",
+  "773dd203b960fcc450870050 startedMessageText": "",
+  "773dd203b960fcc450870050 failMessageText": "",
+  "773dd203b960fcc450870050 changeQuestMessageText": "",
+  "773dd203b960fcc450870050 acceptPlayerMessage": "",
+  "773dd203b960fcc450870050 declinePlayerMessage": "",
+  "773dd203b960fcc450870050 completePlayerMessage": "",
+  "59e0182b1ebad31839a6bf3f": "Leave a Secure Flash drive at the sawmill docks on Woods",
+  "01ca3c4994b1c9798adc80e7": "Survive and extract from Woods",
+  "255ed6882a431ef5fd07420b": "",
+  "520c626cd26c8d5c979166a7 questNoteText": "The Broker has one contact he still trusts, somewhere on Woods. They never meet. A flash drive left at the sawmill docks means: we need to talk.\n\nAny Secure Flash drive will do. The message is that it is there at all.",
+  "c982e309df1c834839398938 questNoteText": "I left the drive at the docks and got out. Nobody was there, or nobody I could see.\n\nThe contact needs time to find it. The Broker will call me once he has heard from him. Until then I go about my business.",
+  "394b657809e6024bb9cd85c6 name": "",
+  "394b657809e6024bb9cd85c6 description": "",
+  "394b657809e6024bb9cd85c6 note": "",
+  "394b657809e6024bb9cd85c6 successMessageText": "For the walk to the docks. Now you have both pieces from my first list. I do like it when somebody arrives prepared.",
+  "394b657809e6024bb9cd85c6 startedMessageText": "",
+  "394b657809e6024bb9cd85c6 failMessageText": "",
+  "394b657809e6024bb9cd85c6 changeQuestMessageText": "",
+  "394b657809e6024bb9cd85c6 acceptPlayerMessage": "",
+  "394b657809e6024bb9cd85c6 declinePlayerMessage": "",
+  "394b657809e6024bb9cd85c6 completePlayerMessage": "",
+  "59e0182b1ebad31839a6bf3f_hint": "Reward: 100,000 EXP, The Broker standing +0.03, L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
+  "aedd76830d4389a188fdbd1c": "Wait for The Broker to contact you",
+  "aedd76830d4389a188fdbd1c_hint": "His contact still has to find the drive",
+  "f0d601e5df2492074b7d5a79": "",
+  "bd755826874c48da05f6d2ab name": "",
+  "bd755826874c48da05f6d2ab description": "",
+  "bd755826874c48da05f6d2ab note": "",
+  "bd755826874c48da05f6d2ab successMessageText": "",
+  "bd755826874c48da05f6d2ab startedMessageText": "",
+  "bd755826874c48da05f6d2ab failMessageText": "",
+  "bd755826874c48da05f6d2ab changeQuestMessageText": "",
+  "bd755826874c48da05f6d2ab acceptPlayerMessage": "",
+  "bd755826874c48da05f6d2ab declinePlayerMessage": "",
+  "bd755826874c48da05f6d2ab completePlayerMessage": "",
+  "3243cda7458f4eacfb42475f": "Answer The Broker",
+  "8c377ec4d9704a551723c903 whileAvailableMessageText": "Something is wrong. Come to the laptop, now, and come alone.",
+  "70de41e60fc3a182aba61e57": "",
+  "d51e86b9b57f44f584a236d1": "",
+  "8c377ec4d9704a551723c903 name": "",
+  "8c377ec4d9704a551723c903 description": "",
+  "8c377ec4d9704a551723c903 note": "",
+  "8c377ec4d9704a551723c903 successMessageText": "",
+  "8c377ec4d9704a551723c903 startedMessageText": "",
+  "8c377ec4d9704a551723c903 failMessageText": "",
+  "8c377ec4d9704a551723c903 changeQuestMessageText": "",
+  "8c377ec4d9704a551723c903 acceptPlayerMessage": "",
+  "8c377ec4d9704a551723c903 declinePlayerMessage": "",
+  "8c377ec4d9704a551723c903 completePlayerMessage": "",
+  "0492efd4cb5f8a6a5706c8ca": "Eliminate 3 hunters",
+  "92fcc53b4f83b02a7b8c1cfb": "Collect 2 Hunter's tags",
+  "ea30d49f8c2800b5a3062bb6": "",
+  "b5bd0d4a3e4a8baa1117e50a questNoteText": "The Broker's old unit is searching the region, because contraband has begun to circulate here. They only show up where there is contraband on the map.\n\nThey wear black, carry four-lens goggles, and never took off their tags.\n\nThe Broker wants two of those tags. He will call me on the laptop in the Intelligence Center of my Hideout once three hunters are dead and I have the tags.",
+  "a87aa5da90f565ef6bde4334 questNoteText": "The tags carry no names, only what they were called: names of hunting dogs. The Broker knew what they were before he read them.",
+  "92fcc53b4f83b02a7b8c1cfb_hint": "Hand them over to The Broker. They have to be in your stash\nReward: 140,000 EXP, The Broker standing +0.05, L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
+  "cc3c5b800e6bd71153789113 name": "",
+  "cc3c5b800e6bd71153789113 description": "",
+  "cc3c5b800e6bd71153789113 note": "",
+  "cc3c5b800e6bd71153789113 successMessageText": "These were made for our unit. You have earned them.",
+  "cc3c5b800e6bd71153789113 startedMessageText": "The eTG-c regeneration injector I promised you. Inject it as the fight starts, not after.",
+  "cc3c5b800e6bd71153789113 failMessageText": "",
+  "cc3c5b800e6bd71153789113 changeQuestMessageText": "",
+  "cc3c5b800e6bd71153789113 acceptPlayerMessage": "",
+  "cc3c5b800e6bd71153789113 declinePlayerMessage": "",
+  "cc3c5b800e6bd71153789113 completePlayerMessage": "",
+  "3e88c3f44ec22635c683b1dd": "Answer The Broker",
+  "dbe2295d478d12bad5038940 whileAvailableMessageText": "Three of them are down. Come to the laptop, and have two of their tags ready in your stash.",
+  "fb4c0668ad6f8c24f3252822": "",
+  "528c545302a7efc49576499e": "",
+  "e9f985619b257d4754d37335 questNoteText": "I left two of their tags in the locker outside my Hideout, and somebody I never saw took them away.\n\nThe Broker will call me once they have reached him. Until then I go about my business.",
+  "dbe2295d478d12bad5038940 name": "",
+  "dbe2295d478d12bad5038940 description": "",
+  "dbe2295d478d12bad5038940 note": "",
+  "dbe2295d478d12bad5038940 successMessageText": "",
+  "dbe2295d478d12bad5038940 startedMessageText": "",
+  "dbe2295d478d12bad5038940 failMessageText": "",
+  "dbe2295d478d12bad5038940 changeQuestMessageText": "",
+  "dbe2295d478d12bad5038940 acceptPlayerMessage": "",
+  "dbe2295d478d12bad5038940 declinePlayerMessage": "",
+  "dbe2295d478d12bad5038940 completePlayerMessage": "",
+  "8482bbb2f4e0569059ec4cf7": "Wait for The Broker to contact you",
+  "8482bbb2f4e0569059ec4cf7_hint": "The tags are on their way to him",
+  "3ee1b70d2c12b3a7952dda46": "",
+  "b5ad86a9e89f108c3a5f4ef9 name": "",
+  "b5ad86a9e89f108c3a5f4ef9 description": "",
+  "b5ad86a9e89f108c3a5f4ef9 note": "",
+  "b5ad86a9e89f108c3a5f4ef9 successMessageText": "",
+  "b5ad86a9e89f108c3a5f4ef9 startedMessageText": "",
+  "b5ad86a9e89f108c3a5f4ef9 failMessageText": "",
+  "b5ad86a9e89f108c3a5f4ef9 changeQuestMessageText": "",
+  "b5ad86a9e89f108c3a5f4ef9 acceptPlayerMessage": "",
+  "b5ad86a9e89f108c3a5f4ef9 declinePlayerMessage": "",
+  "b5ad86a9e89f108c3a5f4ef9 completePlayerMessage": "",
+  "5e6882f094e9fde21df17916": "Answer The Broker",
+  "6703d9534b08d109d5db1e96 whileAvailableMessageText": "The tags have reached me. Come to the laptop. There is something about them you should hear.",
+  "6a164c13d7826605ed480201": "",
+  "325879502a0ddb05cbdb3f30": "",
+  "6703d9534b08d109d5db1e96 name": "",
+  "6703d9534b08d109d5db1e96 description": "",
+  "6703d9534b08d109d5db1e96 note": "",
+  "6703d9534b08d109d5db1e96 successMessageText": "",
+  "6703d9534b08d109d5db1e96 startedMessageText": "",
+  "6703d9534b08d109d5db1e96 failMessageText": "",
+  "6703d9534b08d109d5db1e96 changeQuestMessageText": "",
+  "6703d9534b08d109d5db1e96 acceptPlayerMessage": "",
+  "6703d9534b08d109d5db1e96 declinePlayerMessage": "",
+  "6703d9534b08d109d5db1e96 completePlayerMessage": "",
+  "56c6598f91f17751a6a672a3": "Search the control room in the underground bunker on Reserve",
+  "b5e83f4404e2a69ab95a93ac": "Search the server room in The Lab",
+  "e0fad0ae11c25ed59558f415": "Take the ledger off the hunters who guard these rooms",
+  "f222b20d1152f69899691988": "",
+  "a0bd59979817a6bf378eeb34 questNoteText": "Every piece of contraband the unit ever brought home is written down in one ledger. What it was, when it came, and who it was meant for. The hunters keep it close, and The Broker wants it.\n\nTerraGroup kept its papers in two places here: the control room in the bunker on Reserve, and the server room in The Lab. The hunters guard both of them now, and they shoot at anybody who comes near.\n\nThey move the ledger from one room to the other, and one of the guards has it on him. If he gets away from me, they bring it along to every raid until I have it.",
+  "30bb566e8c763cfbb844a73a questNoteText": "I put the ledger into the locker. The Broker went to fetch it himself, which he never does.\n\nHe will call me once he has read it. Until then I go about my business.",
+  "e0fad0ae11c25ed59558f415_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 160,000 EXP, The Broker standing +0.05, TerraGroup Labs access keycard",
+  "58456fcd66bac873fdea1a90 name": "",
+  "58456fcd66bac873fdea1a90 description": "",
+  "58456fcd66bac873fdea1a90 note": "",
+  "58456fcd66bac873fdea1a90 successMessageText": "",
+  "58456fcd66bac873fdea1a90 startedMessageText": "",
+  "58456fcd66bac873fdea1a90 failMessageText": "",
+  "58456fcd66bac873fdea1a90 changeQuestMessageText": "",
+  "58456fcd66bac873fdea1a90 acceptPlayerMessage": "",
+  "58456fcd66bac873fdea1a90 declinePlayerMessage": "",
+  "58456fcd66bac873fdea1a90 completePlayerMessage": "",
+  "ad50bf41527a94b174e2d6f3": "Answer The Broker",
+  "f28c8e464ed02b60a777c3a0 whileAvailableMessageText": "You have it. I can hear it in how careful you have become. Come to the laptop, and have the ledger in your stash.",
+  "d86f2f4c621746e9975bc636": "",
+  "10130795a8a3880066ff0c6a": "",
+  "f28c8e464ed02b60a777c3a0 name": "",
+  "f28c8e464ed02b60a777c3a0 description": "",
+  "f28c8e464ed02b60a777c3a0 note": "",
+  "f28c8e464ed02b60a777c3a0 successMessageText": "",
+  "f28c8e464ed02b60a777c3a0 startedMessageText": "",
+  "f28c8e464ed02b60a777c3a0 failMessageText": "",
+  "f28c8e464ed02b60a777c3a0 changeQuestMessageText": "",
+  "f28c8e464ed02b60a777c3a0 acceptPlayerMessage": "",
+  "f28c8e464ed02b60a777c3a0 declinePlayerMessage": "",
+  "f28c8e464ed02b60a777c3a0 completePlayerMessage": "",
+  "7125de5350a4eecae6baf051": "Wait for The Broker to contact you",
+  "7125de5350a4eecae6baf051_hint": "He has a lot to read",
+  "62fb21908a3506bbc4cff134": "",
+  "59924cff548889b0d33e1408 name": "",
+  "59924cff548889b0d33e1408 description": "",
+  "59924cff548889b0d33e1408 note": "",
+  "59924cff548889b0d33e1408 successMessageText": "",
+  "59924cff548889b0d33e1408 startedMessageText": "",
+  "59924cff548889b0d33e1408 failMessageText": "",
+  "59924cff548889b0d33e1408 changeQuestMessageText": "",
+  "59924cff548889b0d33e1408 acceptPlayerMessage": "",
+  "59924cff548889b0d33e1408 declinePlayerMessage": "",
+  "59924cff548889b0d33e1408 completePlayerMessage": "",
+  "79599322b0812dc24c70d333": "Answer The Broker",
+  "d8e68dc2c7037d4d672a431f whileAvailableMessageText": "I have read all of it. Come to the laptop, and close the door behind you.",
+  "0a3c05d557373e2651bcc2c4": "",
+  "988a5e1a37998976d7890c4a": "",
+  "d8e68dc2c7037d4d672a431f name": "",
+  "d8e68dc2c7037d4d672a431f description": "",
+  "d8e68dc2c7037d4d672a431f note": "",
+  "d8e68dc2c7037d4d672a431f successMessageText": "",
+  "d8e68dc2c7037d4d672a431f startedMessageText": "",
+  "d8e68dc2c7037d4d672a431f failMessageText": "",
+  "d8e68dc2c7037d4d672a431f changeQuestMessageText": "",
+  "d8e68dc2c7037d4d672a431f acceptPlayerMessage": "",
+  "d8e68dc2c7037d4d672a431f declinePlayerMessage": "",
+  "d8e68dc2c7037d4d672a431f completePlayerMessage": "",
+  "f36c3ad074e713c92bd0bcea": "Leave a piece of contraband at any fuel tank truck on Customs",
+  "bb30efd8c15d1ac2ccf8f210": "Take the flash drive off one of the hunters",
+  "e1dac1573e16355bd50726e2": "Survive and extract from Customs",
+  "f651cda053c1f20131cc4bf6": "",
+  "bef99c5e5e82efa022b45c52 questNoteText": "The hunters are always one step ahead, so somebody is talking. The Broker told a single person about the watch he gave me, and now we find out whether they come for it.\n\nI leave it at one of the fuel tank trucks on Customs and wait. They know whose bait it is: this time they attack, whether I carry contraband or not.",
+  "008ebcca76fb42a7cf06f312 questNoteText": "They came straight for me. Whoever The Broker told about the watch, the hunters heard it too.\n\nOne of them had a flash drive on him. If they get their orders in writing, this is where they are.",
+  "33eb24e1621657698d8b5b62 name": "",
+  "33eb24e1621657698d8b5b62 description": "",
+  "33eb24e1621657698d8b5b62 note": "",
+  "33eb24e1621657698d8b5b62 successMessageText": "You left something at the trucks. I had it picked up. Consider it yours, you have paid for it.",
+  "33eb24e1621657698d8b5b62 startedMessageText": "The watch. It belonged to a judge, for two weeks. Any other piece of contraband will do as well, if you would rather keep this one.",
+  "33eb24e1621657698d8b5b62 failMessageText": "",
+  "33eb24e1621657698d8b5b62 changeQuestMessageText": "",
+  "33eb24e1621657698d8b5b62 acceptPlayerMessage": "",
+  "33eb24e1621657698d8b5b62 declinePlayerMessage": "",
+  "33eb24e1621657698d8b5b62 completePlayerMessage": "",
+  "f36c3ad074e713c92bd0bcea_hint": "Reward: 200,000 EXP, The Broker standing +0.05, Luxury Mechanical Watch",
+  "ff444674a177c08880174c65": "Decode the hunters' flash drive in the Intelligence Center",
+  "ff444674a177c08880174c65_hint": "Without the drive, look for hunters. They are bound to have another",
+  "3feaadfff3d5406c82644014": "",
+  "d613cf56feca5d834a7203f0 questNoteText": "One of the hunters had a flash drive on him. It is encrypted, and it was not made for people like me.\n\nThe computer in the Intelligence Center of my Hideout can work through it. That takes half an hour, and The Broker will want to know what is on it.",
+  "4481716d51f6901f7e95f56c questNoteText": "Messages between the hunters and somebody who signs with a single letter. They knew the place and the piece before I had even left.\n\nThe Broker will want to read every line of it.\n\nThe Broker wants to hear it from me, on the laptop in the Intelligence Center of my Hideout.",
+  "88ff629a3c08da012b10c96c name": "",
+  "88ff629a3c08da012b10c96c description": "",
+  "88ff629a3c08da012b10c96c note": "",
+  "88ff629a3c08da012b10c96c successMessageText": "",
+  "88ff629a3c08da012b10c96c startedMessageText": "",
+  "88ff629a3c08da012b10c96c failMessageText": "",
+  "88ff629a3c08da012b10c96c changeQuestMessageText": "",
+  "88ff629a3c08da012b10c96c acceptPlayerMessage": "",
+  "88ff629a3c08da012b10c96c declinePlayerMessage": "",
+  "88ff629a3c08da012b10c96c completePlayerMessage": "",
+  "adcd75a23aa0fa45c74e5f58": "Show the decoded messages to The Broker",
+  "5a4a3f731f97db39d8be751e": "",
+  "adcd75a23aa0fa45c74e5f58_hint": "They have to be in your stash",
+  "85ca84c9d2788161e01f647c name": "",
+  "85ca84c9d2788161e01f647c description": "",
+  "85ca84c9d2788161e01f647c note": "",
+  "85ca84c9d2788161e01f647c successMessageText": "",
+  "85ca84c9d2788161e01f647c startedMessageText": "",
+  "85ca84c9d2788161e01f647c failMessageText": "",
+  "85ca84c9d2788161e01f647c changeQuestMessageText": "",
+  "85ca84c9d2788161e01f647c acceptPlayerMessage": "",
+  "85ca84c9d2788161e01f647c declinePlayerMessage": "",
+  "85ca84c9d2788161e01f647c completePlayerMessage": "",
+  "38ac747cb2f0f1540a196bd3": "Answer The Broker",
+  "73cf7c2b3e92f70b2e6cadd6 whileAvailableMessageText": "So the drive is open. Come to the laptop, and have the messages in your stash.",
+  "e155b4edef725ff5f5a4686d": "",
+  "e37aefd89cfaff27ee16ca59": "",
+  "73cf7c2b3e92f70b2e6cadd6 name": "",
+  "73cf7c2b3e92f70b2e6cadd6 description": "",
+  "73cf7c2b3e92f70b2e6cadd6 note": "",
+  "73cf7c2b3e92f70b2e6cadd6 successMessageText": "",
+  "73cf7c2b3e92f70b2e6cadd6 startedMessageText": "",
+  "73cf7c2b3e92f70b2e6cadd6 failMessageText": "",
+  "73cf7c2b3e92f70b2e6cadd6 changeQuestMessageText": "",
+  "73cf7c2b3e92f70b2e6cadd6 acceptPlayerMessage": "",
+  "73cf7c2b3e92f70b2e6cadd6 declinePlayerMessage": "",
+  "73cf7c2b3e92f70b2e6cadd6 completePlayerMessage": "",
+  "ccb9275b4022dba902a964ff": "Take The Broker's old tag off Talbot",
+  "3eec1d815ec7a1ea74f7b0c9": "Survive and extract from The Lab",
+  "e981a4abef6b9d0c4d37e011": "",
+  "95da09471824c0960981d4f3 questNoteText": "Talbot leads the hunters. He and The Broker came into the unit on the same night, and when The Broker disappeared, Talbot got his place and one order: find him.\n\nHe is in The Lab with everyone he has left. He wears a red mask and red lenses, and he carries a tag that belongs to The Broker. They attack on sight.",
+  "370bbb72f2eaa3392d195083 questNoteText": "Talbot is dead, and nobody is left to give the order again. The tag he carried is worn smooth, and somebody has scratched out the name.\n\nIf I left it behind, one of the last hunters in The Lab will have picked it up.",
+  "42ba273a5a607f33f20de69e name": "",
+  "42ba273a5a607f33f20de69e description": "",
+  "42ba273a5a607f33f20de69e note": "",
+  "42ba273a5a607f33f20de69e successMessageText": "",
+  "42ba273a5a607f33f20de69e startedMessageText": "A keycard for The Lab. Red mask, red lenses. Do not talk to him.",
+  "42ba273a5a607f33f20de69e failMessageText": "",
+  "42ba273a5a607f33f20de69e changeQuestMessageText": "",
+  "42ba273a5a607f33f20de69e acceptPlayerMessage": "",
+  "42ba273a5a607f33f20de69e declinePlayerMessage": "",
+  "42ba273a5a607f33f20de69e completePlayerMessage": "",
+  "ccb9275b4022dba902a964ff_hint": "Reward: 260,000 EXP, The Broker standing +0.10, new trade: Hunter's Crate",
+  "e8d13eecef44c18e0003b1ab": "Return the worn tag",
+  "584ab6c30d99c84bbf5d7225": "",
+  "fbb7c1ae1b9ed56c5c0b11fe questNoteText": "Talbot is gone. One thing is left: the worn tag goes back to the man it belongs to.\n\nThe Broker will call me on the laptop as soon as the tag is in my stash.",
+  "484d1903f3fe317971a2b898 questNoteText": "The Broker has his name back, and I know which dog he was. What happened to the ledger was my decision.\n\nHe says there are still pieces out there. I believe we will hear from each other.",
+  "e8d13eecef44c18e0003b1ab_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 320,000 EXP, The Broker standing +0.20, The Broker's mask, Heart of Norvinsk, The Hunting Party poster, achievement: No Names Left",
+  "ebc5924281d9de547c8eece3 name": "",
+  "ebc5924281d9de547c8eece3 description": "",
+  "ebc5924281d9de547c8eece3 note": "",
+  "ebc5924281d9de547c8eece3 successMessageText": "My old mask, and the one stone I never wanted to sell. The poster is how the unit liked to see itself. Hang it where you can laugh at it.",
+  "ebc5924281d9de547c8eece3 startedMessageText": "",
+  "ebc5924281d9de547c8eece3 failMessageText": "",
+  "ebc5924281d9de547c8eece3 changeQuestMessageText": "",
+  "ebc5924281d9de547c8eece3 acceptPlayerMessage": "",
+  "ebc5924281d9de547c8eece3 declinePlayerMessage": "",
+  "ebc5924281d9de547c8eece3 completePlayerMessage": "",
+  "f9f8ec458f87b9f8139dd76f": "Answer The Broker",
+  "ed3b5400817b0814ff9dfc44 whileAvailableMessageText": "It has become quiet. Come to the laptop one more time. Bring what belongs to me.",
+  "67b83b34303518ab996c64a4": "",
+  "31abd7ff6fb969974874d29c": "",
+  "ed3b5400817b0814ff9dfc44 name": "",
+  "ed3b5400817b0814ff9dfc44 description": "",
+  "ed3b5400817b0814ff9dfc44 note": "",
+  "ed3b5400817b0814ff9dfc44 successMessageText": "",
+  "ed3b5400817b0814ff9dfc44 startedMessageText": "",
+  "ed3b5400817b0814ff9dfc44 failMessageText": "",
+  "ed3b5400817b0814ff9dfc44 changeQuestMessageText": "",
+  "ed3b5400817b0814ff9dfc44 acceptPlayerMessage": "",
+  "ed3b5400817b0814ff9dfc44 declinePlayerMessage": "",
+  "ed3b5400817b0814ff9dfc44 completePlayerMessage": "",
+  "b4f54d101bd25dba9d3b2a73": "",
+  "0efd9a8c88bfafa18a14c21c": "",
+  "303a86676d932c0b626a6074": "",
+  "b4726d2a32f5de89341ba5c1": "",
+  "b4f7d90bc249408aa78058e3": "",
+  "7bb1b498176736e6080d5807": "",
+  "fbe5b1353de0c9d27579ced7": "",
+  "05e9817be219c4cc722977d7": "",
+  "b7a534a731c286fecd5451b3": "",
+  "3f3a6677b6a6caeb065df8c9": "",
+  "8b56ea4ec98110335e732f62": "",
+  "0f6381e59ac5f6d82d39c6a0": "",
+  "220e6d183cdd9c373ea85b3e": "",
+  "6a2f81dd570c01288cb3b0a2": "",
+  "fd97f9a73addce22e51f98bc": "",
+  "c7248f0bbd59f12d36fa4040": "",
+  "71be522db276e21b2fff3cc1": "",
+  "506ef551c1085b306f7922da": "",
+  "db41569315db778f6c104b8f": "",
+  "81732def229a4c92a0372e02": "",
+  "5842dada7047e841d2db7a3e": "",
+  "db422519befd0a142f4622f6": "",
+  "8ad5acf9ca940f2ecbf27702": "",
+  "902452c1a187b79f06024d8d name": "The Hunting Party",
+  "902452c1a187b79f06024d8d description": "",
+  "902452c1a187b79f06024d8d note": "",
+  "902452c1a187b79f06024d8d successMessageText": "",
+  "902452c1a187b79f06024d8d startedMessageText": "",
+  "902452c1a187b79f06024d8d failMessageText": "",
+  "902452c1a187b79f06024d8d changeQuestMessageText": "",
+  "902452c1a187b79f06024d8d acceptPlayerMessage": "",
+  "902452c1a187b79f06024d8d declinePlayerMessage": "",
+  "902452c1a187b79f06024d8d completePlayerMessage": "",
+  "0d870b0fb837da37d9aff159_Note_Page1_Text1": "<width=65%><align=\"center\"><size=24><b>Report</b></size></align>\n\n<b>Post:</b> control room, Reserve\n<b>Strength:</b> four\n\nQuiet. Two scavengers on the stairs, nobody came as far as the door.\n\nThe ledger does not stay in one place. It moves between this room and the server room in The Lab, and whoever leads the guard keeps it on him. <u>If one post falls, the other one holds the ledger.</u>\n\nContraband is brought back, not looked at. The ledger is not opened by anybody.\n\nSomebody out there asks for the right pieces by the right names. Only one man outside of the unit could know them, and his tag was never handed in.\n\n<align=\"right\">Mastiff</align></width>",
+  "50e7840b5e049a8bfad13767_Note_Page1_Text1": "<width=70%><size=24><b>Recovered pieces, extract</b></size>\n\n<b>No. 0113</b>  Gold Lion Statue\nTaken from: a villa on the coast.  Meant for: <mark=#5B5B59>000000000000</mark>\n\n<b>No. 0114</b>  \"Dawn\" Painting\nTaken from: a private collection.  Meant for: <mark=#5B5B59>000000000</mark>\n\n<b>No. 0117</b>  Luxury Mechanical Watch\nTaken from: a judge.  Meant for: <mark=#5B5B59>000000000000</mark>\n\n<b>No. 0121</b>  <mark=#5B5B59>00000000000000</mark>\n<u>Never arrived.</u> Courier: <mark=#5B5B59>00000000</mark>. Left the unit the same night.\n\nThe full ledger stays with the leader of the guard, here or on Reserve. If one post is lost, it is at the other.\n\n<align=\"right\">Copy 2 of 2. Destroy after reading.</align></width>",
+  "fbd6d454fdbf1b649b857bbd_Note_Page1_Text1": "<width=70%><size=24><b>Decoded messages</b></size>\n\n<b>T.</b>  New word at the dock on Woods. He still leaves it there.\n<b>Mastiff</b>  For our man?\n<b>T.</b>  Our man does not read any more. I do.\n\n<b>T.</b>  A watch. Customs, the fuel trucks. It is one of ours, and it is on the list.\n<b>Harrier</b>  Who brings it?\n<b>T.</b>  Whoever he sends now. They will stay close and wait for you. <u>Let them put it down first.</u>\n<b>Harrier</b>  And then?\n<b>T.</b>  The watch goes home. I do not need the one who brought it.\n\n<b>T.</b>  This drive stays with you. Nobody else has to know who reads at the dock.</width>",
+  "c45c95606e9bcaad5d58a18b name": "No Names Left",
+  "c45c95606e9bcaad5d58a18b description": "Finish The Hunting Party",
+  "c45c95606e9bcaad5d58a18b successMessage": "",
+  "8fabdd4d403c3a55c0eead14 name": "A Thousand Copies",
+  "8fabdd4d403c3a55c0eead14 description": "Finish The Hunting Party and let everyone read the ledger",
+  "8fabdd4d403c3a55c0eead14 successMessage": "",
+  "fa56834149e317d175fd47f5 name": "It Burns Well",
+  "fa56834149e317d175fd47f5 description": "Finish The Hunting Party and have the ledger burned",
+  "fa56834149e317d175fd47f5 successMessage": "",
+  "ef46e00367668e1e1cfa6583 name": "Behind Glass",
+  "ef46e00367668e1e1cfa6583 description": "Finish The Hunting Party and let The Broker keep the ledger",
+  "ef46e00367668e1e1cfa6583 successMessage": "",
+  "ScavRole/BrokerHunter": "Hunter",
+  "Hunters incoming {0:F1}": "Hunters incoming {0:F1}",
+  "TheBroker talbot speaker 1": "Good evening, mercenary. I have been expecting you.",
+  "TheBroker talbot speaker 2": "I know who sent you, and I know why you have come. He wants his tag back, and he wants me dead.",
+  "TheBroker talbot speaker 3": "He told you that we were brothers. Did he tell you that he left without a word?",
+  "TheBroker talbot speaker 4": "I have put out the lights. In here, everybody is hunted.",
+  "TheBroker talbot speaker 5": "Come and face me. I will not hide from his dog."
+ },
+ "Hunters": {
+  "KillQuest": "cc3c5b800e6bd71153789113",
+  "TagsArrived": "ff4df6b12104849f0f3ee520",
+  "Maps": [
+   "bigmap",
+   "factory4_day",
+   "factory4_night",
+   "interchange",
+   "laboratory",
+   "lighthouse",
+   "rezervbase",
+   "sandbox_high",
+   "shoreline",
+   "tarkovstreets",
+   "woods"
+  ],
+  "SmallMaps": [
+   "factory4_day",
+   "factory4_night"
+  ],
+  "AvoidZones": [
+   "Zone_Island"
+  ],
+  "Names": [
+   "Pointer",
+   "Setter",
+   "Bloodhound",
+   "Mastiff",
+   "Borzoi",
+   "Harrier",
+   "Foxhound",
+   "Ridgeback",
+   "Wolfhound",
+   "Lurcher",
+   "Whippet",
+   "Basset",
+   "Vizsla",
+   "Otterhound",
+   "Greyhound",
+   "Deerhound",
+   "Spaniel",
+   "Terrier",
+   "Beagle",
+   "Malinois",
+   "Briard",
+   "Kelpie",
+   "Courser",
+   "Tracker",
+   "Alaunt",
+   "Rache"
+  ],
+  "Gear": {
+   "Headwear": [
+    "5a154d5cfcdbcb001a3b00da"
+   ],
+   "FaceCover": [
+    "5ab8f39486f7745cd93a1cca",
+    "689b404db49f27df1c0873f6",
+    "5b432f3d5acfc4704b4a1dfb"
+   ],
+   "FirstPrimaryWeapon": [
+    "5447a9cd4bdc2dbd208b4567",
+    "5fbcc1d9016cce60e8341ab3",
+    "5bb2475ed4351e00853264e3",
+    "5ba26383d4351e00334c93d9",
+    "58948c8e86f77409493f7266",
+    "5cc82d76e24e8d00134b4b83"
+   ]
+  },
+  "TagId": "e73201cddcf9039f3f83242d",
+  "GogglesId": "ef33ae29f5d286b2626e458d",
+  "GogglesBase": "5c0558060db834001b735271",
+  "GogglesName": "L3Harris GPNVG-18 night vision goggles (Hunters Edition)",
+  "GogglesDescription": "GPNVG-18 goggles rebuilt for the TerraGroup unit that brings contraband back. The four tubes were tuned to a cold blue, because their hunts were long and blue tires the eyes less than green. None were ever sold.",
+  "TagName": "Hunter's tag",
+  "TagShortName": "Hunter",
+  "TagLook": "6a461c41ec88c6b9a509fb17",
+  "TagDescription": "A blackened tag without a name or a number, only the name of a hunting dog. Worn by the TerraGroup unit that brings contraband back. The Broker would want to see this.",
+  "HandIns": [
+   {
+    "Part": "cc3c5b800e6bd71153789113",
+    "Delivery": "dbe2295d478d12bad5038940",
+    "Call": "6703d9534b08d109d5db1e96",
+    "Next": "58456fcd66bac873fdea1a90",
+    "Arrived": "ff4df6b12104849f0f3ee520"
+   },
+   {
+    "Part": "58456fcd66bac873fdea1a90",
+    "Delivery": "f28c8e464ed02b60a777c3a0",
+    "Call": "d8e68dc2c7037d4d672a431f",
+    "Next": "33eb24e1621657698d8b5b62",
+    "Arrived": "951519cd8ca6f2d596de2b0a"
+   },
+   {
+    "Part": "ebc5924281d9de547c8eece3",
+    "Delivery": "ed3b5400817b0814ff9dfc44"
+   },
+   {
+    "Part": "85ca84c9d2788161e01f647c",
+    "Delivery": "73cf7c2b3e92f70b2e6cadd6"
+   }
+  ],
+  "LedgerPart": "58456fcd66bac873fdea1a90",
+  "LedgerId": "2bd0317a39c00068e9b412c8",
+  "BaitPart": "33eb24e1621657698d8b5b62",
+  "BaitMap": "bigmap",
+  "SquadPart": "42ba273a5a607f33f20de69e",
+  "SquadMap": "laboratory",
+  "LastPart": "ebc5924281d9de547c8eece3",
+  "DecodePart": "88ff629a3c08da012b10c96c",
+  "GivePart": "85ca84c9d2788161e01f647c",
+  "GiveCall": "73cf7c2b3e92f70b2e6cadd6",
+  "DriveId": "e23aae55bc47f2d5c6c8e7e1",
+  "DecodedId": "fbd6d454fdbf1b649b857bbd",
+  "RecipeId": "b108bb337f5f84b04ec67934",
+  "OldTagId": "6d6afbf913731c36d8e15872",
+  "LeaderName": "Talbot",
+  "LeaderMask": "8506ddf91d5a79049166daca",
+  "LeaderGoggles": "cd8de4ab6e4cb9a870d030d2",
+  "LeaderGun": "18c5baac469c770f7bcc4f9e",
+  "LeaderGear": {
+   "FaceCover": "8506ddf91d5a79049166daca",
+   "Headwear": "89be3aad1076d61dd4e980ab",
+   "ArmorVest": "e7c89f95d64ec21af4023c62",
+   "TacticalVest": "5e4abc1f86f774069619fbaa",
+   "FirstPrimaryWeapon": "18c5baac469c770f7bcc4f9e"
+  },
+  "LeaderCaliber": "Caliber68x51",
+  "LeaderAmmo": "6529243824cbe3c74a05e5c1",
+  "LeaderBuilds": [
+   [
+    {
+     "Tpl": "18c5baac469c770f7bcc4f9e",
+     "Slot": "",
+     "On": 0
+    },
+    {
+     "Tpl": "652911675ae2ae97b80fdf3c",
+     "Slot": "mod_pistol_grip",
+     "On": 0
+    },
+    {
+     "Tpl": "65293c7a17e14363030ad308",
+     "Slot": "mod_magazine",
+     "On": 0
+    },
+    {
+     "Tpl": "6529119424cbe3c74a05e5bb",
+     "Slot": "mod_reciever",
+     "On": 0
+    },
+    {
+     "Tpl": "6567e751a715f85433025998",
+     "Slot": "mod_scope",
+     "On": 3
+    },
+    {
+     "Tpl": "6567e7681265c8a131069b0f",
+     "Slot": "mod_scope",
+     "On": 4
+    },
+    {
+     "Tpl": "652910565ae2ae97b80fdf35",
+     "Slot": "mod_barrel",
+     "On": 3
+    },
+    {
+     "Tpl": "6529113b5ae2ae97b80fdf39",
+     "Slot": "mod_muzzle",
+     "On": 6
+    },
+    {
+     "Tpl": "652911e650dc782999054b9d",
+     "Slot": "mod_muzzle",
+     "On": 7
+    },
+    {
+     "Tpl": "652910bc24cbe3c74a05e5b9",
+     "Slot": "mod_gas_block",
+     "On": 6
+    },
+    {
+     "Tpl": "652910ef50dc782999054b97",
+     "Slot": "mod_handguard",
+     "On": 3
+    },
+    {
+     "Tpl": "6529348224cbe3c74a05e5c4",
+     "Slot": "mod_stock_000",
+     "On": 0
+    },
+    {
+     "Tpl": "6529366450dc782999054ba0",
+     "Slot": "mod_stock",
+     "On": 11
+    },
+    {
+     "Tpl": "6529370c405a5f51dd023db8",
+     "Slot": "mod_stock_000",
+     "On": 12
+    },
+    {
+     "Tpl": "6529109524cbe3c74a05e5b7",
+     "Slot": "mod_charge",
+     "On": 0
+    }
+   ],
+   [
+    {
+     "Tpl": "e7c89f95d64ec21af4023c62",
+     "Slot": "",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd3e9e27f4a85e081142",
+     "Slot": "Soft_armor_front",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd519e27f4a85e081146",
+     "Slot": "Soft_armor_back",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd64945bf78edd04c438",
+     "Slot": "Soft_armor_left",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd6e9d3a0ddf660b9047",
+     "Slot": "soft_armor_right",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd769d3a0ddf660b904b",
+     "Slot": "Collar",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd800546f8b1de093df6",
+     "Slot": "Groin",
+     "On": 0
+    },
+    {
+     "Tpl": "6575dd94945bf78edd04c43c",
+     "Slot": "Groin_back",
+     "On": 0
+    },
+    {
+     "Tpl": "656fa61e94b480b8a500c0e8",
+     "Slot": "Front_plate",
+     "On": 0
+    },
+    {
+     "Tpl": "656fa61e94b480b8a500c0e8",
+     "Slot": "Back_plate",
+     "On": 0
+    },
+    {
+     "Tpl": "64afdb577bb3bfe8fe03fd1d",
+     "Slot": "Left_side_plate",
+     "On": 0
+    },
+    {
+     "Tpl": "64afdb577bb3bfe8fe03fd1d",
+     "Slot": "Right_side_plate",
+     "On": 0
+    }
+   ],
+   [
+    {
+     "Tpl": "89be3aad1076d61dd4e980ab",
+     "Slot": "",
+     "On": 0
+    },
+    {
+     "Tpl": "5c0558060db834001b735271",
+     "Slot": "mod_nvg",
+     "On": 0
+    },
+    {
+     "Tpl": "657f8ec5f4c82973640b234c",
+     "Slot": "Helmet_top",
+     "On": 0
+    },
+    {
+     "Tpl": "657f8f10f4c82973640b2350",
+     "Slot": "Helmet_back",
+     "On": 0
+    }
+   ]
+  ],
+  "Keys": {
+   "bigmap": {
+    "591382d986f774465a6413a7": 20,
+    "59136e1e86f774432f15d133": 20,
+    "59387a4986f77401cc236e62": 20,
+    "59148c8a86f774197930e983": 20,
+    "5780cf942459777df90dcb72": 20,
+    "6761a6f90575f25e020816a4": 20,
+    "5780d0532459777a5108b9a2": 20,
+    "5913877a86f774432f15d444": 20,
+    "5780d0652459777df90dcb74": 20,
+    "5780cf7f2459777de4559322": 1
+   },
+   "shoreline": {
+    "5a0f068686f7745b0d4ea242": 20,
+    "5a0f08bc86f77478f33b84c2": 20,
+    "5a0f0f5886f7741c4e32a472": 20,
+    "5a0eff2986f7741fd654e684": 20,
+    "5a0eb6ac86f7743124037a28": 20
+   },
+   "lighthouse": {
+    "61aa5b7db225ac1ead7957c1": 20,
+    "61aa5ba8018e9821b7368da9": 20,
+    "62987c658081af308d7558c6": 20,
+    "62987e26a77ec735f90a2995": 20,
+    "62987cb98081af308d7558c8": 20,
+    "61a64428a8c6aa1b795f0ba1": 20
+   },
+   "rezervbase": {
+    "5d8e0db586f7744450412a42": 20,
+    "5d80c8f586f77440373c4ed0": 20,
+    "5d80c6c586f77440351beef1": 20,
+    "5d80c66d86f774405611c7d6": 20,
+    "5d80ccac86f77470841ff452": 20,
+    "5d80ccdd86f77474f7575e02": 20,
+    "5d80cd1a86f77402aa362f42": 20,
+    "5d80cb5686f77440545d1286": 20,
+    "5d80cb3886f77440556dbf09": 20,
+    "5ede7a8229445733cb4c18e2": 1,
+    "5d80c62a86f7744036212b3f": 1,
+    "5d80c60f86f77440373c4ece": 1
+   },
+   "tarkovstreets": {
+    "63a399193901f439517cafb6": 20,
+    "64ccc1fe088064307e14a6f7": 20,
+    "63a39ce4cd6db0635c1975fa": 20,
+    "63a39667c9b3aa4b61683e98": 20,
+    "63a71ed21031ac76fe773c7f": 20,
+    "63a39c69af870e651d58e6aa": 20,
+    "63a71e86b7f4570d3a293169": 20,
+    "64ccc2111779ad6ba200a139": 20,
+    "6582dc5740562727a654ebb1": 1
+   },
+   "interchange": {
+    "5ad5ccd186f774446d5706e9": 20,
+    "5ad5cfbd86f7742c825d6104": 20,
+    "5ad5d20586f77449be26d877": 20,
+    "5ad7247386f7747487619dc3": 20,
+    "5ad7217186f7746744498875": 1,
+    "5ad7242b86f7740a6a3abd43": 1,
+    "5e42c71586f7747f245e1343": 1
+   },
+   "laboratory": {
+    "5c1e2a1e86f77431ea0ea84c": 20,
+    "5c1f79a086f7746ed066fb8f": 1
+   },
+   "sandbox_high": {
+    "658199aa38c79576a2569e13": 20,
+    "6581998038c79576a2569e11": 20,
+    "6582dbe43a2e5248357dbe9a": 20,
+    "658199972dc4e60f6d556a2f": 20,
+    "6582dbf0b8d7830efc45016f": 1
+   }
+  },
+  "Keycards": {
+   "5c94bbff86f7747ee735c08f": 80,
+   "5c1d0d6d86f7744bb2683e1f": 6,
+   "5c1d0c5f86f7744bb2683cf0": 5,
+   "5c1e495a86f7743109743dfb": 4,
+   "5c1d0dc586f7744baf2e7b79": 3,
+   "5c1d0efb86f7744baf2e7b7b": 1,
+   "5c1d0f4986f7744bb01837fa": 1
+  },
+  "Papers": [
+   {
+    "Map": "rezervbase",
+    "Id": "0d870b0fb837da37d9aff159",
+    "From": "68d3041818d70f97e704ad7b",
+    "Condition": "56c6598f91f17751a6a672a3",
+    "Name": "Report from the bunker post",
+    "ShortName": "Post report",
+    "Description": "A report by the hunters who guard the control room on Reserve.",
+    "Position": [
+     -119.13,
+     -13.71,
+     34.502
+    ],
+    "Turn": 135.5,
+    "Guards": [
+     [
+      -117.5,
+      -14.5,
+      36
+     ],
+     [
+      -114.5,
+      -14.5,
+      29.5
+     ],
+     [
+      -112.5,
+      -14.5,
+      37.5
+     ],
+     [
+      -104.2,
+      -14.5,
+      33.8
+     ]
+    ]
+   },
+   {
+    "Map": "laboratory",
+    "Id": "50e7840b5e049a8bfad13767",
+    "From": "689b50ec127673bbd40706d1",
+    "Condition": "b5e83f4404e2a69ab95a93ac",
+    "Name": "Extract from the unit ledger",
+    "ShortName": "Extract",
+    "Description": "A page copied from the ledger of the unit that brings contraband back. Somebody has blacked out the names.",
+    "Position": [
+     -126.9,
+     1.385,
+     -312.3
+    ],
+    "Turn": 20,
+    "Guards": [
+     [
+      -126.8,
+      1.4,
+      -309
+     ],
+     [
+      -126.8,
+      1.4,
+      -318
+     ],
+     [
+      -126.8,
+      1.4,
+      -299
+     ],
+     [
+      -119.5,
+      1.4,
+      -309.2
+     ]
+    ]
+   }
+  ]
+ }
+}

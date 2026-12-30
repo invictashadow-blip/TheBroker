@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>RedValuables.Client</RootNamespace>
+    <AssemblyName>TheBroker.Client</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <DebugType>None</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- The BepInEx folder of an SPT 5.0 install that has been started once -->
+    <BepInEx Condition="'$(BepInEx)' == ''">C:\SPT\BepInEx</BepInEx>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(BepInEx)/core/BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(BepInEx)/core/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(BepInEx)/plugins/sptushonka/SPTushonka.Common.dll" Private="false" />
+    <Reference Include="$(BepInEx)/core/0Harmony.dll" Private="false" />
+    <Reference Include="$(BepInEx)/core/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Il2CppSystem.Core.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/BitPacking.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/BSG.GameSettings.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Diz.Binding.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.AIModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.VideoModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Cinemachine.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Comfort.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/CoreServices.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Comfort.Unity.dll" Private="false" />
+    <Reference Include="$(BepInEx)/interop/Sirenix.Serialization.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="red_found.wav;menu_background.jpg;goggles_talbot.png;broker_idle.webm;broker_talk.webm;voice/*.wav" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

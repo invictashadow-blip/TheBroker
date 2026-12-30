@@ -1,0 +1,103 @@
+{
+  "SpawnsEnabled": true,
+  "AlwaysSpawn": false,
+  "ShortQuests": false,
+  "UseCustomModels": true,
+  "LogSpawns": false,
+  "MaxPerRaid": 3,
+  "ValueMultiplier": 1.0,
+  "SellableOnFlea": false,
+  "MarkedRoomChance": 10,
+  "HighValueRoomChance": 3,
+  "BossChance": 5,
+  "HuntersEnabled": true,
+  "HuntersChance": 50,
+  "HuntersContraband": 3,
+  "HuntersKeys": 50,
+  "SafeKeyPrice": 3,
+  "SafeKeyLowest": 300000,
+  "SafeKeysFound": 50,
+  "TalbotChance": 20,
+  "HuntersAlways": false,
+  "HuntersOnlyContraband": true,
+  "Containers": [
+    {
+      "Name": "Safe",
+      "Tpl": "578f8782245977354405a1e3",
+      "Chance": 2,
+      "Maps": []
+    },
+    {
+      "Name": "Factory safe",
+      "Tpl": "578f8782245977354405a1e3",
+      "Chance": 0.25,
+      "Maps": [
+        "factory4_day",
+        "factory4_night"
+      ]
+    },
+    {
+      "Name": "Elevator safe",
+      "Tpl": "6a6a4c751cac0620b20ad5fb",
+      "Chance": 2,
+      "Maps": []
+    },
+    {
+      "Name": "Bank safe",
+      "Tpl": "66acff0a1d8e1083b303f5af",
+      "Chance": 3,
+      "Maps": []
+    },
+    {
+      "Name": "Large bank safe",
+      "Tpl": "64d11702dd0cd96ab82c3280",
+      "Chance": 3,
+      "Maps": []
+    },
+    {
+      "Name": "Technical supply crate",
+      "Tpl": "67adf5f7adc1f43b0702b826",
+      "Chance": 1,
+      "Maps": [
+        "labyrinth"
+      ]
+    }
+  ],
+  "MapMultipliers": {
+    "laboratory": 2.5,
+    "laboratory_dark": 2.5,
+    "laboratory_event": 2.5,
+    "labyrinth": 3.5,
+    "icebreaker": 1.5,
+    "factory4_day": 0.75,
+    "factory4_night": 0.75,
+    "sandbox": 0.5,
+    "sandbox_high": 0.75
+  },
+  "BrokerEnabled": true,
+  "ExcludedMaps": [
+    "terminal"
+  ],
+  "Bosses": [
+    "bossboar",
+    "bossbully",
+    "bossbullyblackdiv",
+    "bossgluhar",
+    "bosskilla",
+    "bosskillaagro",
+    "bossknight",
+    "followerbigpipe",
+    "followerbirdeye",
+    "bosskojaniy",
+    "bosskolontay",
+    "bosspartisan",
+    "bosssanitar",
+    "bossscourgeeventlab",
+    "bosstagilla",
+    "bosstagillaagro",
+    "bosswedge",
+    "bosswedgelab",
+    "bosszryachiy",
+    "sectantpriest"
+  ]
+}

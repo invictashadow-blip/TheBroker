@@ -1,0 +1,42 @@
+The Broker is released under the MIT License. What it does not cover is listed below the licence.
+
+MIT License
+
+Copyright (c) 2026 Invicta
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+What the MIT License covers
+---------------------------
+The code of this mod, its texts and data files, and the 3D models, textures
+and sounds that were made for it.
+
+What it does not cover
+----------------------
+- Parts of Escape from Tarkov. Some files in the "bundles" folder are built on
+  the game's own files and still contain parts of them, such as shaders,
+  models or textures. They belong to Battlestate Games.
+- The model of the Amber Heart of Heaven: "Real-time Refraction Demo: Mosquito
+  in Amber" by Sketchfab (model by Loïc Norgeot), CC BY 4.0,
+  http://creativecommons.org/licenses/by/4.0/
+  Source: https://sketchfab.com/3d-models/real-time-refraction-demo-mosquito-in-amber-37233d6ed84844fea1ebe88069ea58d1
+  Changed: outer stone only, resized, textures reduced and repacked.
+
+This mod is not made or endorsed by Battlestate Games.
