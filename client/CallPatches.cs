@@ -205,6 +205,11 @@ internal static class CallPatches
 
     private static void AfterStop()
     {
+        if (_inCall)
+        {
+            Portrait.AfterCall();
+        }
+
         _hungUp |= _inCall;
         _inCall = false;
         _line = null;
@@ -458,6 +463,7 @@ public class CallScreen(IntPtr pointer) : MonoBehaviour(pointer)
         VisitPatches.Tick();
         StalkPatches.Tick();
         MenuPicture.Tick();
+        Portrait.Tick();
         GogglePatches.Tick();
         Cost.Frame(before);
     }

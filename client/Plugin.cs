@@ -107,6 +107,7 @@ public class Plugin : BasePlugin
 
         try
         {
+            Portrait.Enable(Path.GetDirectoryName(typeof(Plugin).Assembly.Location)!, Log);
             MenuPicture.Enable(Path.GetDirectoryName(typeof(Plugin).Assembly.Location)!, Config, Log);
             VisitPatches.Enable(Log);
         }

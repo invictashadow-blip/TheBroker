@@ -41,6 +41,6 @@
     <Reference Include="$(BepInEx)/interop/Sirenix.Serialization.dll" Private="false" />
   </ItemGroup>
   <ItemGroup>
-    <None Update="red_found.wav;menu_background.jpg;goggles_talbot.png;goggles_hunters.png;broker_idle.webm;broker_talk.webm;voice/*.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="red_found.wav;menu_background.jpg;goggles_talbot.png;goggles_hunters.png;broker_unmasked.png;broker_idle.webm;broker_talk.webm;voice/*.wav" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

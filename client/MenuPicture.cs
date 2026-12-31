@@ -339,7 +339,9 @@ internal static class MenuPicture
             try
             {
                 Il2CppInterop.Runtime.IL2CPP.il2cpp_thread_attach(Il2CppInterop.Runtime.IL2CPP.il2cpp_domain_get());
-                _answer = int.TryParse(RequestHandler.PostJson("/redvaluables/finished", "{}").Trim(), out var state) ? state : 0;
+                var answer = int.TryParse(RequestHandler.PostJson("/redvaluables/finished", "{}").Trim(), out var state) ? state : 0;
+                Portrait.Finished(answer > 0);
+                _answer = answer;
             }
             catch (Exception ex)
             {
