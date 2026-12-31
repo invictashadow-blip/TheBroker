@@ -12,7 +12,8 @@ namespace RedValuables.Client;
 /// <summary>
 /// What the hunters do between fights. The game would let them patrol or stand around near their start, so as long as nobody fights
 /// them their own thinking is switched off: the leader walks towards the player and the others walk with him. They only become
-/// enemies once the player carries contraband. As soon as they have an enemy or are shot at, the game's own fighting takes over
+/// enemies once the player carries contraband, and even then not from afar: they come close, call out and wait a few seconds before
+/// they attack. As soon as they have an enemy or are shot at, the game's own fighting takes over
 /// again until it has been quiet for a while. Somebody without contraband is swept for half a minute, then they leave the raid.
 /// </summary>
 internal static class StalkPatches
@@ -21,8 +22,15 @@ internal static class StalkPatches
     private const float WatchDistance = 20;
     // How far a voice carries. The game drops a line that is further away than the 70 it is played with
     private const float HearDistance = 60;
+    // So close they come to somebody with contraband before they call out, and closer than the second one also without seeing them
+    private const float CallDistance = 30;
+    private const float FeelDistance = 8;
+    // Black Division sees 140 metres far and hardly ever misses. The hunters see and aim a bit worse than that
+    private const float Sight = 0.65f;
+    private const float Spread = 1.35f;
+    private const float AimTime = 1.4f;
     // Closer than this they stop running after somebody with contraband, so they are not heard and can shoot
-    // For the timer at the bait: metres per second on the run, and the seconds to hold out once they are there
+    // For the timer at the bait: metres per second on the run, and how much longer they try to get there
     private const float RunSpeed = 4.5f;
     private const float HoldTime = 60;
     private const float RunDistance = 60;
@@ -38,14 +46,19 @@ internal static class StalkPatches
         public bool Walks;
         public bool Runs;
         public float NextRun;
+        // Lets the one in front of him get ahead
+        public bool DropsBack;
         // Our way to move him, instead of the game's
         public bool Led;
         public float CalmSince = Time.time;
+        public readonly float Joined = Time.time;
         public Vector3 LastSpot = bot.Position;
         public float LastMoved = Time.time;
         public float LeaveAlone;
         public int NoWay;
         public int Placed;
+        // How many posts after his own he was put at
+        public int Swap;
         public float NextPlacing;
         public float NextTurn;
         public Vector3 Watches;
@@ -75,6 +88,9 @@ internal static class StalkPatches
     private static float _nextSearchLine;
     private static float _nextFoundLine;
     private static bool _spotted;
+    // When the warning is over and they attack. 0: nobody has called out yet
+    private static float _attackAt;
+    private static bool _attacks;
     private static float _nextTalbotLine;
     // When the timer for the stashed piece ends. 0: not started, -1: over
     private static float _protectUntil;
@@ -102,6 +118,8 @@ internal static class StalkPatches
         _menu = menu;
         _log = log;
         HunterCalls.Enable(menu, log);
+        HunterLook.Enable(log);
+        Cost.Enable(log);
         TalbotEntrance.Enable(_folder, menu, log);
         var harmony = new Harmony("com.invicta.thebroker.stalk");
         harmony.Patch(
@@ -132,9 +150,15 @@ internal static class StalkPatches
         }
     }
 
+    /// <summary>Whether a hunter is alive on the map.</summary>
+    internal static bool Hunting => Squad.Exists(hunter => hunter.Bot != null && !hunter.Bot.IsDead);
+
     private static void RaidStarted()
     {
         Squad.Clear();
+        Cost.RaidStarted();
+        _attackAt = 0;
+        _attacks = false;
         _spotted = _carries = _failed = _met = _alone = false;
         _taunt = _most = _sweepLines = 0;
         _swept = _nextSweepLine = 0;
@@ -182,9 +206,14 @@ internal static class StalkPatches
 
             var joined = new Hunter(bot);
             Squad.Add(joined);
+            HunterLook.Wear(player);
             if (joined.Talbot)
             {
                 Prepare(player);
+            }
+            else if (_menu.HunterSofterAim.Value)
+            {
+                Soften(bot);
             }
 
             // Bots far away from the player fall asleep, and these have to come from far away
@@ -195,6 +224,28 @@ internal static class StalkPatches
             }
 
             _log.LogInfo($"Hunter {Squad.Count} is on the hunt, {(bot.BotFollower?.HaveBoss == true ? "follows" : "leads")}");
+        }
+    }
+
+    /// <summary>Makes an ordinary hunter see less far and aim a bit slower and wider. Only him: the game's own Black Division stays as it is.</summary>
+    private static void Soften(BotOwner bot)
+    {
+        try
+        {
+            if (bot.Settings?.Current is not { } current)
+            {
+                return;
+            }
+
+            var before = $"{current.CurrentVisibleDistance:0} m, {current.CurrentScattering:0.000}, {current.CurrentAccuratySpeed:0.00}";
+            current._visibleDistCoef *= Sight;
+            current._scatteringCoef *= Spread;
+            current._accuratySpeedCoef *= AimTime;
+            _log.LogInfo($"Sight, spread and aim of a hunter: {before} -> {current.CurrentVisibleDistance:0} m, {current.CurrentScattering:0.000}, {current.CurrentAccuratySpeed:0.00}");
+        }
+        catch (Exception ex)
+        {
+            _log.LogError($"A hunter keeps the full aim of Black Division: {ex}");
         }
     }
 
@@ -232,6 +283,22 @@ internal static class StalkPatches
         {
             Wait(hunter);
             return;
+        }
+
+        // A guard starts far away and belongs in his room at once, whoever he sees out there
+        if (OnGuard && hunter.Placed == 0 && Time.time - hunter.Joined < 10 && CanPlace(hunter))
+        {
+            if (!hunter.Led)
+            {
+                Take(hunter, true);
+            }
+
+            if (PutAtPost(hunter))
+            {
+                Forget(bot);
+                hunter.CalmSince = Time.time - 5;
+                return;
+            }
         }
 
         var last = TalbotEntrance.IsLastFight;
@@ -406,7 +473,7 @@ internal static class StalkPatches
             if (
                 !NavMesh.SamplePosition(aim, out var spot, 2, NavMesh.AllAreas)
                 || Vector3.Distance(spot.position, player.Position) < 35
-                || !Unseen(player, spot.position)
+                || !Unseen(player, spot.position, 20)
                 || Squad.Exists(one => one != hunter && !one.Sent && one.Hide is { } taken && Vector3.Distance(taken, spot.position) < 12)
                 || !NavMesh.CalculatePath(here, spot.position, NavMesh.AllAreas, path)
                 || path.status != NavMeshPathStatus.PathComplete
@@ -614,9 +681,16 @@ internal static class StalkPatches
             return;
         }
 
+        // They have called out: a few seconds for the player to get ready
+        if (_attackAt > 0 && !_attacks && Vector3.Distance(here, player.Position) < HearDistance)
+        {
+            Stand(hunter, player.Position + Vector3.up * 1.2f);
+            return;
+        }
+
         // A leader who has left the raid still counts as one for the game, far below the map
         // In the last fight each one comes on his own
-        if (!TalbotEntrance.IsLastFight && bot.BotFollower is { HaveBoss: true, BossToFollow: { } boss } && (_exits is null || IsEnemy(bot, player)) && boss.Position.y > -1000)
+        if (!TalbotEntrance.IsLastFight && bot.BotFollower is { HaveBoss: true, BossToFollow: { } boss } && (_exits is null || Wants(bot, player)) && boss.Position.y > -1000)
         {
             // Behind the leader and to both sides of him, so they do not queue up on one spot
             var place = Mathf.Max(bot.BotFollower.Index, 0);
@@ -644,7 +718,7 @@ internal static class StalkPatches
 
         var goal = player.Position;
         var distance = Vector3.Distance(here, goal);
-        if (_exits is not null && !IsEnemy(bot, player))
+        if (_exits is not null && !Wants(bot, player))
         {
             Leave(hunter, distance);
             return;
@@ -657,7 +731,7 @@ internal static class StalkPatches
         }
 
         // Without contraband they come close and watch
-        if (!IsEnemy(bot, player) && distance < WatchDistance)
+        if (!Wants(bot, player) && distance < WatchDistance)
         {
             Stand(hunter, player.Position + Vector3.up * 1.2f);
         }
@@ -680,22 +754,26 @@ internal static class StalkPatches
                 return;
             }
 
-            // How long the closest one has to run, plus the time to hold out against them
+            // The timer counts to the moment the closest one gets there. They keep looking for the bait for a while longer
             var way = Squad.Min(hunter => Way(hunter.Bot.Position, bait));
-            var seconds = Mathf.Clamp(way / RunSpeed + HoldTime, HoldTime, 300);
-            _protectUntil = HunterCalls.BaitUntil = Time.time + seconds;
-            _log.LogInfo($"Protect the bait for {seconds:0} s, the closest hunter has {way:0} m to go");
+            var seconds = Mathf.Clamp(way / RunSpeed, 10, 240);
+            _protectUntil = Time.time + seconds;
+            HunterCalls.BaitUntil = _protectUntil + HoldTime;
+            _log.LogInfo($"The hunters are at the bait in {seconds:0} s, the closest hunter has {way:0} m to go");
             var owner = Panel();
             owner?.ShowObjectivesPanel("Hunters incoming {0:F1}", seconds);
             BaitTimer.Paint(owner?._objectivesPanel, _log);
         }
-        else if (_protectUntil > 0 && (Time.time >= _protectUntil || Squad.TrueForAll(hunter => hunter.Bot == null || hunter.Bot.IsDead)))
+        else if (_protectUntil > 0 && (Time.time >= _protectUntil || Squad.TrueForAll(hunter => hunter.Bot == null || hunter.Bot.IsDead) || Squad.Exists(Engages)))
         {
-            _log.LogInfo(Time.time >= _protectUntil ? "The bait was protected until the end" : "The bait is safe, all hunters are dead");
+            // Nobody needs to know when they arrive once they are shooting
+            _log.LogInfo(Time.time >= _protectUntil ? "The hunters should be at the bait by now" : Squad.Exists(Engages) ? $"The fight for the bait has begun, the timer goes with {_protectUntil - Time.time:0} s left" : "The bait is safe, all hunters are dead");
             _protectUntil = -1;
             Panel()?.CloseObjectivesPanel();
             BaitTimer.Restore();
         }
+
+        static bool Engages(Hunter hunter) => hunter is { Led: false } && hunter.Bot != null && !hunter.Bot.IsDead && SeesPlayer(hunter.Bot);
 
         static GamePlayerOwner? Panel() => Singleton<GameWorld>.Instance?.MainPlayer?.GetComponent<GamePlayerOwner>();
     }
@@ -744,11 +822,16 @@ internal static class StalkPatches
         }
 
         var place = bait + Quaternion.Euler(0, number * 90, 0) * new Vector3(0, 0, 5);
+        // They start on one spot and take the same way, so without this all four would run inside each other
+        var room = hunter.DropsBack ? 7 : 3.5f;
+        hunter.DropsBack = gap > 25 && Squad.Take(number).Any(other => other.Bot != null && !other.Bot.IsDead && other.Led && Vector3.Distance(here, other.Bot.Position) < room);
+        var speed = hunter.DropsBack ? 0.6f : 1;
         // The last bit without running, so they can shoot
-        if (Go(hunter, place, 1, 6, gap > 25) == NavMeshPathStatus.PathInvalid)
+        var run = gap > 25 && !hunter.DropsBack;
+        if (Go(hunter, place, speed, 6, run) == NavMeshPathStatus.PathInvalid)
         {
             hunter.NextPath = 0;
-            Go(hunter, bait, 1, 6, gap > 25);
+            Go(hunter, bait, speed, 6, run);
         }
     }
 
@@ -761,22 +844,14 @@ internal static class StalkPatches
     /// </summary>
     private static bool PutAtPost(Hunter hunter)
     {
-        var player = Singleton<GameWorld>.Instance?.MainPlayer;
-        if (player is null || hunter.Placed >= 3 || Time.time < hunter.NextPlacing)
+        if (!CanPlace(hunter))
         {
             return false;
         }
 
         var bot = hunter.Bot;
-        var posts = HunterCalls.Posts;
         var number = Mathf.Max(Squad.IndexOf(hunter), 0);
-        // Another post after a try that did not work
-        var post = posts[(number + hunter.Placed) % posts.Count];
-        if (!Unseen(player, bot.Position) || !Unseen(player, post))
-        {
-            return false;
-        }
-
+        var post = Post(hunter);
         hunter.Placed++;
         // 2 m, so that he does not end up on the floor above or below
         if (!NavMesh.SamplePosition(post, out var spot, 2, NavMesh.AllAreas))
@@ -798,11 +873,67 @@ internal static class StalkPatches
         return true;
     }
 
-    private static bool Unseen(Player player, Vector3 place)
+    // Another post after a try that did not work
+    private static Vector3 Post(Hunter hunter) => HunterCalls.Posts[(Mathf.Max(Squad.IndexOf(hunter), 0) + hunter.Placed + hunter.Swap) % HunterCalls.Posts.Count];
+
+    /// <summary>Nobody may see him vanish or appear.</summary>
+    private static bool CanPlace(Hunter hunter)
+    {
+        if (hunter.Placed >= 3 || Time.time < hunter.NextPlacing || Singleton<GameWorld>.Instance?.MainPlayer is not { } player)
+        {
+            return false;
+        }
+
+        // The player can start right below or next to the room, then walls and floors are enough for the first time. If only his own post
+        // is in view, one of the others will do
+        var closest = hunter.Placed == 0 ? 8 : 20;
+        if (Unseen(player, hunter.Bot.Position, closest))
+        {
+            var posts = HunterCalls.Posts.Count;
+            for (var next = 0; next < (hunter.Placed == 0 ? posts : 1); next++)
+            {
+                hunter.Swap = next;
+                var post = Post(hunter);
+                if ((next == 0 || !Squad.Exists(other => other != hunter && Vector3.Distance(other.Bot.Position, post) < 2)) && Unseen(player, post, closest))
+                {
+                    return true;
+                }
+            }
+
+            hunter.Swap = 0;
+        }
+
+        hunter.NextPlacing = Time.time + 0.3f;
+        return false;
+    }
+
+    /// <summary>Whoever he saw where he came from, he would go back there for him.</summary>
+    private static void Forget(BotOwner bot)
+    {
+        try
+        {
+            if (bot.Memory.GoalEnemy is not null)
+            {
+                bot.Memory.GoalEnemy = null;
+            }
+        }
+        catch (Exception ex)
+        {
+            _log.LogError($"A guard may leave his post for somebody he saw before: {ex}");
+        }
+    }
+
+    private static bool Unseen(Player player, Vector3 place, float closest)
     {
         var eyes = player.Position + Vector3.up * 1.5f;
         var gap = Vector3.Distance(eyes, place);
-        return gap > 60 || (gap > 20 && Physics.Linecast(eyes, place + Vector3.up * 1.4f, LayerMask.GetMask("HighPolyCollider", "LowPolyCollider", "Terrain")));
+        if (gap > 60)
+        {
+            return true;
+        }
+
+        var cover = LayerMask.GetMask("HighPolyCollider", "LowPolyCollider", "Terrain");
+        return gap > closest && Physics.Linecast(eyes, place + Vector3.up * 1.4f, cover) && Physics.Linecast(eyes, place + Vector3.up * 0.4f, cover);
     }
 
     /// <summary>Goes to his place in the room and looks around from there.</summary>
@@ -942,7 +1073,79 @@ internal static class StalkPatches
     }
 
     /// <summary>Somebody with contraband is not stalked but chased.</summary>
-    private static bool IsHunted(BotOwner bot, Player player) => (_carries || _spotted) && IsEnemy(bot, player);
+    private static bool IsHunted(BotOwner bot, Player player) => (_carries || _spotted) && Wants(bot, player);
+
+    /// <summary>Whether he is after the player, as an enemy or because of the contraband.</summary>
+    private static bool Wants(BotOwner bot, Player player) => IsEnemy(bot, player) || (_menu.HuntersOnlyContraband.Value && (_carries || _spotted));
+
+    /// <summary>
+    /// Twice a second while the player carries contraband: they do not attack from afar. One of them has to be close and see the player,
+    /// then he calls out, and only some seconds later they open fire. Whoever shoots at them first has no such time.
+    /// Returns true while there is nothing else to say.
+    /// </summary>
+    private static bool Challenge(Player player)
+    {
+        if (_attacks || !_menu.HuntersOnlyContraband.Value || !(_carries || _spotted))
+        {
+            return false;
+        }
+
+        var alive = Squad.Where(hunter => hunter.Bot != null && !hunter.Bot.IsDead && hunter.Bot.BotState == EBotState.Active).ToList();
+        if (alive.Exists(hunter => IsEnemy(hunter.Bot, player)))
+        {
+            // The player has shot at them, or this part of the story sent them to fight
+            _attacks = true;
+            _log.LogInfo("The hunters already fight the player");
+            return false;
+        }
+
+        if (_attackAt > 0)
+        {
+            if (Time.time >= _attackAt)
+            {
+                _attacks = true;
+                _log.LogInfo("The warning is over, the hunters attack");
+            }
+
+            return true;
+        }
+
+        var caller = alive
+            .Where(hunter => !IsFighting(hunter.Bot))
+            .Select(hunter => (Hunter: hunter, Gap: Vector3.Distance(hunter.Bot.Position, player.Position)))
+            .Where(one => one.Gap < FeelDistance || (one.Gap < CallDistance && HasView(one.Hunter.Bot, player)))
+            .OrderBy(one => one.Gap)
+            .FirstOrDefault();
+        if (caller.Hunter is null)
+        {
+            // Nothing to say before they are close
+            return true;
+        }
+
+        var wait = _menu.HuntersWarning.Value;
+        _spotted = true;
+        _attackAt = Time.time + wait;
+        _nextFoundLine = Time.time + 90;
+        _nextSearchLine = Time.time + 60;
+        _log.LogInfo($"A hunter calls out {caller.Gap:0} m away, they attack in {wait:0.#} s");
+        if (caller.Hunter.Talbot)
+        {
+            _met = true;
+            _nextTalbotLine = Time.time + 12;
+        }
+
+        Say(caller.Hunter, caller.Hunter.Talbot ? "found_1" : "found", player);
+        if (!_menu.HunterVoiceOn.Value || _menu.HunterVoiceVolume.Value == 0)
+        {
+            // Without their voices there has to be another warning
+            EFT.Communications.NotificationManager.DisplayWarningNotification("The hunters have found your contraband", EFT.Communications.ENotificationDurationType.Long);
+        }
+
+        return true;
+    }
+
+    private static bool HasView(BotOwner bot, Player player) =>
+        !Physics.Linecast(bot.Position + Vector3.up * 1.6f, player.Position + Vector3.up * 1.3f, LayerMask.GetMask("HighPolyCollider", "LowPolyCollider", "Terrain"));
 
     /// <summary>Once out of breath the game stops the running itself, but still takes him for a runner. So he has to stop before he can start again.</summary>
     private static void Run(Hunter hunter, bool run)
@@ -1032,6 +1235,7 @@ internal static class StalkPatches
     public static void Tick()
     {
         HunterCalls.Tick();
+        HunterLook.Step();
         try
         {
             Protect();
@@ -1083,6 +1287,7 @@ internal static class StalkPatches
             }
 
             _carries = CarriesContraband(player);
+            var warns = Challenge(player);
             Hunter? nearest = null;
             var gap = float.MaxValue;
             var sees = false;
@@ -1117,6 +1322,11 @@ internal static class StalkPatches
             if (sees && _carries)
             {
                 _spotted = true;
+            }
+
+            if (warns)
+            {
+                return;
             }
 
             // His own lines come first. The others have only the two. After the story he may have no quarrel with the player: then the
@@ -1234,10 +1444,11 @@ internal static class StalkPatches
         }
 
         var id = player.Id;
-        if (_carries || _spotted ? wanted.Add(id) : wanted.Remove(id))
+        var fight = _attacks && (_carries || _spotted);
+        if (fight ? wanted.Add(id) : wanted.Remove(id))
         {
             hostility!.UpdateHostilityStatusForAllPlayers();
-            _log.LogInfo(_carries || _spotted ? "The hunters want what the player carries" : "The hunters let the player be");
+            _log.LogInfo(fight ? "The hunters want what the player carries" : "The hunters let the player be");
         }
     }
 

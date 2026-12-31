@@ -453,10 +453,12 @@ public class CallScreen(IntPtr pointer) : MonoBehaviour(pointer)
 {
     private void LateUpdate()
     {
+        var before = System.Diagnostics.Stopwatch.GetTimestamp();
         CallPatches.Tick();
         VisitPatches.Tick();
         StalkPatches.Tick();
         MenuPicture.Tick();
         GogglePatches.Tick();
+        Cost.Frame(before);
     }
 }

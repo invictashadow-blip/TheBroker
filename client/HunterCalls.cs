@@ -72,10 +72,11 @@ internal static class HunterCalls
         if (parts[0] == "guard")
         {
             Posts = parts[1].Split(';').Select(spot => spot.Split(',')).Select(spot => new Vector3(Number(spot[0]), Number(spot[1]), Number(spot[2]))).ToList();
-            // They start with the raid, so the game must not wait for anything
-            wave.TriggerId = "";
             _log.LogInfo($"The hunters guard {Posts[0].ToString()}");
-            return false;
+            // They come as soon as the raid has started and it is known where the player is
+            _zones = Zones(parts[2]);
+            _squad = wave;
+            return true;
         }
 
         if (parts[0] == "talbot")
@@ -93,22 +94,24 @@ internal static class HunterCalls
             _forBait = (bait[1], bait[2]);
         }
 
-        _zones = parts[1]
-            .Split(';', StringSplitOptions.RemoveEmptyEntries)
-            .Select(zone => zone.Split(','))
-            .Select(zone => (zone[0], new Vector2(Number(zone[1]), Number(zone[2]))))
-            .ToList();
+        _zones = Zones(parts[1]);
         _squad = wave;
         _log.LogInfo($"The hunters wait: {(_forBait is not null ? "for the bait" : _forBoss ? "for a boss with contraband or a find" : "for a find")}, {_zones.Count} places to start from");
         return true;
 
         static float Number(string text) => float.Parse(text, CultureInfo.InvariantCulture);
+
+        static List<(string, Vector2)> Zones(string text) =>
+            text.Split(';', StringSplitOptions.RemoveEmptyEntries)
+                .Select(zone => zone.Split(','))
+                .Select(zone => (zone[0], new Vector2(Number(zone[1]), Number(zone[2]))))
+                .ToList();
     }
 
     /// <summary>The player has found a piece. The first one of a raid decides.</summary>
     public static void Found()
     {
-        if (_squad is null || _asked || _forBait is not null)
+        if (_squad is null || _asked || _forBait is not null || Posts.Count > 0)
         {
             return;
         }
@@ -118,8 +121,8 @@ internal static class HunterCalls
         _log.LogInfo($"The first find of this raid, the hunters come: {come}");
         if (come && _comeAt == 0)
         {
-            // Word has to get around first
-            _comeAt = Time.time + UnityEngine.Random.Range(15f, 40f);
+            // Word has to get around first, and nobody knows how long that takes
+            _comeAt = Time.time + UnityEngine.Random.Range(30f, 240f);
         }
     }
 
@@ -161,6 +164,11 @@ internal static class HunterCalls
             if (player is null || !player.HealthController.IsAlive || Singleton<IBotGame>.Instance is not { Status: GameStatus.Started } game)
             {
                 return;
+            }
+
+            if (_comeAt == 0 && Posts.Count > 0)
+            {
+                _comeAt = Time.time;
             }
 
             if (_comeAt == 0 && _forBait is { } bait && IsStashed(player, bait.Part, bait.Objective))

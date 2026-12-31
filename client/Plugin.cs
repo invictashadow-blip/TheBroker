@@ -3,7 +3,7 @@ using BepInEx.Unity.IL2CPP;
 
 namespace RedValuables.Client;
 
-[BepInPlugin("com.invicta.thebroker", "invictashadow-TheBroker", "1.0.1")]
+[BepInPlugin("com.invicta.thebroker", "invictashadow-TheBroker", "1.1.0")]
 [BepInDependency("com.sptushonka.core")]
 [BepInDependency("com.pappysmokepole.fieldtablet", BepInDependency.DependencyFlags.SoftDependency)]
 public class Plugin : BasePlugin
@@ -12,6 +12,7 @@ public class Plugin : BasePlugin
     {
         var menu = new Menu(Config, Log);
         menu.SendSoon();
+        LuckNews.Enable(Log);
 
         try
         {
@@ -77,6 +78,7 @@ public class Plugin : BasePlugin
         try
         {
             GogglePatches.Enable(Path.GetDirectoryName(typeof(Plugin).Assembly.Location)!, Log);
+            GunLook.Enable(Log);
         }
         catch (Exception ex)
         {
@@ -105,7 +107,7 @@ public class Plugin : BasePlugin
 
         try
         {
-            MenuPicture.Enable(Path.GetDirectoryName(typeof(Plugin).Assembly.Location)!, Log);
+            MenuPicture.Enable(Path.GetDirectoryName(typeof(Plugin).Assembly.Location)!, Config, Log);
             VisitPatches.Enable(Log);
         }
         catch (Exception ex)

@@ -217,6 +217,22 @@
       ]
     },
     {
+      "key": "assets/content/items/barter/redvaluables/item_talbot_mask.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/barter/redvaluables/item_hunter_mask.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
       "key": "assets/content/items/barter/redvaluables/item_hunting_party_poster.bundle",
       "dependencyKeys": [
         "assets/commonassets/physics/physicsmaterials.bundle",

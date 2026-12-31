@@ -78,6 +78,7 @@ public class RedSpawner(
                 AlwaysSpawn = menu.AlwaysSpawn,
                 LogSpawns = menu.LogSpawns,
                 MaxPerRaid = menu.MaxPerRaid,
+                BadLuckProtection = menu.BadLuckProtection,
                 MarkedRoomChance = menu.MarkedRoomChance,
                 HighValueRoomChance = menu.HighValueRoomChance,
                 BossChance = menu.BossChance,
@@ -89,6 +90,7 @@ public class RedSpawner(
                 SafeKeysFound = menu.SafeKeysFound,
                 HuntersChance = menu.HuntersChance,
                 TalbotChance = menu.TalbotChance,
+                HuntersMost = menu.HuntersMost,
                 HuntersAlways = menu.HuntersAlways,
                 HuntersOnlyContraband = menu.HuntersOnlyContraband,
                 Containers = old
@@ -117,6 +119,24 @@ public class RedSpawner(
         );
     }
 
+    /// <summary>What the bad luck protection multiplies all chances with in this raid. 1 is normal.</summary>
+    public double Luck { get => Volatile.Read(ref _luck); set => Volatile.Write(ref _luck, value); }
+    private double _luck = 1;
+
+    /// <summary>Whether opening this kind of safe is a real try. The easy ones on Factory have a rule with a lower chance and are not.</summary>
+    public bool Counts(string map, string tpl)
+    {
+        var rules = _rules;
+        return CanHold(rules, map)
+            && rules.For(map, tpl) is { Chance: > 0 } rule
+            && rules.Containers[tpl].All(other => other.Maps.Count > 0 || other.Chance <= rule.Chance);
+    }
+
+    public bool CountsBoss(string map, string role) => CanHold(_rules, map) && _rules.Config.BossChance > 0 && _bosses.Contains(role);
+
+    private bool CanHold(Rules rules, string map) =>
+        rules.Config.SpawnsEnabled && !IsExcluded(map) && rules.Multipliers.GetValueOrDefault(map, 1) > 0;
+
     /// <summary>How many pieces lie on this map. Bots are made in reserve, so what they carry says nothing; the client looks at the real ones.</summary>
     public int InRaid => Volatile.Read(ref _inRaid);
     private int _inRaid;
@@ -131,7 +151,7 @@ public class RedSpawner(
             return;
         }
 
-        var multiplier = rules.Multipliers.GetValueOrDefault(map, 1);
+        var multiplier = rules.Multipliers.GetValueOrDefault(map, 1) * Luck;
         List<Func<bool>> hits = [];
 
         foreach (var point in loot.Where(point => point.IsContainer && !Sealed.Contains(point.Id ?? "")))
@@ -185,7 +205,7 @@ public class RedSpawner(
         }
 
         var map = details.Location ?? "";
-        if (!config.AlwaysSpawn && !Roll(hunterChance ?? config.BossChance * rules.Multipliers.GetValueOrDefault(map, 1)))
+        if (!config.AlwaysSpawn && !Roll(hunterChance ?? config.BossChance * rules.Multipliers.GetValueOrDefault(map, 1) * Luck))
         {
             return;
         }

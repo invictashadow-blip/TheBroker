@@ -49,7 +49,8 @@
    "Name": "Hunter's flash drive",
    "ShortName": "Drive H",
    "Description": "An encrypted flash drive that one of the hunters had on him. The computer in the Intelligence Center can decode it.",
-   "Price": 20000
+   "Price": 20000,
+   "Red": true
   },
   {
    "Id": "fbd6d454fdbf1b649b857bbd",
@@ -73,11 +74,21 @@
    "From": "67a9ea004fb4a4a8a00d2828",
    "Name": "The Broker's mask",
    "ShortName": "Broker",
-   "Description": "A black balaclava with a skull and red lines, the only one of its kind. He wore it while there were still people looking for him. It fits a trophy place in the Hall of Fame, and it can be worn, but nobody will believe you.",
+   "Description": "Black armour plates and lenses that glow red, cracked and worn by everything it has been through. He wore it while there were still people looking for him. It still stops rifle rounds and fits a trophy place in the Hall of Fame. It can be worn, but nobody will believe you.",
    "Price": 250000,
    "Trophy": true,
    "Red": true,
+   "FaceArmor": 6,
    "Bundle": "assets/content/items/barter/redvaluables/item_broker_mask.bundle"
+  },
+  {
+   "Id": "e423e6b3d4f6d75330640fcc",
+   "From": "67a9ea004fb4a4a8a00d2828",
+   "Name": "Hunter's mask",
+   "ShortName": "Hunter M",
+   "Description": "A black balaclava with a skull and blue lines. Every hunter wears one, so that they know each other in the dark.",
+   "Price": 45000,
+   "Bundle": "assets/content/items/barter/redvaluables/item_hunter_mask.bundle"
   },
   {
    "Id": "d77d4a74da2a2e768f0a4d4a",
@@ -93,9 +104,11 @@
    "From": "6530e8587cbfc1e309011e37",
    "Name": "Talbot's mask",
    "ShortName": "Talbot",
-   "Description": "A red balaclava with a skull painted across half of it. The leader of the hunters wore it, so that the others always knew whom to follow.",
+   "Description": "Dark red armour plates and lenses that glow. The leader of the hunters wore it, so that the others always knew whom to follow. It stops pistol rounds, but hardly a rifle.",
    "Price": 200000,
-   "Red": true
+   "Red": true,
+   "FaceArmor": 3,
+   "Bundle": "assets/content/items/barter/redvaluables/item_talbot_mask.bundle"
   },
   {
    "Id": "18c5baac469c770f7bcc4f9e",
@@ -2948,83 +2961,6 @@
         }
        ]
       }
-     },
-     {
-      "id": "2d495266bd519ebb7e2f63a6",
-      "index": 3,
-      "dynamicLocale": false,
-      "globalQuestCounterId": "",
-      "parentId": "",
-      "conditionType": "CounterCreator",
-      "visibilityConditions": [],
-      "value": 4,
-      "type": "Elimination",
-      "oneSessionOnly": false,
-      "isResetOnConditionFailed": false,
-      "isNecessary": false,
-      "doNotResetIfCounterCompleted": false,
-      "completeInSeconds": 0,
-      "isNotGroupProgress": false,
-      "counter": {
-       "id": "d7f302e2e5eea6f578239f95",
-       "conditions": [
-        {
-         "id": "32e09d490fef9e60f7542922",
-         "dynamicLocale": false,
-         "conditionType": "Kills",
-         "target": "Savage",
-         "compareMethod": ">=",
-         "value": 1,
-         "weapon": [],
-         "distance": {
-          "value": 0,
-          "compareMethod": ">="
-         },
-         "weaponModsInclusive": [],
-         "weaponModsExclusive": [],
-         "enemyEquipmentInclusive": [],
-         "enemyEquipmentExclusive": [],
-         "weaponCaliber": [],
-         "savageRole": [
-          "pmcBotBlackDiv"
-         ],
-         "bodyPart": [],
-         "daytime": {
-          "from": 0,
-          "to": 0
-         },
-         "enemyHealthEffects": [],
-         "enemyHealthBuffs": [],
-         "resetOnSessionEnd": false
-        },
-        {
-         "id": "9cd87c291e9f495c7b444958",
-         "dynamicLocale": false,
-         "conditionType": "Location",
-         "target": [
-          "bigmap",
-          "factory4_day",
-          "factory4_night",
-          "Interchange",
-          "laboratory",
-          "Lighthouse",
-          "RezervBase",
-          "Sandbox_high",
-          "Shoreline",
-          "TarkovStreets",
-          "Woods"
-         ]
-        },
-        {
-         "id": "14dce64e1cd32cc0904c294f",
-         "dynamicLocale": false,
-         "conditionType": "Location",
-         "target": [
-          "laboratory"
-         ]
-        }
-       ]
-      }
      }
     ],
     "Fail": [],
@@ -4002,6 +3938,12 @@
   }
  ],
  "Texts": {
+  "92fcc53b4f83b02a7b8c1cfb_carried": "Extract with the tags",
+  "92fcc53b4f83b02a7b8c1cfb_carried_hint": "You have both. After the raid, hand them over to The Broker",
+  "92fcc53b4f83b02a7b8c1cfb_stash": "Hand the Hunter's tags over to The Broker",
+  "e0fad0ae11c25ed59558f415_carried": "Extract with the ledger",
+  "e0fad0ae11c25ed59558f415_carried_hint": "You have it. After the raid, hand it over to The Broker",
+  "e0fad0ae11c25ed59558f415_stash": "Hand the ledger over to The Broker",
   "73ffa22caa6fcb3cab6a4edf whileAvailableMessageText": "I do not repeat myself, and I do not write down what matters. Sit down at the computer in your Intelligence Center. Alone.",
   "b7a901bdf89153adb0bd65ef": "Answer The Broker",
   "321efdab5ca6bd8b9520c1da": "",
@@ -4017,7 +3959,6 @@
   "73ffa22caa6fcb3cab6a4edf declinePlayerMessage": "",
   "73ffa22caa6fcb3cab6a4edf completePlayerMessage": "",
   "6d4a1c7c1d5b054b294bae66": "Eliminate 2 hunters on Customs (In one raid)",
-  "2d495266bd519ebb7e2f63a6": "Eliminate 4 hunters in The Lab",
   "0d69367f32aec450810b4334": "Eliminate Talbot",
   "d652540ca1f3231d1f19603a": "Search the paramedic's car on Customs",
   "f89637551cef001d8ee68454": "Search the warehouse of seized goods on Customs",
@@ -4302,11 +4243,11 @@
   "584ab6c30d99c84bbf5d7225": "",
   "fbb7c1ae1b9ed56c5c0b11fe questNoteText": "Talbot is gone. One thing is left: the worn tag goes back to the man it belongs to.\n\nThe Broker will call me on the laptop as soon as the tag is in my stash.",
   "484d1903f3fe317971a2b898 questNoteText": "The Broker has his name back, and I know which dog he was. What happened to the ledger was my decision.\n\nHe says there are still pieces out there. I believe we will hear from each other.",
-  "e8d13eecef44c18e0003b1ab_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 320,000 EXP, The Broker standing +0.18, The Broker's mask, Heart of Norvinsk, The Hunting Party poster, achievement: No Names Left",
+  "e8d13eecef44c18e0003b1ab_hint": "Hand it over to The Broker. It has to be in your stash\nReward: 320,000 EXP, The Broker standing +0.18, The Broker's mask, Heart of Norvinsk, The Hunting Party poster, the hunters' black outfits, achievement: No Names Left",
   "ebc5924281d9de547c8eece3 name": "",
   "ebc5924281d9de547c8eece3 description": "",
   "ebc5924281d9de547c8eece3 note": "",
-  "ebc5924281d9de547c8eece3 successMessageText": "My old mask, and the one stone I never wanted to sell. The poster is how the unit liked to see itself. Hang it where you can laugh at it.",
+  "ebc5924281d9de547c8eece3 successMessageText": "My old mask, and the one stone I never wanted to sell. The poster is how the unit liked to see itself. Hang it where you can laugh at it. My old gear is with your clothes. Wear it well.",
   "ebc5924281d9de547c8eece3 startedMessageText": "",
   "ebc5924281d9de547c8eece3 failMessageText": "",
   "ebc5924281d9de547c8eece3 changeQuestMessageText": "",
@@ -4439,9 +4380,7 @@
     "5a154d5cfcdbcb001a3b00da"
    ],
    "FaceCover": [
-    "5ab8f39486f7745cd93a1cca",
-    "689b404db49f27df1c0873f6",
-    "5b432f3d5acfc4704b4a1dfb"
+    "e423e6b3d4f6d75330640fcc"
    ],
    "FirstPrimaryWeapon": [
     "5447a9cd4bdc2dbd208b4567",
@@ -4452,6 +4391,122 @@
     "5cc82d76e24e8d00134b4b83"
    ]
   },
+  "Outfits": [
+   {
+    "Body": "688ddcdd0551c30a1700d75e",
+    "Feet": "688dddcd152c0d0767056496",
+    "Vest": "689479a4a733b1602007e2eb",
+    "Build": [
+     {
+      "Tpl": "689479a4a733b1602007e2eb",
+      "Slot": "",
+      "On": 0
+     },
+     {
+      "Tpl": "656faf0ca0dce000a2020f77",
+      "Slot": "Back_plate",
+      "On": 0
+     },
+     {
+      "Tpl": "656faf0ca0dce000a2020f77",
+      "Slot": "Front_plate",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5f3a348f18317750ab4be",
+      "Slot": "Soft_armor_back",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5f30248f18317750ab20b",
+      "Slot": "Soft_armor_front",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5f3ec7c9f6975d00238be",
+      "Slot": "Soft_armor_left",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5f42948f18317750ab543",
+      "Slot": "soft_armor_right",
+      "On": 0
+     }
+    ]
+   },
+   {
+    "Body": "688df7e020025952eb0e0628",
+    "Feet": "688df7b620025952eb0e0626",
+    "Vest": "68947a4be4bf255d1b0ca746",
+    "Build": [
+     {
+      "Tpl": "68947a4be4bf255d1b0ca746",
+      "Slot": "",
+      "On": 0
+     },
+     {
+      "Tpl": "655746010177119f4a097ff7",
+      "Slot": "Back_plate",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5ea756e534ad0110eca16",
+      "Slot": "Collar",
+      "On": 0
+     },
+     {
+      "Tpl": "655746010177119f4a097ff7",
+      "Slot": "Front_plate",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5eadd2c125bac5a097cbf",
+      "Slot": "Groin",
+      "On": 0
+     },
+     {
+      "Tpl": "6557458f83942d705f0c4962",
+      "Slot": "Left_side_plate",
+      "On": 0
+     },
+     {
+      "Tpl": "6557458f83942d705f0c4962",
+      "Slot": "Right_side_plate",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5eb16c4e56258880dfe96",
+      "Slot": "Shoulder_l",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5eb856e534ad0110efa05",
+      "Slot": "Shoulder_r",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5ea26200341f12e08de79",
+      "Slot": "Soft_armor_back",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5eaab48f18317750a0b92",
+      "Slot": "Soft_armor_front",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5eb4c200341f12e08e7d1",
+      "Slot": "Soft_armor_left",
+      "On": 0
+     },
+     {
+      "Tpl": "68a5eba93acdf023050b1c15",
+      "Slot": "soft_armor_right",
+      "On": 0
+     }
+    ]
+   }
+  ],
   "TagId": "e73201cddcf9039f3f83242d",
   "GogglesId": "ef33ae29f5d286b2626e458d",
   "GogglesBase": "5c0558060db834001b735271",
@@ -4588,6 +4643,21 @@
      "Tpl": "6529109524cbe3c74a05e5b7",
      "Slot": "mod_charge",
      "On": 0
+    },
+    {
+     "Tpl": "665d5d9e338229cfd6078da1",
+     "Slot": "mod_foregrip",
+     "On": 10
+    },
+    {
+     "Tpl": "6269545d0e57f218e4548ca2",
+     "Slot": "mod_mount_000",
+     "On": 10
+    },
+    {
+     "Tpl": "689c887cd18a3665b8045743",
+     "Slot": "mod_tactical",
+     "On": 16
     }
    ],
    [

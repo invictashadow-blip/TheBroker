@@ -23,7 +23,8 @@ public class RedValuablesMod(
     RagfairConfig ragfairConfig,
     PmcConfig pmcConfig,
     RedSpawner spawner,
-    SafeKeys safeKeys
+    SafeKeys safeKeys,
+    Luck luck
 ) : IOnLoad
 {
     // Item class, handbook category, and the vanilla item whose general properties are cloned
@@ -50,6 +51,7 @@ public class RedValuablesMod(
         new LocationLootPatch().Enable();
         new BotLootPatch().Enable();
         new FleaOffersPatch().Enable();
+        luck.Setup();
 
         logger.Success(
             $"[The Broker] {added.Count} contraband items added, spawns {(config.SpawnsEnabled ? "on" : "off")}, {rooms.Values.Sum(r => r.Count)} high-value rooms"

@@ -16,6 +16,8 @@ public record ModConfig
     public bool LogSpawns { get; set; }
     /// <summary>Most red items the map itself can hold in one raid. Items carried by bosses are not counted.</summary>
     public int MaxPerRaid { get; set; } = 3;
+    /// <summary>Raises all chances after several raids in a row without a find, see Luck.cs.</summary>
+    public bool BadLuckProtection { get; set; }
     /// <summary>Multiplies the trader value of every red item.</summary>
     public double ValueMultiplier { get; set; } = 1;
     /// <summary>Lets players list red items on the flea market.</summary>
@@ -39,9 +41,11 @@ public record ModConfig
     /// <summary>How many percent of those keys stay on the map and on ordinary bots. 100 leaves them alone.</summary>
     public double SafeKeysFound { get; set; } = 50;
     /// <summary>Chance in percent that the hunters are there from the start when a map or a boss holds contraband. The client plugin decides about finds.</summary>
-    public double HuntersChance { get; set; } = 50;
+    public double HuntersChance { get; set; } = 20;
     /// <summary>Once the story is finished: chance in percent that Talbot is with the hunters who come to The Lab.</summary>
     public double TalbotChance { get; set; } = 20;
+    /// <summary>With their leader, 2 to 4. The last fight of the story always has its full squad.</summary>
+    public int HuntersMost { get; set; } = 4;
     /// <summary>For testing: the hunters come to every raid, with or without contraband and before the story.</summary>
     public bool HuntersAlways { get; set; }
     /// <summary>The hunters leave players alone who carry no contraband. The client plugin turns them hostile.</summary>

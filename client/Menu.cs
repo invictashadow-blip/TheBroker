@@ -23,6 +23,7 @@ public class Menu
     private readonly ConfigEntry<bool> _always;
     private readonly ConfigEntry<bool> _logSpawns;
     private readonly ConfigEntry<int> _max;
+    private readonly ConfigEntry<bool> _luck;
     private readonly ConfigEntry<float> _marked;
     private readonly ConfigEntry<float> _highValue;
     private readonly ConfigEntry<float> _boss;
@@ -31,6 +32,7 @@ public class Menu
     private readonly ConfigEntry<float> _huntersRed;
     private readonly ConfigEntry<float> _huntersKeys;
     private readonly ConfigEntry<float> _talbot;
+    private readonly ConfigEntry<int> _huntersMost;
     private readonly ConfigEntry<float> _keyPrice;
     private readonly ConfigEntry<int> _keyLowest;
     private readonly ConfigEntry<float> _keysFound;
@@ -47,6 +49,8 @@ public class Menu
     public ConfigEntry<bool> HuntersTrack { get; }
     public ConfigEntry<float> HuntersFind { get; }
     public ConfigEntry<bool> HuntersOnlyContraband { get; }
+    public ConfigEntry<float> HuntersWarning { get; }
+    public ConfigEntry<bool> HunterSofterAim { get; }
     public ConfigEntry<bool> HunterVoiceOn { get; }
     public ConfigEntry<int> HunterVoiceVolume { get; }
 
@@ -55,11 +59,12 @@ public class Menu
         _log = log;
         _timer = new System.Threading.Timer(_ => Send());
 
+        var presets = new DifficultyPresets(config);
         // The sections in the settings file stay as they are, so saved values are kept. These are only what the menu shows
-        var general = new MenuSection(config, "General", "Contraband on or off, and how much of it per raid.", "Contraband spawns", "Most per raid");
+        var general = new MenuSection(config, "General", "Contraband on or off, and how much of it per raid.", "Contraband spawns", "Most per raid", "Bad luck protection");
         var chances = new MenuSection(config, "Chance per place", "How likely each safe, room and boss holds contraband.", "Safes", "Open safes on Factory", "Bank safes", "Labyrinth supply crates", "Marked rooms", "High-value key rooms", "Bosses");
         var maps = new MenuSection(config, "Chance per map modifier", "Makes contraband more or less likely per map.", "The Labyrinth", "The Lab", "Icebreaker", "Customs", "Interchange", "Lighthouse", "Reserve", "Shoreline", "Streets of Tarkov", "Woods", "Factory", "Ground Zero");
-        var hunters = new MenuSection(config, "Hunters", "The Broker's old unit: on or off, and how often they come.", "Hunters appear", "Chance they come", "Chance they come for a find", "Contraband on hunters", "Keys on hunters", "Hunters track you", "Only attack for contraband", "Hunters speak", "Voice volume");
+        var hunters = new MenuSection(config, "Hunters", "The Broker's old unit: on or off, and how often they come.", "Hunters appear", "Chance they come", "Chance they come for a find", "Contraband on hunters", "Keys on hunters", "Hunters track you", "Only attack for contraband", "Warning before they attack", "Softer aim", "Hunters speak", "Voice volume");
         var keys = new MenuSection(config, "Safe keys", "Price and rarity of the keys to safes and valuable rooms.", "Price on the flea market", "Lowest price", "How many are left in raids");
         var sound = new MenuSection(config, "Find sound", "The sound when you find contraband.", "On or off", "Volume");
         var voice = new MenuSection(config, "Laptop voice", "The Broker's voice when he calls the hideout laptop.", "On or off", "Volume");
@@ -83,6 +88,12 @@ public class Menu
             "Most red items per raid",
             3,
             new ConfigDescription("Limit for the map. Items carried by bosses are not counted.", new AcceptableValueRange<int>(0, 20), general.Add("Most contraband per raid"))
+        );
+        _luck = config.Bind(
+            General,
+            "Bad luck protection",
+            false,
+            Text(general, "Bad luck protection", "After 5 raids in a row without finding contraband, every further one raises all chances by a quarter of the normal ones, up to three times as much. A find sets them back to normal. Only raids in which you opened a safe or killed a boss count. The open safes on Factory do not. Applies from the next raid.")
         );
 
         _containers.Add((Chance(config, chances, "Safes", 2), ["Safe", "Elevator safe"]));
@@ -153,7 +164,7 @@ public class Menu
         _hunters = config.Bind(
             Hunting,
             "Chance they come",
-            50f,
+            20f,
             new ConfigDescription(
                 "Chance in percent that the hunters are there from the start when there is contraband on the map or on a boss. They start to appear in part 3 of the story The Hunting Party, and always come when a story task needs them.",
                 new AcceptableValueRange<float>(0, 100),
@@ -163,7 +174,7 @@ public class Menu
         HuntersFind = config.Bind(
             Hunting,
             "Chance they come for a find",
-            80f,
+            35f,
             new ConfigDescription(
                 "If the hunters are not there yet: chance in percent that they come after you have found your first piece of contraband in the raid. They come once per raid at most.",
                 new AcceptableValueRange<float>(0, 100),
@@ -181,6 +192,12 @@ public class Menu
             "Keys on hunters",
             50f,
             new ConfigDescription("Chance in percent that each hunter carries a key to a safe or storage room, mostly for the map you are on, or a keycard for The Lab.", new AcceptableValueRange<float>(0, 100), hunters.Add("Keys on hunters"))
+        );
+        _huntersMost = config.Bind(
+            Hunting,
+            "Most hunters in a squad",
+            4,
+            new ConfigDescription("The largest squad that can come, its leader included. At 4 it is 3 or 4 of them, and one more when Talbot is back. Factory always has 2, and the last fight of the story always has its full squad.", new AcceptableValueRange<int>(2, 4), hunters.Add("Most hunters in a squad"))
         );
         _talbot = config.Bind(
             Hunting,
@@ -200,6 +217,18 @@ public class Menu
             true,
             Text(hunters, "Only attack for contraband", "The hunters leave you alone until you carry contraband or shoot at them. Turn off and they attack on sight. Applies from the next raid.")
         );
+        HuntersWarning = config.Bind(
+            Hunting,
+            "Warning before they attack",
+            5f,
+            new ConfigDescription("Seconds between their call that they have found your contraband and the first shot. They only call out once they are close. If you shoot first, they do not wait. Not for hunters that a story task sends to fight you.", new AcceptableValueRange<float>(0, 15), hunters.Add("Warning before they attack"))
+        );
+        HunterSofterAim = config.Bind(
+            Hunting,
+            "Softer aim",
+            true,
+            Text(hunters, "Softer aim", "The hunters see less far and aim slower and less precisely than Black Division. Turn off and they fight like Black Division. Talbot always does.")
+        );
         HunterVoiceOn = config.Bind(Hunting, "Hunters speak", true, Text(hunters, "Hunters speak", "They say so when they search for contraband and when they have found somebody who carries it."));
         HunterVoiceVolume = config.Bind(
             Hunting,
@@ -214,6 +243,41 @@ public class Menu
             Text(testing, "Hunters always come", "The hunters come to every raid, also without contraband on the map and before The Broker's story has started. Not on Ground Zero below level 21, Labyrinth, Icebreaker and Terminal.")
         );
 
+        // The hunters came more often up to 1.0.1. Whoever never changed those two chances gets the new ones, once
+        var rarer = config.Bind("Main menu", "Hunters are rarer", false, new ConfigDescription("Already done.", null, new ConfigurationManagerAttributes { Browsable = false }));
+        if (!rarer.Value)
+        {
+            if (_hunters.Value == 50f)
+            {
+                _hunters.Value = (float)_hunters.DefaultValue;
+            }
+
+            if (HuntersFind.Value == 80f)
+            {
+                HuntersFind.Value = (float)HuntersFind.DefaultValue;
+            }
+
+            rarer.Value = true;
+        }
+
+        // Relaxed, then Hardcore. Standard is the default of each
+        foreach (var (entry, relaxed, hardcore) in new[] { (0, 3f, 1.25f), (1, 0.4f, 0.15f), (2, 4.5f, 2f), (3, 4.5f, 2f), (4, 1.5f, 0.65f) })
+        {
+            presets.Add(_containers[entry].Entry, relaxed, hardcore);
+        }
+
+        presets.Add(_marked, 15, 6.5f);
+        presets.Add(_highValue, 4.5f, 2);
+        presets.Add(_boss, 7.5f, 3.25f);
+        presets.Add(_max, 4, 2);
+        presets.Add(_luck, true, false);
+        presets.Add(_hunters, 10, 40);
+        presets.Add(HuntersFind, 20, 60);
+        presets.Add(_huntersMost, 3, 4);
+        presets.Add(HuntersWarning, 10, 2);
+        presets.Add(HunterSofterAim, true, false);
+        presets.Add(_keysFound, 75, 35);
+        presets.Start(config);
 
         config.SettingChanged += (_, args) =>
         {
@@ -255,6 +319,7 @@ public class Menu
                 AlwaysSpawn = _always.Value,
                 LogSpawns = _logSpawns.Value,
                 MaxPerRaid = _max.Value,
+                BadLuckProtection = _luck.Value,
                 MarkedRoomChance = _marked.Value,
                 HighValueRoomChance = _highValue.Value,
                 BossChance = _boss.Value,
@@ -266,6 +331,7 @@ public class Menu
                 SafeKeysFound = _keysFound.Value,
                 HuntersChance = _hunters.Value,
                 TalbotChance = _talbot.Value,
+                HuntersMost = _huntersMost.Value,
                 HuntersAlways = _huntersAlways.Value,
                 HuntersOnlyContraband = HuntersOnlyContraband.Value,
                 Containers = Flatten(_containers),

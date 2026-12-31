@@ -22,6 +22,7 @@ using SPTarkov.Server.Core.Models.Eft.Quests;
 using SPTarkov.Server.Core.Models.Spt.Config;
 using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Models.Spt.Tables;
+using SPTarkov.Server.Core.Services.Profile;
 using SPTarkov.Server.Core.Routers;
 using SPTarkov.Server.Core.Services.Modding.Custom;
 
@@ -66,6 +67,8 @@ public record StoryItem
     public bool Preset { get; set; }
     /// <summary>The red background of the contraband.</summary>
     public bool Red { get; set; }
+    /// <summary>Protection class of a mask that stops bullets. 0 for all others.</summary>
+    public int FaceArmor { get; set; }
     /// <summary>A model of its own, shipped with the mod.</summary>
     public string Bundle { get; set; } = "";
     /// <summary>Red, green and blue of the night vision picture.</summary>
@@ -130,6 +133,15 @@ public record StoryPart
     }
 }
 
+/// <summary>Clothes and the vest that goes with them, with its plates.</summary>
+public record HunterOutfit
+{
+    public string Body { get; set; } = "";
+    public string Feet { get; set; } = "";
+    public string Vest { get; set; } = "";
+    public List<StoryPart> Build { get; set; } = [];
+}
+
 public record StoryHunters
 {
     /// <summary>The part that asks for hunters. They show up from the moment it starts.</summary>
@@ -170,6 +182,8 @@ public record StoryHunters
     public List<string> AvoidZones { get; set; } = [];
     public List<string> Names { get; set; } = [];
     public Dictionary<SPTarkov.Server.Core.Models.Enums.EquipmentSlots, List<string>> Gear { get; set; } = [];
+    /// <summary>What they wear: first the light one, then the heavy one that about one in each squad has.</summary>
+    public List<HunterOutfit> Outfits { get; set; } = [];
     public string TagId { get; set; } = "";
     public string TagName { get; set; } = "";
     public string TagShortName { get; set; } = "";
@@ -222,7 +236,8 @@ public class Story(
     ProfileHelper profileHelper,
     HideoutTable hideoutTable,
     RewardHelper rewardHelper,
-    QuestHelper questHelper
+    QuestHelper questHelper,
+    InventoryHelper inventoryHelper
 ) : IOnLoad
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
@@ -236,6 +251,7 @@ public class Story(
         AddGoggles(data.Hunters);
         foreach (var extra in data.Extras)
             AddExtra(extra, data.Hunters.LeaderBuilds);
+        FoundPaperPatch.Papers = data.Hunters.Papers;
         foreach (var paper in data.Hunters.Papers)
             AddPaper(paper, data.Hunters.LedgerPart);
         if (!config.BrokerEnabled)
@@ -287,8 +303,15 @@ public class Story(
         new DecodedPatch().Enable();
         new TagCallPatch().Enable();
         BackgroundPatch.Add(templateTable, localeTable, data.AchievementId);
+        if (Wardrobe.Add(templateTable, localeTable) is { Count: > 0 } missing)
+            logger.Error($"[The Broker] Clothes skipped, the game does not have their models: {string.Join(", ", missing)}");
         new BackgroundPatch().Enable();
         new TagCallOnStartPatch().Enable();
+        new FoundPaperPatch().Enable();
+        GrownMaskPatch.Inventories = inventoryHelper;
+        GrownMaskPatch.Items = templateTable;
+        GrownMaskPatch.Log = logger;
+        new GrownMaskPatch().Enable();
         new TagsTravelPatch().Enable();
         new RestStartPatch().Enable();
         logger.Success($"[The Broker] Story chapter added: {added - 1} parts");
@@ -434,6 +457,14 @@ public class Story(
             props.Prefab = props.Prefab! with { Path = data.Bundle, Rcid = "" };
         }
 
+        if (data.FaceArmor > 0)
+        {
+            ArmorFace(props, data.FaceArmor);
+            // As large as the game's own armoured masks
+            props.Width = props.Height = GrownMaskPatch.Size;
+            GrownMaskPatch.Masks.Add(data.Id);
+        }
+
         // The game looks up how a weapon comes out of the box
         if (data.Preset && builds.Find(parts => parts[0].Tpl == data.Id) is { } build)
         {
@@ -449,6 +480,38 @@ public class Story(
 
         KeepOutOfLoot(data.Id);
     }
+
+    /// <summary>
+    /// Protects what the strongest face shield of the game does, with its values or those of a light ballistic mask, but without the dark edges it puts on the screen or slower
+    /// turning. Like the game's own hard masks it leaves no room for glasses and some hats.
+    /// </summary>
+    private void ArmorFace(TemplateItemProperties props, int level)
+    {
+        var shield = templateTable.Items[level >= 6 ? Shield : LightMask].Properties!;
+        var hard = templateTable.Items[HardMask].Properties!;
+        props.ArmorClass = level;
+        props.ArmorColliders = [.. templateTable.Items[Shield].Properties!.ArmorColliders!];
+        props.ArmorMaterial = shield.ArmorMaterial;
+        props.ArmorType = shield.ArmorType;
+        props.Durability = props.MaxDurability = shield.MaxDurability;
+        props.BluntThroughput = shield.BluntThroughput;
+        props.RicochetParams = shield.RicochetParams;
+        props.Indestructibility = shield.Indestructibility;
+        props.RepairCost = shield.RepairCost;
+        props.Weight = shield.Weight;
+        props.MaterialType = shield.MaterialType;
+        props.FaceShieldComponent = false;
+        props.FaceShieldMask = hard.FaceShieldMask;
+        props.FaceCoverMask = hard.FaceCoverMask;
+        props.MousePenalty = props.SpeedPenaltyPercent = props.WeaponErgonomicPenalty = 0;
+        props.BlocksEyewear = hard.BlocksEyewear;
+        props.ConflictingItems = [.. hard.ConflictingItems!];
+    }
+
+    // The Maska-1SCh face shield, the CQCM ballistic mask, and the armoured Death Shadow mask whose place on the head ours has
+    private const string Shield = "5c0919b50db834001b7ce3b9";
+    private const string LightMask = "657089638db3adca1009f4ca";
+    private const string HardMask = "68a9b821cdf661cc5a0626c6";
 
     /// <summary>Half an hour in the Intelligence Center, open from the moment the step starts.</summary>
     private void AddCraft(StoryHunters data) =>
@@ -571,6 +634,7 @@ public class TagCallPatch : AbstractPatch
         {
             if (Profiles.GetPmcProfile(sessionId) is not { Quests: not null } pmc)
                 return;
+            FoundPaperPatch.Count(pmc);
             // Also for those who finished the chapter before there was an achievement for each answer
             foreach (var ending in Endings.Where(ending => pmc.GetQuestStatus(ending.Call) == QuestStatusEnum.Success
                 && pmc.Variables?.TryGetValue(ending.Variable, out var answer) == true && Convert.ToDouble(answer) == ending.Value
@@ -672,9 +736,11 @@ public class BackgroundPatch : AbstractPatch
 {
     internal static readonly MongoId Id = new("39f0456e89e9887decb2a6f2");
     private static string _achievement = "";
+    private static TemplateTable? _templates;
 
     internal static void Add(TemplateTable templates, LocaleTable locales, string achievement)
     {
+        _templates = templates;
         _achievement = achievement;
         const string name = "TheBrokerEnvironmentUI";
         templates.Customization[Id] = new CustomizationItem
@@ -732,7 +798,10 @@ public class BackgroundPatch : AbstractPatch
     {
         try
         {
-            if (State(sessionId) > 0 && !__result.Exists(unlocked => unlocked.Id == Id))
+            if (State(sessionId) == 0)
+                return;
+            Wardrobe.Unlock(__result, _templates!);
+            if (!__result.Exists(unlocked => unlocked.Id == Id))
                 __result.Add(new CustomisationStorage { Id = Id, Source = "achievement", Type = CustomisationType.ENVIRONMENT });
         }
         catch (Exception ex)
@@ -784,6 +853,124 @@ public class TagCallOnStartPatch : AbstractPatch
 
     [PatchPostfix]
     public static void Postfix(MongoId sessionId, List<Quest> __result) => TagCallPatch.Hold(sessionId, __result);
+}
+
+/// <summary>
+/// The folders of part 4 count as soon as they are looted (ObjectivePatches.cs does that in the raid). Up to 1.0.1 they had to be read,
+/// and a folder that was found but not read never came back. The game starts with a check of the profile, which is where those players
+/// get past it.
+/// </summary>
+public class FoundPaperPatch : AbstractPatch
+{
+    internal static List<StoryPaper> Papers = [];
+
+    protected override MethodBase GetTargetMethod() =>
+        typeof(ProfileFixerService).GetMethod(nameof(ProfileFixerService.CheckForAndFixPmcProfileIssues))
+        ?? throw new InvalidOperationException("CheckForAndFixPmcProfileIssues not found");
+
+    [PatchPostfix]
+    public static void Postfix(PmcData pmcProfile) => Count(pmcProfile);
+
+    internal static void Count(PmcData? pmc)
+    {
+        if (pmc?.CompletableItems is not { } found)
+            return;
+        foreach (var paper in Papers.Where(paper => found.ContainsKey(paper.Id)))
+            found[paper.Id] = true;
+    }
+}
+
+/// <summary>
+/// The Broker's and Talbot's masks took a single cell up to 1.0.1. One that no longer fits where it lies goes to a free place in the
+/// stash, or on the sorting table, before the game gets to see the profile.
+/// </summary>
+public class GrownMaskPatch : AbstractPatch
+{
+    internal const int Size = 2;
+    internal static readonly HashSet<MongoId> Masks = [];
+    internal static InventoryHelper Inventories = null!;
+    internal static TemplateTable Items = null!;
+    internal static ISptLogger<Story> Log = null!;
+
+    protected override MethodBase GetTargetMethod() =>
+        typeof(ProfileFixerService).GetMethod(nameof(ProfileFixerService.CheckForAndFixPmcProfileIssues))
+        ?? throw new InvalidOperationException("CheckForAndFixPmcProfileIssues not found");
+
+    [PatchPostfix]
+    public static void Postfix(PmcData pmcProfile)
+    {
+        if (pmcProfile?.Inventory?.Items is not { } items)
+            return;
+        // Whatever is worn or shown in the Hall of Fame has no place in a grid
+        foreach (var mask in items.Where(item => Masks.Contains(item.Template) && item.Location is not null).ToList())
+        {
+            var at = items.IndexOf(mask);
+            items.RemoveAt(at);
+            try
+            {
+                if (!Fits(pmcProfile, mask) && !Move(pmcProfile, mask))
+                    Log.Warning("[The Broker] There is no room for a mask that has grown, move it in the game");
+            }
+            catch (Exception ex)
+            {
+                Log.Error($"[The Broker] A mask stays where it is: {ex}");
+            }
+            finally
+            {
+                items.Insert(at, mask);
+            }
+        }
+    }
+
+    private static bool Fits(PmcData pmc, Item mask)
+    {
+        if (mask.GetParsedLocation() is not { X: { } x, Y: { } y } || Map(pmc, mask) is not { } map)
+            return false;
+        if (x < 0 || y < 0 || y + Size > map.GetLength(0) || x + Size > map.GetLength(1))
+            return false;
+        for (var row = y; row < y + Size; row++)
+        for (var column = x; column < x + Size; column++)
+            if (map[row, column] != 0)
+                return false;
+        return true;
+    }
+
+    /// <summary>What is taken in the grid the mask lies in, without the mask itself.</summary>
+    private static int[,]? Map(PmcData pmc, Item mask)
+    {
+        var inventory = pmc.Inventory!;
+        if (mask.ParentId == inventory.Stash?.ToString())
+            return Inventories.GetStashSlotMap(pmc);
+        if (mask.ParentId == inventory.SortingTable?.ToString())
+            return Inventories.GetSortingTableSlotMap(pmc);
+        var holder = inventory.Items!.Find(item => item.Id.ToString() == mask.ParentId);
+        var grid = holder is null ? null : Items.Items.GetValueOrDefault(holder.Template)?.Properties?.Grids?.FirstOrDefault(grid => grid.Name == mask.SlotId)?.Properties;
+        if (grid?.CellsH is not { } columns || grid.CellsV is not { } rows)
+            return null;
+        // A backpack or rig can have several grids
+        var inside = inventory.Items.Where(item => item.ParentId != mask.ParentId || item.SlotId == mask.SlotId);
+        return Inventories.GetContainerMap(columns, rows, inside, holder!.Id);
+    }
+
+    private static bool Move(PmcData pmc, Item mask)
+    {
+        var inventory = pmc.Inventory!;
+        foreach (var (place, map) in new (MongoId?, Func<int[,]>)[]
+        {
+            (inventory.Stash, () => Inventories.GetStashSlotMap(pmc)),
+            (inventory.SortingTable, () => Inventories.GetSortingTableSlotMap(pmc)),
+        })
+        {
+            if (place is not { } id || map().FindSlotForItem(Size, Size) is not { Success: true, X: { } x, Y: { } y })
+                continue;
+            mask.ParentId = id.ToString();
+            mask.SlotId = "hideout";
+            mask.Location = new ItemLocationOrIndex(new ItemLocation { X = x, Y = y, R = ItemRotation.Horizontal, Rotation = false });
+            Log.Info($"[The Broker] A mask is larger now and has moved to {(id == inventory.Stash ? "a free place in the stash" : "the sorting table")}");
+            return true;
+        }
+        return false;
+    }
 }
 
 /// <summary>The end of a raid, as PMC or Scav and however it went, is when the tags or the ledger reach The Broker.</summary>

@@ -11681,6 +11681,111 @@
      "TraderId": null
     },
     {
+     "Id": "fb41e568c86cdcaf31ecb9b6",
+     "DialogSide": "Npc",
+     "IconType": "DialogBubble",
+     "ConfirmationKey": null,
+     "AnimationData": {
+      "animations": [],
+      "secondaryAnimations": [],
+      "lipSyncs": [
+       {
+        "lipSyncId": "broker_seventh_gift",
+        "start": 0.0,
+        "end": 12.52,
+        "volume": 1.0
+       }
+      ],
+      "subtitles": [
+       {
+        "id": "8478b5338bba2095d7999d6b",
+        "start": 0.0,
+        "end": 12.52
+       }
+      ],
+      "media": {
+       "image": null,
+       "music": null,
+       "sound": null
+      }
+     },
+     "Actions": [
+      {
+       "variableId": "51e0417067e46bf8bd00ca17",
+       "value": 621,
+       "saveScope": "Dialogue",
+       "type": "SetVariable",
+       "id": "11c77b39af817ceac3cfeb21"
+      }
+     ],
+     "Trigger": {
+      "type": "MainLogicalGroup",
+      "Conditions": [
+       {
+        "type": "LogicalSubGroup",
+        "Conditions": [
+         {
+          "variableId": "51e0417067e46bf8bd00ca17",
+          "value": 620,
+          "operator": "==",
+          "type": "VariableValue"
+         }
+        ]
+       }
+      ]
+     },
+     "TraderId": "ffd528d66af4583d83217487"
+    },
+    {
+     "Id": "9c46cd41d06d08e622124590",
+     "DialogSide": "Player",
+     "IconType": "DialogBubble",
+     "ConfirmationKey": null,
+     "AnimationData": {
+      "animations": [],
+      "secondaryAnimations": [],
+      "lipSyncs": [],
+      "subtitles": [
+       {
+        "id": "8c4ec99dfd54e31b7e619f50",
+        "start": 0.0,
+        "end": 1.0
+       }
+      ],
+      "media": {
+       "image": null,
+       "music": null,
+       "sound": null
+      }
+     },
+     "Actions": [
+      {
+       "variableId": "51e0417067e46bf8bd00ca17",
+       "value": 622,
+       "saveScope": "Dialogue",
+       "type": "SetVariable",
+       "id": "a3ea202c989c736ba7dd2561"
+      }
+     ],
+     "Trigger": {
+      "type": "MainLogicalGroup",
+      "Conditions": [
+       {
+        "type": "LogicalSubGroup",
+        "Conditions": [
+         {
+          "variableId": "51e0417067e46bf8bd00ca17",
+          "value": 621,
+          "operator": "==",
+          "type": "VariableValue"
+         }
+        ]
+       }
+      ]
+     },
+     "TraderId": null
+    },
+    {
      "Id": "96c8be63cd0b491cd5ebb06f",
      "DialogSide": "Npc",
      "IconType": "DialogBubble",
@@ -11692,7 +11797,7 @@
        {
         "lipSyncId": "broker_seventh_end",
         "start": 0.0,
-        "end": 13.85,
+        "end": 12.36,
         "volume": 1.0
        }
       ],
@@ -11700,7 +11805,7 @@
        {
         "id": "ed261481b74715befe26dd72",
         "start": 0.0,
-        "end": 13.85
+        "end": 12.36
        }
       ],
       "media": {
@@ -11739,7 +11844,7 @@
         "Conditions": [
          {
           "variableId": "51e0417067e46bf8bd00ca17",
-          "value": 620,
+          "value": 622,
           "operator": "==",
           "type": "VariableValue"
          }
@@ -12044,6 +12149,8 @@
     "e7da1586023d23b7d624bdfe": 618,
     "63e16563bd9b274bb8f88065": 619,
     "0beeefa6773535f6c8371eb0": 620,
+    "48704c8ce0a9f4077f72c568": 621,
+    "58f68cb25ed3be4b6fdff99c": 622,
     "38b84c7773e613d555709f51": 660,
     "d69832fad11c00240fa52ae8": 661,
     "80037e52fb544c086c9f2472": 662
@@ -12202,7 +12309,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -12360,7 +12469,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -12518,7 +12629,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -12676,7 +12789,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -12834,7 +12949,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -12992,7 +13109,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -13150,7 +13269,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -13308,7 +13429,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -13466,7 +13589,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -13624,7 +13749,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -13782,7 +13909,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -13940,7 +14069,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -14098,7 +14229,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -14256,7 +14389,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -14414,7 +14549,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -14572,7 +14709,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -14730,7 +14869,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -14888,7 +15029,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -15046,7 +15189,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."
@@ -15204,7 +15349,9 @@
      "7f08179d728ac08bf7bf2e27": "And what will you do now?",
      "2b27b04198781cef6d6f842c": "What I have always done. There are pieces out there, and somebody has to know what they are worth. But this time under the lights, and with my own face.",
      "3facdf142d5be83c0e4c8590": "So you’re done hiding.",
-     "ed261481b74715befe26dd72": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it. Good night, hunter.",
+     "8478b5338bba2095d7999d6b": "There is nobody left to hide from. So I have left you my mask. I no longer need it. With it is the rarest piece of my collection. You have earned it, and I would not know what else to do with it.",
+     "8c4ec99dfd54e31b7e619f50": "I don’t know what to say.",
+     "ed261481b74715befe26dd72": "Then say nothing. One more thing. I kept my old gear from the unit, all of it black, and I have left it with your clothes. You are one of us now. You should look the part. Good night, hunter.",
      "8185738773ec5605167ac2f2": "Good night, Broker. (Leave)",
      "979938c1827b2dd792f2bf5d": "Good night, Laika. (Leave)",
      "5d2d944168bd126fcea1714f": "I know. I am standing next to it. No, stay where you are. It is better if you only ever know the mask."

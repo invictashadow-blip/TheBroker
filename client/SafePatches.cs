@@ -68,6 +68,7 @@ internal static class SafePatches
 
             if (Opened.Add(container.Id))
             {
+                LuckNews.Opened(template);
                 Count(__instance.Profile);
             }
         }

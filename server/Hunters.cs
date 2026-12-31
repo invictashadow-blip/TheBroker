@@ -49,6 +49,7 @@ public class Hunters(
     private List<QuestCondition> _kills = [];
     private Mission _mission = new();
     private int _leaders;
+    private int _followers;
     private int _carriers;
 
     /// <summary>What the story wants from the raid that is being made.</summary>
@@ -223,7 +224,7 @@ public class Hunters(
     {
         var config = spawner.Config;
         _mission = Plan(sessionId, map);
-        _leaders = _carriers = 0;
+        _leaders = _followers = _carriers = 0;
         AddPaper(sessionId, map, raid);
         if (!config.HuntersEnabled || !IsHuntingGround(map))
             return;
@@ -271,14 +272,16 @@ public class Hunters(
         if (_mission.Bait != "")
             wait = $"bait,{_data.BaitPart},{_mission.Bait}";
 
+        var places = "";
+        if (wait != "" || guards is not null)
+            places = string.Join(";", spots.GroupBy(spot => spot.BotZoneName).Select(group => FormattableString.Invariant($"{group.Key},{group.Average(spot => spot.Position.X):0},{group.Average(spot => spot.Position.Z):0}")));
         if (wait != "")
-        {
-            var places = spots.GroupBy(spot => spot.BotZoneName).Select(group => FormattableString.Invariant($"{group.Key},{group.Average(spot => spot.Position.X):0},{group.Average(spot => spot.Position.Z):0}"));
-            wait = $"TheBroker:{wait}|{string.Join(";", places)}";
-        }
+            wait = $"TheBroker:{wait}|{places}";
 
+        // The client starts them away from the player and puts them in the room. The game blocks the places next to the room for as long
+        // as the player is within up to 90 m of them
         if (guards is not null)
-            wait = "TheBroker:guard|" + string.Join(";", guards.Guards.Select(spot => FormattableString.Invariant($"{spot[0]},{spot[1]},{spot[2]}")));
+            wait = "TheBroker:guard|" + string.Join(";", guards.Guards.Select(spot => FormattableString.Invariant($"{spot[0]},{spot[1]},{spot[2]}"))) + "|" + places;
 
         // The last fight. The client puts out the lights and lets him speak over the speakers of The Lab
         if (_mission is { Leader: true, Certain: true })
@@ -292,7 +295,7 @@ public class Hunters(
                 BossDifficulty = "hard",
                 BossEscortType = Role,
                 BossEscortDifficulty = "normal",
-                BossEscortAmount = _data.SmallMaps.Contains(map, StringComparer.OrdinalIgnoreCase) ? "1" : !_mission.Leader ? "2,2,3" : _mission.Certain ? "4" : "3,3,4",
+                BossEscortAmount = Followers(map, config.HuntersMost),
                 BossZone = zone,
                 IsBossPlayer = false,
                 IsRandomTimeSpawn = false,
@@ -312,6 +315,15 @@ public class Hunters(
         if (config.LogSpawns)
             logger.Info($"[The Broker] Hunters{(_mission.Leader ? " with Talbot" : "")} on {map}: {(wait == "" ? zone : wait)}");
     }
+
+    /// <summary>How many come with the first one, the game picks one of the numbers.</summary>
+    private string Followers(string map, int most) =>
+        _data.SmallMaps.Contains(map, StringComparer.OrdinalIgnoreCase) ? "1"
+        // Talbot and four of his men, they come one after the other
+        : _mission is { Leader: true, Certain: true } ? "4"
+        : most < 4 ? (Math.Max(most, 2) - 1).ToString()
+        : _mission.Leader ? "3,3,4"
+        : "2,2,3";
 
     private void AddRelations(LocationBase raid)
     {
@@ -374,12 +386,29 @@ public class Hunters(
                 pool.TryAdd(tpl, 1000);
         }
 
+        // One of the two or three behind the leader is the heavy one
+        var heavy = (_mission.OneDifficulty || !Leads(details)) && Interlocked.Increment(ref _followers) % 3 == 1;
+        Clothe(bot, _data.Outfits[heavy ? 1 : 0]);
         if (spawner.Config.LogSpawns)
-            logger.Info("[The Broker] A hunter is getting ready");
+            logger.Info($"[The Broker] A hunter is getting ready{(heavy ? ", the heavy one" : "")}");
         bot.BotChances.EquipmentChances["FaceCover"] = 100;
         bot.BotChances.EquipmentModsChances["mod_nvg"] = 100;
         if (_mission.Leader && Leads(details) && (Interlocked.Increment(ref _leaders) == 1 || !_mission.OneDifficulty))
             DressLeader(bot);
+    }
+
+    /// <summary>Clothes that only the game's Terminal has, and their vest. The game paints them black on the client (HunterLook.cs).</summary>
+    private static void Clothe(BotType bot, HunterOutfit outfit)
+    {
+        bot.BotAppearance.Body = new() { [outfit.Body] = 1 };
+        bot.BotAppearance.Feet = new() { [outfit.Feet] = 1 };
+        var inventory = bot.BotInventory;
+        inventory.Equipment[EquipmentSlots.TacticalVest] = new() { [outfit.Vest] = 1 };
+        // The list is shared with the other bots, so they get their own
+        inventory.EquipmentBuilds = new(inventory.EquipmentBuilds ?? [])
+        {
+            [outfit.Vest] = [new BotItemBuild { Weight = 1, Items = StoryPart.Make(outfit.Build) }],
+        };
     }
 
     /// <summary>Talbot: his own mask and goggles, the best armour and a rifle nobody else has, and harder to stop than the others.</summary>

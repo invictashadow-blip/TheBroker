@@ -13,6 +13,7 @@ public record MenuSettings : IRequestData
     public bool AlwaysSpawn { get; set; }
     public bool LogSpawns { get; set; }
     public int MaxPerRaid { get; set; }
+    public bool BadLuckProtection { get; set; }
     public double MarkedRoomChance { get; set; }
     public double HighValueRoomChance { get; set; }
     public double BossChance { get; set; }
@@ -22,8 +23,9 @@ public record MenuSettings : IRequestData
     public double SafeKeyPrice { get; set; } = 3;
     public double SafeKeyLowest { get; set; } = 300000;
     public double SafeKeysFound { get; set; } = 50;
-    public double HuntersChance { get; set; } = 50;
+    public double HuntersChance { get; set; } = 20;
     public double TalbotChance { get; set; } = 20;
+    public int HuntersMost { get; set; } = 4;
     public bool HuntersAlways { get; set; }
     public bool HuntersOnlyContraband { get; set; } = true;
     /// <summary>Chance per container, by its Name in config.json.</summary>

@@ -190,6 +190,7 @@ internal static class GogglePatches
         "cf11e5228503442c1661efef", // Keycard Crate
         "62ca2eefb21d0f46ef0c3bac", // Climber Crate
         "e59ed05eb9886eb55088194a", // LEDX Crate
+        "2bd0317a39c00068e9b412c8", // Unit ledger, a green notebook in the first test builds
     ];
 
     /// <summary>The game keeps the pictures of items it has drawn once. Without this it would go on showing the sand coloured one.</summary>
@@ -204,8 +205,13 @@ internal static class GogglePatches
             }
             else if (item?.TemplateId.ToString() is BrokerMask or LeaderMask)
             {
-                // Both were other masks in the first test versions, and the game would go on showing those
-                __result ^= 0x29C000;
+                // Both were other masks up to 1.0.1, and the game would go on showing those
+                __result ^= item.TemplateId.ToString() == BrokerMask ? 0x29C012 : 0x29C021;
+            }
+            else if (GunLook.IsBlack(item))
+            {
+                // Coyote tan up to 1.0.1
+                __result ^= 0x2B1031;
             }
             else if (item is not null && NewCrates.Contains(item.TemplateId.ToString()))
             {

@@ -63,6 +63,7 @@ internal static class FindPatches
             _log.LogInfo($"Contraband found by {how}: {item.StringTemplateId}");
             Play();
             HunterCalls.Found();
+            LuckNews.Found();
         }
         catch (Exception ex)
         {

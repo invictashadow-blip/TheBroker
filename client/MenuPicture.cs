@@ -1,6 +1,8 @@
+using BepInEx.Configuration;
 using BepInEx.Logging;
 using Comfort.Common;
 using EFT;
+using EFT.Communications;
 using EFT.Settings;
 using EFT.UI;
 using SPTushonka.Common.Http;
@@ -21,6 +23,8 @@ internal static class MenuPicture
     /// <summary>Not one of the game's own kinds. The server has the name for this number (BackgroundPatch).</summary>
     private const EEnvironmentUIType Ours = (EEnvironmentUIType)7707;
     private const string BackgroundId = "39f0456e89e9887decb2a6f2";
+    /// <summary>The hunters' clothes for the player (Wardrobe.cs on the server).</summary>
+    private static readonly string[] Outfits = ["62516ad79ea3bf87e7aa08dd", "a5a819bc08ac6ad5aa761a9b", "17748d26f3d460eea60212a0", "ea4aeac489e550ef7c5b623b"];
     private static string _file = "";
 
     private static EnvironmentUI? _environment;
@@ -41,8 +45,12 @@ internal static class MenuPicture
     private static RawImage? _picture;
     private static float _bright = 1;
 
-    public static void Enable(string folder, ManualLogSource log)
+    /// <summary>The profiles that have been told about the clothes.</summary>
+    private static ConfigEntry<string> _told = null!;
+
+    public static void Enable(string folder, ConfigFile config, ManualLogSource log)
     {
+        _told = config.Bind("Main menu", "Told about the clothes", "", new ConfigDescription("Already done.", null, new ConfigurationManagerAttributes { Browsable = false }));
         _file = Path.Combine(folder, "menu_background.jpg");
         _log = log;
     }
@@ -108,6 +116,7 @@ internal static class MenuPicture
             if (answer > 0)
             {
                 Unlock();
+                Tell();
             }
 
             // Only once, so that somebody who tries out another background is not sent back to the saved one
@@ -208,16 +217,43 @@ internal static class MenuPicture
     private static void Unlock()
     {
         var solver = Singleton<CustomizationSolver>.Instance;
-        var id = new MongoID(BackgroundId);
-        if (solver.IsCustomizationAvailable(id))
+        var unlocked = new Il2CppSystem.Collections.Generic.List<AvailableCustomization>();
+        foreach (var text in Outfits.Prepend(BackgroundId))
+        {
+            var id = new MongoID(text);
+            if (!solver.IsCustomizationAvailable(id))
+            {
+                unlocked.Add(new AvailableCustomization(id, text == BackgroundId ? ECustomizationType.Environment : ECustomizationType.Suite, ECustomizationSource.Achievement));
+            }
+        }
+
+        if (unlocked.Count == 0)
         {
             return;
         }
 
-        var unlocked = new Il2CppSystem.Collections.Generic.List<AvailableCustomization>();
-        unlocked.Add(new AvailableCustomization(id, ECustomizationType.Environment, ECustomizationSource.Achievement));
         solver.SetAvailableCustomizations(unlocked.Cast<Il2CppSystem.Collections.Generic.IEnumerable<AvailableCustomization>>(), false);
-        _log.LogInfo("The background of the chapter is unlocked in the game's settings");
+        _log.LogInfo("The background of the chapter and the hunters' clothes are unlocked");
+    }
+
+    /// <summary>The game says nothing about new clothes. Once for each profile, also for those who finished the chapter before 1.1.0.</summary>
+    private static void Tell()
+    {
+        try
+        {
+            if (!TarkovApplication.Exist(out var app) || app.Session?.Profile?.Id is not { } id || _told.Value.Contains(id))
+            {
+                return;
+            }
+
+            NotificationManager.DisplaySingletonNotification("New clothes: the hunters' black outfits, light and heavy. Change your clothes on the character screen to wear them.", ENotificationDurationType.Long);
+            _told.Value = _told.Value == "" ? id : $"{_told.Value},{id}";
+            _log.LogInfo("The player has been told about the hunters' clothes");
+        }
+        catch (Exception ex)
+        {
+            _log.LogError($"No message about the new clothes: {ex}");
+        }
     }
 
     /// <summary>
